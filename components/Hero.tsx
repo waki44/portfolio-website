@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import ParticleName from "./ParticleName";
 import { profile } from "@/data/profile";
 
 export function openChat() {
@@ -10,58 +9,30 @@ export function openChat() {
 
 export default function Hero() {
   return (
-    <section aria-labelledby="hero-heading" className="border-b border-zinc-200 dark:border-zinc-800">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
-        <div className="animate-fade-up flex flex-col items-start gap-8 sm:flex-row sm:items-center">
-          <Image
-            src={profile.photo}
-            alt="Portrait of Syed Waqar Raza Zaidi"
-            width={224}
-            height={224}
-            priority
-            className="h-24 w-24 shrink-0 rounded-3xl object-cover object-top shadow-lg sm:h-28 sm:w-28"
-          />
-          <div className="min-w-0 flex-1">
-            <p className="mb-2 text-sm font-semibold uppercase tracking-widest text-cyan-400 dark:text-cyan-300">
-              {profile.location}
-            </p>
-            <ParticleName />
-            <p className="animate-fade-up mt-3 text-sm font-bold uppercase tracking-[0.35em] text-cyan-400 dark:text-cyan-300">
-              Portfolio
-            </p>
-            <p className="animate-fade-up mt-3 text-xl font-medium text-zinc-700 dark:text-zinc-200">
-              {profile.displayTitle}
-            </p>
+    <section aria-labelledby="hero-heading" className="relative overflow-hidden">
+      <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-16 sm:px-6 sm:pt-24 lg:px-8">
+        <div className="animate-fade-up flex items-center gap-4">
+          <Image src={profile.photo} alt="Portrait of Syed Waqar Raza Zaidi" width={112} height={112} priority className="h-16 w-16 rounded-full object-cover object-top ring-2 ring-teal-400/60 sm:h-20 sm:w-20" />
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-teal-300">{profile.location}</p>
+            <p className="mt-1 text-sm font-medium text-zinc-200">Open to AI/ML roles &amp; internships</p>
           </div>
         </div>
-
-        <p className="animate-fade-up mt-8 max-w-3xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-200">
-          As a Python developer and AI engineer, I build AI-powered applications, LLM integrations, and Python
-          automation tools — alongside full-stack web and mobile software that is practical and maintainable. I
-          help teams turn LLM, RAG, and automation ideas into working products.
+        <h1 id="hero-heading" className="animate-fade-up mt-10 text-[13vw] font-black leading-[0.95] tracking-tight text-white sm:text-7xl lg:text-8xl">
+          Syed Waqar<br />Raza Zaidi<span className="text-teal-400">.</span>
+        </h1>
+        <p className="animate-fade-up mt-6 max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-zinc-100 sm:text-5xl">
+          Any idea. Any scale.{" "}
+          <span className="bg-gradient-to-r from-white via-teal-200 to-teal-400 bg-clip-text text-transparent">I&apos;ll build it with AI.</span>
         </p>
-
+        <p className="animate-fade-up mt-6 max-w-2xl text-lg leading-relaxed text-zinc-300">
+          {profile.displayTitle}. I build AI-powered applications, LLM/RAG integrations and Python
+          automation — alongside full-stack software that is practical and maintainable.
+        </p>
         <div className="animate-fade-up mt-10 flex flex-wrap gap-3">
-          <a
-            href="#projects"
-            className="inline-flex items-center rounded-full bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"
-          >
-            View My Projects
-          </a>
-          <a
-            href={profile.cvPath}
-            download
-            className="inline-flex items-center rounded-full border border-zinc-300 px-6 py-3 text-sm font-semibold text-zinc-800 transition hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400 dark:border-zinc-700 dark:text-zinc-100 dark:hover:bg-zinc-900"
-          >
-            Download CV
-          </a>
-          <button
-            type="button"
-            onClick={openChat}
-            className="inline-flex items-center rounded-full border border-cyan-400 px-6 py-3 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400 dark:border-cyan-300 dark:text-cyan-300 dark:hover:bg-cyan-900"
-          >
-            Chat With My AI Assistant
-          </button>
+          <a href="#projects" className="rounded-full bg-white px-7 py-3.5 text-sm font-bold text-black transition hover:bg-teal-200">View My Projects</a>
+          <a href={profile.cvPath} download className="rounded-full border border-zinc-600 px-7 py-3.5 text-sm font-semibold text-white transition hover:border-teal-300 hover:text-teal-200">Download CV</a>
+          <button type="button" onClick={openChat} className="rounded-full border border-teal-400/70 px-7 py-3.5 text-sm font-semibold text-teal-200 transition hover:bg-teal-950">Chat With My AI Assistant</button>
         </div>
       </div>
     </section>

@@ -92,16 +92,16 @@ export default function ModelLoader() {
       <div className="w-full max-w-md font-mono text-sm sm:text-base">
         <p className="text-zinc-300">&gt; boot sequence initiated</p>
         {progress > 15 && (
-          <p className="mt-2 text-cyan-300">&gt; loading weights ... {Math.floor(progress)}%</p>
+          <p className="mt-2 text-teal-300">&gt; loading weights ... {Math.floor(progress)}%</p>
         )}
         {progress > 55 && <p className="mt-2 text-zinc-200">&gt; compiling knowledge graph ...</p>}
         {progress >= 100 && <p className="mt-2 text-emerald-400">&gt; model ready</p>}
         <p className="mt-6" aria-hidden="true">
-          <span className="inline-block h-4 w-2 animate-pulse bg-cyan-300" />
+          <span className="inline-block h-4 w-2 animate-pulse bg-teal-300" />
         </p>
         <div className="mt-4 h-1 w-full overflow-hidden rounded bg-zinc-800">
           <div
-            className="h-full bg-gradient-to-r from-cyan-400 to-violet-500 transition-all duration-150"
+            className="h-full bg-gradient-to-r from-teal-400 to-teal-500 transition-all duration-150"
             style={{ width: `${progress}%` }}
           />
         </div>

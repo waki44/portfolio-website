@@ -51,11 +51,11 @@ export default function Contact() {
   }
 
   const inputClass =
-    "w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 text-sm text-zinc-900 placeholder:text-zinc-200 focus:border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400/30 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100";
+    "w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 text-sm text-zinc-900 placeholder:text-zinc-200 focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-400/30 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100";
   const errorClass = "mt-1.5 text-sm text-red-600 dark:text-red-400";
 
   return (
-    <section id="contact" aria-labelledby="contact-heading" className="scroll-mt-20 bg-zinc-50 dark:bg-zinc-900/40">
+    <section id="contact" aria-labelledby="contact-heading" className="scroll-mt-20 bg-zinc-50 dark:bg-transparent">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
         <Reveal>
           <SectionHeading
@@ -73,7 +73,7 @@ export default function Contact() {
                 <h3 className="text-sm font-semibold uppercase tracking-widest text-zinc-300 dark:text-zinc-200">Email</h3>
                 <a
                   href={`mailto:${profile.email}`}
-                  className="mt-1 block break-all text-base font-medium text-cyan-400 hover:underline focus-visible:outline-2 focus-visible:outline-cyan-400 dark:text-cyan-300"
+                  className="mt-1 block break-all text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
                 >
                   {profile.email}
                 </a>
@@ -82,7 +82,7 @@ export default function Contact() {
                 <h3 className="text-sm font-semibold uppercase tracking-widest text-zinc-300 dark:text-zinc-200">Phone</h3>
                 <a
                   href={profile.phone.href}
-                  className="mt-1 block text-base font-medium text-cyan-400 hover:underline focus-visible:outline-2 focus-visible:outline-cyan-400 dark:text-cyan-300"
+                  className="mt-1 block text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
                 >
                   {profile.phone.display}
                 </a>
@@ -96,7 +96,7 @@ export default function Contact() {
                         href={g.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-base font-medium text-cyan-400 hover:underline focus-visible:outline-2 focus-visible:outline-cyan-400 dark:text-cyan-300"
+                        className="text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
                       >
                         {g.label}
                       </a>
@@ -110,7 +110,7 @@ export default function Contact() {
                   href={profile.linkedin.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-1 block break-all text-base font-medium text-cyan-400 hover:underline focus-visible:outline-2 focus-visible:outline-cyan-400 dark:text-cyan-300"
+                  className="mt-1 block break-all text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
                 >
                   {profile.linkedin.label}
                 </a>
@@ -121,7 +121,7 @@ export default function Contact() {
                   href={profile.instagram.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-1 block break-all text-base font-medium text-cyan-400 hover:underline focus-visible:outline-2 focus-visible:outline-cyan-400 dark:text-cyan-300"
+                  className="mt-1 block break-all text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
                 >
                   {profile.instagram.label}
                 </a>
@@ -232,7 +232,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status.kind === "submitting"}
-                className="mt-6 inline-flex items-center rounded-full bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400 disabled:cursor-not-allowed disabled:opacity-60"
+                className="mt-6 inline-flex items-center rounded-full bg-emerald-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-emerald-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status.kind === "submitting" ? "Sending…" : "Send message"}
               </button>

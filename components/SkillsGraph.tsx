@@ -108,7 +108,7 @@ export default function SkillsGraph() {
                 y2={nb.y}
                 vectorEffect="non-scaling-stroke"
                 className="transition-opacity duration-300"
-                stroke={highlighted ? "#22d3ee" : "#3f3f46"}
+                stroke={highlighted ? "#2dd4bf" : "#3f3f46"}
                 strokeWidth={highlighted ? 1.5 : 1}
                 opacity={activeId && !highlighted && activeId !== a && activeId !== b ? 0.35 : 1}
               />
@@ -135,11 +135,11 @@ export default function SkillsGraph() {
               onMouseLeave={() => setHoveredId(null)}
               onFocus={() => setHoveredId(n.id)}
               onBlur={() => setHoveredId(null)}
-              className={`absolute z-10 -translate-x-1/2 -translate-y-1/2 rounded-full border px-3 py-1.5 font-mono text-[11px] transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-cyan-400 sm:text-xs ${
+              className={`absolute z-10 -translate-x-1/2 -translate-y-1/2 rounded-full border px-3 py-1.5 font-mono text-[11px] transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-teal-400 sm:text-xs ${
                 isCenter
-                  ? "border-cyan-400 bg-cyan-400 font-bold text-zinc-950 shadow-lg shadow-cyan-400/30"
+                  ? "border-teal-400 bg-teal-400 font-bold text-zinc-950 shadow-lg shadow-teal-400/30"
                   : isActive
-                    ? "border-cyan-400 bg-zinc-900 text-cyan-300 shadow-lg shadow-cyan-400/20"
+                    ? "border-teal-400 bg-zinc-900 text-teal-300 shadow-lg shadow-teal-400/20"
                     : "border-zinc-700 bg-zinc-900 text-zinc-200 hover:border-zinc-500"
               } ${dimmed ? "opacity-40" : "opacity-100"}`}
               style={{ left: `${n.x}%`, top: `${n.y}%` }}
@@ -161,7 +161,7 @@ export default function SkillsGraph() {
               key={n.id}
               type="button"
               onClick={() => setSelectedId(n.id)}
-              className="rounded-full border border-zinc-700 px-2.5 py-0.5 text-xs font-medium text-zinc-300 transition hover:border-cyan-400 hover:text-cyan-300 focus-visible:outline-2 focus-visible:outline-cyan-400"
+              className="rounded-full border border-zinc-700 px-2.5 py-0.5 text-xs font-medium text-zinc-300 transition hover:border-teal-400 hover:text-teal-300 focus-visible:outline-2 focus-visible:outline-teal-400"
             >
               {n.label}
             </button>

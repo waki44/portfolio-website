@@ -6,20 +6,20 @@ import { useEffect, useRef } from "react";
 // and timings are fixed so the layer never re-renders: each mote is one
 // span animated purely by CSS. On mobile the last four are hidden by CSS.
 const MOTES = [
-  { left: "12%", top: "22%", size: 3, color: "#38bdf8", duration: 14, delay: 0 },
-  { left: "28%", top: "68%", size: 2, color: "#8b5cf6", duration: 18, delay: 2 },
-  { left: "44%", top: "14%", size: 2, color: "#38bdf8", duration: 11, delay: 4 },
-  { left: "61%", top: "38%", size: 3, color: "#818cf8", duration: 16, delay: 1 },
-  { left: "73%", top: "62%", size: 2, color: "#8b5cf6", duration: 13, delay: 3 },
-  { left: "86%", top: "26%", size: 3, color: "#38bdf8", duration: 17, delay: 5 },
-  { left: "20%", top: "84%", size: 2, color: "#818cf8", duration: 15, delay: 6 },
-  { left: "55%", top: "82%", size: 2, color: "#38bdf8", duration: 12, delay: 2.5 },
+  { left: "12%", top: "22%", size: 3, color: "#2dd4bf", duration: 14, delay: 0 },
+  { left: "28%", top: "68%", size: 2, color: "#14b8a6", duration: 18, delay: 2 },
+  { left: "44%", top: "14%", size: 2, color: "#2dd4bf", duration: 11, delay: 4 },
+  { left: "61%", top: "38%", size: 3, color: "#34d399", duration: 16, delay: 1 },
+  { left: "73%", top: "62%", size: 2, color: "#14b8a6", duration: 13, delay: 3 },
+  { left: "86%", top: "26%", size: 3, color: "#2dd4bf", duration: 17, delay: 5 },
+  { left: "20%", top: "84%", size: 2, color: "#34d399", duration: 15, delay: 6 },
+  { left: "55%", top: "82%", size: 2, color: "#2dd4bf", duration: 12, delay: 2.5 },
 ];
 
 /**
  * AI Aurora Flow: the site-wide background. Four large, soft, blurred
- * light fields (cyan / violet / indigo / deep blue) drift and morph
- * slowly over a deep midnight-navy base, with a few sparse motes floating
+ * light fields (teal / emerald / green) drift and morph
+ * slowly over a near-black base, with a few sparse motes floating
  * inside them. Pure CSS animation — no per-frame React state, no canvas,
  * no new dependencies — so the layer costs almost nothing while idle and
  * never re-renders content. A very subtle mouse parallax (desktop only,
@@ -75,10 +75,10 @@ export default function AuroraBackground() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-[#070b14]"
+      className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-[#030807]"
     >
-      {/* Deep base: midnight navy melting into indigo and near-black. */}
-      <div className="absolute inset-0 bg-[radial-gradient(120%_90%_at_20%_0%,#101736_0%,transparent_55%),radial-gradient(100%_80%_at_85%_100%,#171233_0%,transparent_60%),linear-gradient(180deg,#070b14_0%,#090d1a_50%,#070b14_100%)]" />
+      {/* Deep base: near-black melting into deep teal-green. */}
+      <div className="absolute inset-0 bg-[radial-gradient(120%_90%_at_20%_0%,#06231f_0%,transparent_55%),radial-gradient(100%_80%_at_85%_100%,#052e22_0%,transparent_60%),linear-gradient(180deg,#030807_0%,#040b09_50%,#030807_100%)]" />
       {/* Parallax layer: aurora fields + motes move together, a few px. */}
       <div ref={parallaxRef} className="absolute inset-0 will-change-transform">
         <div className="aurora-blob aurora-blob-1" />

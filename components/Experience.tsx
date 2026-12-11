@@ -3,7 +3,7 @@ import { experience } from "@/data/profile";
 
 export default function Experience() {
   return (
-    <section id="experience" aria-labelledby="experience-heading" className="scroll-mt-20 bg-zinc-50 dark:bg-zinc-900/40">
+    <section id="experience" aria-labelledby="experience-heading" className="scroll-mt-20 bg-zinc-50 dark:bg-transparent">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
         <Reveal>
           <SectionHeading id="experience-heading" eyebrow="Experience" title="Experience" />
@@ -13,7 +13,7 @@ export default function Experience() {
             <Reveal key={`${item.role}-${item.organisation}`} className="h-full">
               <article className="h-full rounded-2xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-950">
                 <h3 className="text-lg font-semibold text-zinc-900 dark:text-zinc-50">{item.role}</h3>
-                <p className="mt-1 text-sm font-medium text-cyan-400 dark:text-cyan-300">
+                <p className="mt-1 text-sm font-medium text-teal-400 dark:text-teal-300">
                   {item.organisation}
                   {item.handle ? <span className="text-zinc-300 dark:text-zinc-200"> · {item.handle}</span> : null}
                 </p>

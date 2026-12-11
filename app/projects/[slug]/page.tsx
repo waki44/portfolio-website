@@ -43,14 +43,14 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
     <article className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
       <Link
         href="/#projects"
-        className="inline-flex items-center text-sm font-medium text-indigo-600 hover:underline focus-visible:outline-2 focus-visible:outline-indigo-600 dark:text-indigo-400"
+        className="inline-flex items-center text-sm font-medium text-emerald-600 hover:underline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:text-emerald-400"
       >
         ← Back to projects
       </Link>
 
       <header className="mt-8">
         <h1 className="text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-4xl">{project.name}</h1>
-        <p className="mt-2 text-lg font-medium text-indigo-600 dark:text-indigo-400">{project.tagline}</p>
+        <p className="mt-2 text-lg font-medium text-emerald-600 dark:text-emerald-400">{project.tagline}</p>
         <p className="mt-4 text-base leading-relaxed text-zinc-600 dark:text-zinc-200">{project.description}</p>
       </header>
 
@@ -81,7 +81,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             href={project.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+            className="inline-flex items-center rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
           >
             {project.githubNote ? project.githubNote : "View on GitHub"}
           </a>
@@ -91,7 +91,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             href={project.demo}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full border border-zinc-300 px-5 py-2.5 text-sm font-semibold text-zinc-800 transition hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-zinc-700 dark:text-zinc-100 dark:hover:bg-zinc-900"
+            className="inline-flex items-center rounded-full border border-zinc-300 px-5 py-2.5 text-sm font-semibold text-zinc-800 transition hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:border-zinc-700 dark:text-zinc-100 dark:hover:bg-zinc-900"
           >
             View live demo
           </a>
@@ -153,7 +153,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           {project.technologies.map((tech) => (
             <li
               key={tech}
-              className="rounded-full bg-indigo-50 px-3 py-1 text-sm font-medium text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
+              className="rounded-full bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"
             >
               {tech}
             </li>

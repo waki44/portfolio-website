@@ -122,7 +122,7 @@ export default function TrainingPanel() {
           ref={pathRef}
           d="M4 4 C 20 10 30 32 34 52 C 38 72 40 84 44 92"
           fill="none"
-          stroke="#22d3ee"
+          stroke="#2dd4bf"
           strokeWidth="2"
           strokeLinecap="round"
           pathLength={1}
@@ -130,13 +130,13 @@ export default function TrainingPanel() {
           strokeDashoffset={reducedMotion ? 0 : 1 - progress}
           style={reducedMotion ? undefined : { transition: "stroke-dashoffset 0.2s linear" }}
         />
-        {!reducedMotion && <circle ref={dotRef} r="3" fill="#22d3ee" />}
+        {!reducedMotion && <circle ref={dotRef} r="3" fill="#2dd4bf" />}
       </svg>
       <p className="text-center font-mono text-[10px] leading-tight text-zinc-200">
         Epoch {epoch + 1}/{EPOCHS.length}
         <span className="mt-0.5 block truncate text-zinc-300">{EPOCHS[epoch].label}</span>
       </p>
-      <p className="font-mono text-xs font-semibold text-cyan-300">loss {loss.toFixed(2)}</p>
+      <p className="font-mono text-xs font-semibold text-teal-300">loss {loss.toFixed(2)}</p>
     </aside>
   );
 }
