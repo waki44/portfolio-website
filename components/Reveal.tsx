@@ -56,7 +56,7 @@ export function SectionHeading({
 }) {
   return (
     <div className="mb-10 max-w-2xl">
-      <p className="mb-2 font-mono text-sm font-semibold uppercase tracking-widest text-cyan-400">
+      <p className="mb-2 font-mono text-sm font-semibold uppercase tracking-widest text-teal-400">
         {eyebrow}
       </p>
       <h2 id={id} className="font-mono text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-4xl">

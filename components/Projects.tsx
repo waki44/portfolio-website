@@ -10,13 +10,13 @@ export default function Projects() {
           <SectionHeading
             id="projects-heading"
             eyebrow="Projects"
-            title="Selected projects"
+            title="Selected work"
             description="AI applications, automation tools, and full-stack software I have designed and built."
           />
         </Reveal>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="no-scrollbar -mx-4 flex snap-x snap-mandatory gap-6 overflow-x-auto px-4 pb-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
           {projects.map((project) => (
-            <Reveal key={project.slug} className="h-full">
+            <Reveal key={project.slug} className="h-full w-[85vw] shrink-0 snap-start sm:w-[420px]">
               <ProjectCard project={project} />
             </Reveal>
           ))}

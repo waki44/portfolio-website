@@ -26,6 +26,29 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "billmind",
+    image: "/projects/billmind.png",
+    name: "BillMind — AI Invoice Automation",
+    tagline: "Reads invoices, cross-checks totals, and flags anything that doesn't add up for human review",
+    description:
+      "An AI accounts-payable system that reads invoices from email and uploads, extracts and validates fields, predicts GL coding, matches purchase orders, flags duplicates and mismatches, routes by confidence, and posts approved bills to QuickBooks. Live on Vercel with a React frontend and FastAPI backend.",
+    problem:
+      "AP teams manually check invoices; wrong totals and duplicates slip through and get paid.",
+    contribution:
+      "Designed and built the full pipeline: Gmail sync, classification, OCR and vision extraction, totals cross-check, GL prediction, three-way matching, duplicate detection, confidence routing and QuickBooks posting.",
+    features: [
+      "Totals gate — if subtotal + tax does not equal the total, it never auto-posts; a person reviews it",
+      "Confidence routing — 0.85 and above auto-drafts, below goes to the review queue",
+      "Three-way matching against purchase orders plus duplicate detection",
+      "Measured 100% per-field accuracy on 20 hand-labelled clean invoices",
+      "Approved bills post to QuickBooks (sandbox verified)",
+    ],
+    technologies: ["Python", "FastAPI", "React", "PostgreSQL", "Docker", "Gemini Vision", "QuickBooks API"],
+    github: "https://github.com/waki44/billmind",
+    githubNote: null,
+    demo: "https://billmind.vercel.app",
+  },
+  {
     slug: "misbah-ul-huda",
     image: "/projects/misbah-ul-huda.jpg",
     name: "Misbah-ul-Huda — Shia Islamic Companion App",

@@ -6,7 +6,7 @@ export const profile = {
   // for Google; visitors should see the clean title, not the search phrase.
   displayTitle: "AI Engineer | Python Automation & Software Developer",
   location: "Islamabad, Pakistan",
-  email: "syedwaqarraza27@gmail.com",
+  email: "syedwaqarraza28@gmail.com",
   phone: { display: "+92 332-8569629", href: "tel:+923328569629" },
   github: [
     { label: "github.com/waki44", url: "https://github.com/waki44" },
@@ -14,8 +14,8 @@ export const profile = {
   ],
   photo: "/profile-photo.jpg",
   linkedin: {
-    label: "linkedin.com/in/syed-waqar-raza-zaidi-65672b242",
-    url: "https://www.linkedin.com/in/syed-waqar-raza-zaidi-65672b242/",
+    label: "linkedin.com/in/syed-waqar-raza-zaidi",
+    url: "https://www.linkedin.com/in/syed-waqar-raza-zaidi/",
   },
   instagram: {
     label: "instagram.com/waki_44",

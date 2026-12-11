@@ -16,7 +16,7 @@ export default function Faq() {
                   {faq.question}
                   <span
                     aria-hidden="true"
-                    className="shrink-0 text-xl leading-none text-cyan-500 transition-transform duration-200 group-open:rotate-45"
+                    className="shrink-0 text-xl leading-none text-teal-500 transition-transform duration-200 group-open:rotate-45"
                   >
                     +
                   </span>

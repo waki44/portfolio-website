@@ -12,10 +12,10 @@
    utilities (bg-ink, text-accent, ...). --ease-out is the single easing
    curve used by every animation on the site. */
 @theme {
-  --color-ink: #070b14;
-  --color-panel: #0d0d12;
-  --color-accent: #22d3ee;
-  --color-accent-2: #8b5cf6;
+  --color-ink: #030807;
+  --color-panel: #0a1210;
+  --color-accent: #5eead4;
+  --color-accent-2: #14b8a6;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -29,7 +29,7 @@ body {
 }
 
 ::selection {
-  background-color: #22d3ee;
+  background-color: #5eead4;
   color: #050505;
 }
 
@@ -105,8 +105,8 @@ body {
 }
 
 /* AI Aurora Flow background (paired with components/AuroraBackground.tsx).
-   Four large blurred light fields drift and morph slowly over midnight
-   navy; a few tiny motes float inside them. Pure CSS: transform/opacity
+   Four large blurred teal/green light fields drift and morph slowly over
+   near-black; a few tiny motes float inside them. Pure CSS: transform/opacity
    only, so the animation is compositor-friendly and costs no React
    renders. Durations differ per blob so the motion never visibly loops. */
 .aurora-blob {
@@ -120,7 +120,7 @@ body {
   height: 55vw;
   left: -10%;
   top: -15%;
-  background: radial-gradient(circle at 35% 35%, rgba(56, 189, 248, 0.5), transparent 65%);
+  background: radial-gradient(circle at 35% 35%, rgba(20, 184, 166, 0.50), transparent 65%);
   animation: aurora-drift-1 38s ease-in-out infinite alternate;
 }
 .aurora-blob-2 {
@@ -128,7 +128,7 @@ body {
   height: 48vw;
   right: -12%;
   bottom: -18%;
-  background: radial-gradient(circle at 60% 40%, rgba(139, 92, 246, 0.45), transparent 65%);
+  background: radial-gradient(circle at 60% 40%, rgba(16, 185, 129, 0.42), transparent 65%);
   animation: aurora-drift-2 46s ease-in-out infinite alternate;
 }
 .aurora-blob-3 {
@@ -136,7 +136,7 @@ body {
   height: 42vw;
   left: 45%;
   top: 35%;
-  background: radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.42), transparent 65%);
+  background: radial-gradient(circle at 50% 50%, rgba(45, 212, 191, 0.36), transparent 65%);
   animation: aurora-drift-3 54s ease-in-out infinite alternate;
 }
 .aurora-blob-4 {
@@ -144,7 +144,7 @@ body {
   height: 38vw;
   left: 5%;
   bottom: -10%;
-  background: radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.35), transparent 65%);
+  background: radial-gradient(circle at 50% 50%, rgba(52, 211, 153, 0.32), transparent 65%);
   animation: aurora-drift-4 42s ease-in-out infinite alternate;
 }
 @keyframes aurora-drift-1 {
@@ -251,3 +251,12 @@ body {
     animation: none;
   }
 }
+
+/* MSA-inspired marquee strip */
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee-track { animation: marquee 28s linear infinite; }
+.marquee-track-rev { animation: marquee 34s linear infinite reverse; }
+.text-outline { color: transparent; -webkit-text-stroke: 1px rgba(153,246,228,.55); }
+.no-scrollbar::-webkit-scrollbar { display:none; }
+.no-scrollbar { scrollbar-width:none; }
+@media (prefers-reduced-motion: reduce) { .marquee-track,.marquee-track-rev{animation:none} }

@@ -48,13 +48,13 @@ export default function ProjectCard({ project }: { project: Project }) {
       {/* Soft neon glow behind the card, visible on hover. */}
       <div
         aria-hidden="true"
-        className="absolute -inset-3 rounded-3xl bg-gradient-to-r from-cyan-400/20 to-violet-500/20 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
+        className="absolute -inset-3 rounded-3xl bg-gradient-to-r from-teal-400/20 to-teal-500/20 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
       />
       <article
         ref={cardRef}
         onMouseMove={onMove}
         onMouseLeave={onLeave}
-        className="relative flex h-full flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-[border-color,box-shadow] duration-300 hover:border-cyan-300 hover:shadow-lg hover:shadow-cyan-400/10 dark:border-zinc-800 dark:bg-zinc-950 dark:hover:border-cyan-500"
+        className="relative flex h-full flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-[border-color,box-shadow] duration-300 hover:border-teal-300 hover:shadow-lg hover:shadow-teal-400/10 dark:border-zinc-800 dark:bg-zinc-950 dark:hover:border-teal-500"
       >
         <div className="relative aspect-[2/1] overflow-hidden border-b border-zinc-200 dark:border-zinc-800">
           <Image
@@ -69,12 +69,12 @@ export default function ProjectCard({ project }: { project: Project }) {
           <h3 className="font-mono text-lg font-semibold text-zinc-900 dark:text-zinc-50">
             <Link
               href={`/projects/${project.slug}`}
-              className="rounded focus-visible:outline-2 focus-visible:outline-cyan-400 after:absolute after:inset-0"
+              className="rounded focus-visible:outline-2 focus-visible:outline-teal-400 after:absolute after:inset-0"
             >
               {project.name}
             </Link>
           </h3>
-          <p className="mt-1 text-sm font-medium text-cyan-400 dark:text-cyan-300">{project.tagline}</p>
+          <p className="mt-1 text-sm font-medium text-teal-400 dark:text-teal-300">{project.tagline}</p>
           <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-200">{project.description}</p>
           <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Technologies used">
             {project.technologies.slice(0, 4).map((tech) => (
@@ -89,7 +89,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           <div className="mt-5 grid grid-cols-2 gap-3 border-t border-zinc-100 pt-4 dark:border-zinc-800/70">
             {metrics.map((m) => (
               <div key={m.label}>
-                <p className="font-mono text-xl font-bold text-cyan-300">
+                <p className="font-mono text-xl font-bold text-teal-300">
                   <CountUp value={m.value} />
                 </p>
                 <p className="text-[11px] uppercase tracking-wider text-zinc-300">{m.label}</p>
@@ -97,7 +97,7 @@ export default function ProjectCard({ project }: { project: Project }) {
             ))}
           </div>
           <div className="mt-auto pt-5">
-            <span className="text-sm font-semibold text-cyan-400 dark:text-cyan-300" aria-hidden="true">
+            <span className="text-sm font-semibold text-teal-400 dark:text-teal-300" aria-hidden="true">
               View case study →
             </span>
           </div>

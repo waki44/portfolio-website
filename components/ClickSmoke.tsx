@@ -51,7 +51,7 @@ export default function ClickSmoke() {
       return s;
     }
     const whiteSprite = makeSprite("rgba(244, 244, 245, 0.85)");
-    const cyanSprite = makeSprite("rgba(165, 243, 252, 0.8)");
+    const tealSprite = makeSprite("rgba(153, 246, 228, 0.8)");
 
     let particles: SmokeParticle[] = [];
     let raf = 0;
@@ -99,7 +99,7 @@ export default function ClickSmoke() {
           growth: 0.4 + Math.random() * 0.4,
           age: 0,
           life: 40 + Math.floor(Math.random() * 15),
-          sprite: Math.random() < 0.3 ? cyanSprite : whiteSprite,
+          sprite: Math.random() < 0.3 ? tealSprite : whiteSprite,
         });
       }
       // Cap the total so frantic clicking can never pile up work.
