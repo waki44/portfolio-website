@@ -30,7 +30,7 @@ Yes — he is open to AI/ML internships, AI Engineer and Python Developer roles,
 
 ## What certifications does Waqar hold?
 
-He holds certifications from Google, IBM, AWS (Machine Learning) and HP LIFE, and has completed the first three courses of DeepLearning.AI's Deep Learning Specialization — Neural Networks and Deep Learning (grade 96.66%), Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization, and Structuring Machine Learning Projects.
+He holds certifications from Google, IBM, AWS (Machine Learning) and HP LIFE, and has completed the first four courses of DeepLearning.AI's Deep Learning Specialization — Neural Networks and Deep Learning (grade 96.66%), Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization, Structuring Machine Learning Projects, and Convolutional Neural Networks.
 
 ## How can I contact Waqar?
 
