@@ -7,76 +7,134 @@ export function openChat() {
   window.dispatchEvent(new CustomEvent("open-chat"));
 }
 
+/* Glass tags floating around the photo, positioned like the approved
+   mockup: BillMind/Clockwrk at shoulder height, RAG/Python mid-body,
+   LLM Agents/FastAPI near the bottom. On mobile they hug the photo. */
 const tags = [
-  { label: "BillMind", className: "left-0 top-10 sm:left-2", color: "bg-teal-400 text-black", delay: "0s" },
-  { label: "Clockwrk", className: "right-0 top-16 sm:right-2", color: "bg-amber-300 text-black", delay: "0.6s" },
-  { label: "RAG", className: "left-0 top-1/3 sm:left-6", color: "bg-sky-300 text-black", delay: "1.1s" },
-  { label: "Python", className: "right-0 top-1/3 sm:right-6", color: "bg-emerald-300 text-black", delay: "0.3s" },
-  { label: "LLM Agents", className: "bottom-24 left-0 hidden sm:left-4 sm:block", color: "bg-rose-300 text-black", delay: "0.9s" },
-  { label: "FastAPI", className: "bottom-32 right-0 hidden sm:right-4 sm:block", color: "bg-lime-300 text-black", delay: "1.4s" },
+  { label: "BillMind", icon: "▤", delay: "0s", className: "left-2 top-[30%] lg:left-[41%] lg:top-[31%]" },
+  { label: "Clockwrk", icon: "◷", delay: "0.6s", className: "right-2 top-[30%] lg:right-[5%] lg:top-[32%]" },
+  { label: "RAG", icon: "⛃", delay: "1.1s", className: "left-2 top-[52%] lg:left-[37%] lg:top-[54%]" },
+  { label: "Python", icon: "🐍", delay: "0.3s", className: "right-2 top-[52%] lg:right-[7%] lg:top-[55%]" },
+  { label: "LLM Agents", icon: "✦", delay: "0.9s", className: "bottom-[26%] left-2 lg:bottom-[19%] lg:left-[39%]" },
+  { label: "FastAPI", icon: "⚡", delay: "1.4s", className: "bottom-[26%] right-2 lg:bottom-[17%] lg:right-[9%]" },
 ];
 
 export default function Hero() {
   return (
-    <section aria-labelledby="hero-heading" className="relative overflow-hidden bg-black">
-      {/* Teal glow behind the stage */}
-      <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-24 h-96 w-96 -translate-x-1/2 rounded-full bg-teal-500/20 blur-[120px]" />
-      <div className="relative mx-auto max-w-7xl px-4 pb-16 pt-12 sm:px-6 sm:pt-16 lg:px-8">
-        <div className="animate-fade-up flex flex-wrap items-center justify-between gap-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-teal-300">{profile.location}</p>
-          <p className="flex items-center gap-2 text-sm font-medium text-zinc-200">
-            <span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-400" />
-            Open to AI/ML roles &amp; internships
-          </p>
-        </div>
+    <section
+      aria-labelledby="hero-heading"
+      className="relative overflow-hidden bg-black lg:min-h-[calc(100svh-4.5rem)]"
+    >
+      {/* Teal glow behind the photo, like the mockup's light sweep */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute right-[4%] top-1/4 h-[34rem] w-[34rem] rounded-full bg-teal-500/20 blur-[130px]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-teal-600/10 blur-[110px]"
+      />
 
-        {/* Stage: PORTFOLIO backdrop, suit photo center, floating tags */}
-        <div className="relative mx-auto mt-6 max-w-4xl">
-          <p
-            aria-hidden="true"
-            className="pointer-events-none absolute left-1/2 top-6 z-0 -translate-x-1/2 select-none whitespace-nowrap text-[17.5vw] font-black leading-none tracking-tight text-transparent sm:top-10 lg:text-[10.5rem] [-webkit-text-stroke:2px_rgba(94,234,212,0.45)]"
+      {/* Huge PORTFOLIO backdrop spanning the full width:
+          PORT solid white, FOLIO outlined — exactly like the mockup. */}
+      <p
+        aria-hidden="true"
+        className="pointer-events-none absolute left-1/2 top-10 z-0 -translate-x-1/2 select-none whitespace-nowrap text-[16.5vw] font-black leading-none tracking-[-0.02em] lg:top-14 lg:text-[15.5vw] xl:text-[16rem]"
+      >
+        <span className="text-zinc-100">PORT</span>
+        <span className="text-transparent [-webkit-text-stroke:2px_rgba(204,251,241,0.75)]">FOLIO</span>
+      </p>
+
+      {/* Large suit photo, right of centre on desktop, edges faded into
+          the black background so it reads as a cutout like the mockup. */}
+      <div className="animate-fade-up relative z-10 mx-auto mt-24 h-[54svh] w-[min(88vw,430px)] sm:mt-32 lg:absolute lg:bottom-0 lg:right-[13%] lg:mt-0 lg:h-[88%] lg:w-[min(34vw,540px)]">
+        <Image
+          src="/hero-suit.jpg"
+          alt="Portrait of Syed Waqar Raza Zaidi in a suit"
+          fill
+          priority
+          sizes="(min-width: 1024px) 540px, 88vw"
+          className="object-cover object-top [mask-image:radial-gradient(ellipse_72%_68%_at_50%_42%,black_58%,transparent_98%)] lg:[mask-image:radial-gradient(ellipse_78%_72%_at_50%_40%,black_62%,transparent_99%)]"
+        />
+      </div>
+
+      {/* Floating glass tags */}
+      {tags.map((tag) => (
+        <span
+          key={tag.label}
+          style={{ animationDelay: tag.delay }}
+          className={`animate-hero-float absolute z-20 flex items-center gap-2 rounded-2xl border border-white/15 bg-white/[0.06] px-3.5 py-2 text-xs font-semibold text-zinc-100 shadow-[0_10px_36px_rgba(0,0,0,0.55)] backdrop-blur-md sm:px-5 sm:py-3 sm:text-base ${tag.className}`}
+        >
+          <span aria-hidden="true" className="text-teal-300">{tag.icon}</span>
+          {tag.label}
+        </span>
+      ))}
+
+      {/* Left column: availability, title, copy, CTAs */}
+      <div className="relative z-20 px-4 pb-16 pt-6 sm:px-6 lg:absolute lg:bottom-14 lg:left-0 lg:max-w-[44rem] lg:px-14 lg:pb-0 lg:pt-0 xl:px-20">
+        <p className="animate-fade-up inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-zinc-200 backdrop-blur">
+          <span aria-hidden="true" className="h-2 w-2 rounded-full bg-teal-300 shadow-[0_0_10px_rgba(94,234,212,0.9)]" />
+          Available for new projects
+        </p>
+
+        <h1 id="hero-heading" className="animate-fade-up mt-6 font-black leading-[1.04] tracking-tight">
+          <span className="mb-3 block text-sm font-bold uppercase tracking-[0.32em] text-teal-300">
+            Syed Waqar Raza Zaidi
+          </span>
+          <span className="block text-5xl text-white sm:text-6xl xl:text-7xl">
+            AI Engineer <span className="font-light text-teal-300">|</span>
+          </span>
+          <span className="block bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-5xl text-transparent sm:text-6xl xl:text-7xl">
+            Software Engineer
+          </span>
+        </h1>
+
+        <p className="animate-fade-up mt-6 max-w-md text-base leading-relaxed text-zinc-300 sm:text-lg">
+          Building intelligent systems, scalable backends &amp; real-world AI products.
+        </p>
+        <p className="animate-fade-up mt-3 text-sm font-medium uppercase tracking-[0.22em] text-zinc-400">
+          {profile.location} · Open to AI/ML roles &amp; internships
+        </p>
+
+        <div className="animate-fade-up mt-9 flex flex-wrap gap-3.5">
+          <a
+            href="#projects"
+            className="rounded-full bg-teal-400 px-8 py-4 text-sm font-bold text-black shadow-[0_12px_40px_rgba(45,212,191,0.35)] transition hover:bg-teal-300"
           >
-            PORTFOLIO
-          </p>
-          <div className="animate-fade-up relative z-10 mx-auto w-[min(76vw,320px)] pt-16 sm:w-[360px] sm:pt-24">
-            <Image
-              src="/hero-suit.jpg"
-              alt="Portrait of Syed Waqar Raza Zaidi in a suit"
-              width={667}
-              height={1120}
-              priority
-              className="h-[440px] w-full rounded-b-3xl rounded-t-[10rem] object-cover object-top shadow-[0_24px_80px_rgba(20,184,166,0.25)] ring-2 ring-teal-400/50 sm:h-[520px]"
-            />
-          </div>
-          {tags.map((tag) => (
-            <span
-              key={tag.label}
-              style={{ animationDelay: tag.delay }}
-              className={`animate-hero-float absolute z-20 rounded-full px-3.5 py-1.5 text-xs font-bold shadow-lg sm:px-4 sm:text-sm ${tag.color} ${tag.className}`}
-            >
-              {tag.label}
-            </span>
-          ))}
-        </div>
-
-        <div className="relative z-10 text-center">
-          <h1 id="hero-heading" className="animate-fade-up mt-10 text-5xl font-black leading-[0.95] tracking-tight text-white sm:text-7xl">
-            Syed Waqar Raza Zaidi<span className="text-teal-400">.</span>
-          </h1>
-          <p className="animate-fade-up mt-4 text-xl font-extrabold tracking-tight text-zinc-100 sm:text-3xl">
-            AI Engineer <span className="text-teal-400">|</span> Software Engineer
-          </p>
-          <p className="animate-fade-up mx-auto mt-5 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-            {profile.displayTitle}. I build AI-powered applications, LLM/RAG integrations and Python
-            automation — alongside full-stack software that is practical and maintainable.
-          </p>
-          <div className="animate-fade-up mt-9 flex flex-wrap justify-center gap-3">
-            <a href="#projects" className="rounded-full bg-white px-7 py-3.5 text-sm font-bold text-black transition hover:bg-teal-200">View My Projects</a>
-            <a href={profile.cvPath} download className="rounded-full border border-zinc-600 px-7 py-3.5 text-sm font-semibold text-white transition hover:border-teal-300 hover:text-teal-200">Download CV</a>
-            <button type="button" onClick={openChat} className="rounded-full border border-teal-400/70 px-7 py-3.5 text-sm font-semibold text-teal-200 transition hover:bg-teal-950">Chat With My AI Assistant</button>
-          </div>
+            View My Work →
+          </a>
+          <a
+            href={profile.cvPath}
+            download
+            className="rounded-full border border-zinc-500 px-8 py-4 text-sm font-semibold text-white transition hover:border-teal-300 hover:text-teal-200"
+          >
+            Download CV
+          </a>
+          <button
+            type="button"
+            onClick={openChat}
+            className="rounded-full border border-teal-400/70 px-8 py-4 text-sm font-semibold text-teal-200 transition hover:bg-teal-950"
+          >
+            Chat With My AI Assistant
+          </button>
         </div>
       </div>
+
+      {/* Bottom strip, desktop only, like the mockup */}
+      <div
+        aria-hidden="true"
+        className="absolute bottom-6 left-14 z-10 hidden items-center gap-10 text-[11px] font-semibold uppercase tracking-[0.3em] text-zinc-500 xl:left-20 lg:flex"
+      >
+        <span><span className="mr-2 text-teal-400">•</span>Based in Pakistan</span>
+        <span className="h-px w-16 bg-zinc-700" />
+        <span>Working globally</span>
+      </div>
+      <p
+        aria-hidden="true"
+        className="absolute bottom-6 right-10 z-10 hidden text-[11px] font-semibold uppercase tracking-[0.3em] text-zinc-500 lg:block"
+      >
+        Scroll <span className="text-teal-400">↓</span>
+      </p>
     </section>
   );
 }
