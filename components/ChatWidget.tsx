@@ -105,16 +105,24 @@ export default function ChatWidget() {
         {!open && (
           <span aria-hidden="true" className="animate-chat-shine pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/50 to-transparent" />
         )}
-        <span className="relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-black text-teal-300">
+        <span className="relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-black ring-2 ring-white/25">
           {open ? (
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 text-teal-300" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
               <path d="M18 6 6 18M6 6l12 12" />
             </svg>
           ) : (
             <>
-              <svg aria-hidden="true" viewBox="0 0 24 24" className="animate-chat-sparkle h-6 w-6" fill="currentColor">
-                <path d="M12 2.5c.6 4.9 2.6 6.9 7.5 7.5-4.9.6-6.9 2.6-7.5 7.5-.6-4.9-2.6-6.9-7.5-7.5C9.4 9.4 11.4 7.4 12 2.5Z" />
-                <path d="M19 14.5c.3 2.4 1.3 3.4 3.7 3.7-2.4.3-3.4 1.3-3.7 3.7-.3-2.4-1.3-3.4-3.7-3.7 2.4-.3 3.4-1.3 3.7-3.7Z" />
+              {/* Clean AI mark: main sparkle, small sparkle, chat tail dot */}
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="animate-chat-sparkle h-6 w-6">
+                <path
+                  fill="#5eead4"
+                  d="M10.2 3.1c.25-1 .95-1 1.2 0l.55 2.2c.42 1.7 1.75 3.03 3.45 3.45l2.2.55c1 .25 1 .95 0 1.2l-2.2.55c-1.7.42-3.03 1.75-3.45 3.45l-.55 2.2c-.25 1-.95 1-1.2 0l-.55-2.2c-.42-1.7-1.75-3.03-3.45-3.45l-2.2-.55c-1-.25-1-.95 0-1.2l2.2-.55c1.7-.42 3.03-1.75 3.45-3.45l.55-2.2Z"
+                />
+                <path
+                  fill="#ffffff"
+                  d="M18.1 13.6c.14-.55.53-.55.67 0l.3 1.22c.24.94.97 1.67 1.91 1.91l1.22.3c.55.14.55.53 0 .67l-1.22.3c-.94.24-1.67.97-1.91 1.91l-.3 1.22c-.14.55-.53.55-.67 0l-.3-1.22c-.24-.94-.97-1.67-1.91-1.91l-1.22-.3c-.55-.14-.55-.53 0-.67l1.22-.3c.94-.24 1.67-.97 1.91-1.91l.3-1.22Z"
+                />
+                <circle cx="5.2" cy="18.6" r="1.35" fill="#2dd4bf" />
               </svg>
               <span aria-hidden="true" className="absolute -right-0.5 -top-0.5 h-3 w-3 animate-pulse rounded-full border-2 border-teal-400 bg-emerald-500" />
             </>
@@ -124,8 +132,8 @@ export default function ChatWidget() {
           <span className="text-base font-bold">Close</span>
         ) : (
           <span className="relative leading-tight">
-            <span className="block text-[15px] font-extrabold tracking-tight">Psst… ask my AI</span>
-            <span className="block text-[11px] font-semibold text-black/70">It knows everything about me</span>
+            <span className="block text-[15px] font-extrabold tracking-tight">Curious? Ask my AI</span>
+            <span className="block text-[11px] font-semibold text-black/70">Projects, skills, hiring — ask anything</span>
           </span>
         )}
       </button>
