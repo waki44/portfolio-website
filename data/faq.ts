@@ -8,12 +8,12 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "Is Syed available for internships and roles?",
     answer:
-      "Yes — he is open to AI/ML internships, AI Engineer and Python Developer roles, and freelance projects.",
+      "Yes — he is open to an AI internship in Islamabad, AI Engineer and Python Developer roles, and freelance projects, including remote work.",
   },
   {
     question: "Does Syed work remotely?",
     answer:
-      "Yes. He is based in Islamabad, available on-site in Islamabad/Rawalpindi, and works remotely with teams anywhere in the world.",
+      "Yes. Based in Islamabad, he can work on-site as an AI engineer in Islamabad or Rawalpindi, and remotely with teams anywhere in the world.",
   },
   {
     question: "What is Syed's tech stack?",

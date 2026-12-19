@@ -31,12 +31,12 @@ export const projects: Project[] = [
   {
     slug: "billmind",
     seoTitle: "BillMind — AI Invoice Automation",
-    seoDescription: "AI invoice automation with FastAPI: reads supplier invoices, checks totals, matches purchase orders and posts approved bills to QuickBooks.",
+    seoDescription: "AI invoice automation for accounts payable: Gmail intake, OCR and Gemini Vision extraction, duplicate detection, PO matching and QuickBooks posting.",
     image: "/projects/billmind.png",
     name: "BillMind — AI Invoice Automation",
     tagline: "Reads invoices, cross-checks totals, and flags anything that doesn't add up for human review",
     description:
-      "An AI accounts-payable system that reads invoices from email and uploads, extracts and validates fields, predicts GL coding, matches purchase orders, flags duplicates and mismatches, routes by confidence, and posts approved bills to QuickBooks. Live on Vercel with a React frontend and FastAPI backend.",
+      "An AI accounts-payable automation system that reads invoices from Gmail and uploads, extracts and validates fields with OCR and Gemini Vision, predicts GL coding, performs three-way matching against purchase orders, flags duplicates and mismatches, uses a confidence score to route uncertain bills to human review, and posts approved bills to QuickBooks. Live on Vercel with a React frontend and FastAPI backend.",
     problem:
       "AP teams manually check invoices; wrong totals and duplicates slip through and get paid.",
     contribution:
@@ -56,12 +56,12 @@ export const projects: Project[] = [
   {
     slug: "misbah-ul-huda",
     seoTitle: "Misbah-ul-Huda — Qaza Tracker PWA",
-    seoDescription: "Installable PWA with Jafari prayer times, per-prayer Qaza tracking with a finish-date plan, Tasbeeh counter and an Arabic Ziyarat library.",
+    seoDescription: "Qaza namaz tracker app and Shia Islamic companion PWA with Jafari prayer times, a Qaza Khatam Plan, Tasbeeh counter and Arabic Ziyarat library.",
     image: "/projects/misbah-ul-huda.jpg",
     name: "Misbah-ul-Huda — Shia Islamic Companion App",
     tagline: "Installable web app with prayer & Qaza tracking, Tasbeeh and a full Ziyarat library",
     description:
-      "A production PWA built around one idea: the prayers you missed matter as much as the ones you pray. Daily prayer tracking with Jafari (Tehran) prayer times, a separate Qaza counter for every prayer — including Namaz-e-Ayat — a Qaza Khatam Plan that projects your finish date, a private ladies' section where period days never count as Qaza, a Tasbeeh counter, and a library of 8 complete Arabic texts with English translation. Installs on a phone like a native app and works offline.",
+      "A production PWA built around one idea: the prayers you missed matter as much as the ones you pray. Daily prayer tracking with Jafari (Tehran) prayer times, a separate Qaza counter for every prayer — including Namaz-e-Ayat — a Qaza Khatam Plan that projects your finish date, a private ladies' section where period days never count as Qaza, a Tasbeeh counter, and a library of 8 complete Arabic texts with English translation. Installs on a phone like a native app and works offline. The same topics are also written Qadha and Jaafari; in Urdu script they include قضا نماز, جعفری اوقات نماز, زیارت عاشورہ and دعائے کمیل.",
     problem:
       "Generic prayer apps track today's prayers but forget the missed ones. Tracking Qaza across months — separately for each prayer, with a realistic finish plan, and correctly excluding ladies' period days — had no proper home, and Shia users also need Jafari prayer times and a real Ziyarat/Dua library in the same place.",
     contribution:
@@ -108,7 +108,7 @@ export const projects: Project[] = [
   {
     slug: "automated-database-code-audit-tool",
     seoTitle: "Database Code Audit Tool — Security Checks",
-    seoDescription: "Automated analysis of database schemas and queries to surface security vulnerabilities, compliance issues and performance problems.",
+    seoDescription: "Database code audit tool in Python for schema security audits: automated schema and query analysis for vulnerabilities and performance problems.",
     image: "/projects/automated-database-code-audit-tool.jpg",
     name: "Automated Database Code Audit Tool",
     tagline: "Streamlined security and compliance checks for database code",
@@ -133,7 +133,7 @@ export const projects: Project[] = [
   {
     slug: "gympro",
     seoTitle: "GymPro — Gym Management System",
-    seoDescription: "Full-stack gym management with React, FastAPI and MongoDB: members, fee tracking, expiry alerts and monthly revenue analytics.",
+    seoDescription: "Gym management system and gym fee tracker app built with React, FastAPI and MongoDB, with expiry alerts and monthly revenue analytics.",
     image: "/projects/gympro.jpg",
     name: "GymPro — Gym Management System",
     tagline: "Full-stack gym management with analytics and fee tracking",
@@ -158,7 +158,7 @@ export const projects: Project[] = [
   {
     slug: "datanest-ai-assistant",
     seoTitle: "DataNest — Desktop AI Assistant",
-    seoDescription: "Windows desktop AI assistant built with Python and CustomTkinter, connected to LLM workflows through the Google Gemini API.",
+    seoDescription: "Desktop AI assistant in Python and CustomTkinter for Windows, connected to LLM workflows through the Google Gemini API.",
     image: "/projects/datanest-ai-assistant.jpg",
     name: "DataNest AI Assistant — Desktop AI Operator",
     tagline: "Windows desktop assistant with API-connected LLM workflows",
@@ -181,7 +181,7 @@ export const projects: Project[] = [
   {
     slug: "ai-content-detector",
     seoTitle: "AI Content Detector — Text & Image Analysis",
-    seoDescription: "Multimodal web app that analyses text and images for AI-generated content, with confidence scores and explanatory results.",
+    seoDescription: "AI content detector for text and images, using the Claude API and Hugging Face to score AI-generated content with explanations.",
     image: "/projects/ai-content-detector.jpg",
     name: "AI Content Detector — Multimodal Web Application",
     tagline: "Text and image analysis with confidence scores",
@@ -205,7 +205,7 @@ export const projects: Project[] = [
   {
     slug: "image-caption-generator",
     seoTitle: "Image Caption Generator — BLIP + PyTorch",
-    seoDescription: "Image captioning with Salesforce BLIP, PyTorch and Hugging Face Transformers, served through an interactive Gradio interface.",
+    seoDescription: "BLIP image captioning with PyTorch and Hugging Face Transformers, served through an interactive Gradio interface.",
     image: "/projects/image-caption-generator.jpg",
     name: "Image Caption Generator",
     tagline: "BLIP-powered image captioning with an interactive Gradio interface",
@@ -247,12 +247,12 @@ export const projects: Project[] = [
   {
     slug: "rag-portfolio-agent",
     seoTitle: "RAG Portfolio Agent — Semantic Retrieval",
-    seoDescription: "Conversational portfolio agent using semantic retrieval and RAG, plus Python utilities for scraping, files and data processing.",
+    seoDescription: "RAG portfolio agent that answers recruiter questions from CV and project documents using semantic retrieval, plus Python LLM utilities.",
     image: "/projects/rag-portfolio-agent.jpg",
     name: "RAG Portfolio Agent & LLM Utilities",
     tagline: "Conversational portfolio agent using semantic retrieval and RAG",
     description:
-      "Conversational portfolio-agent architecture using semantic retrieval and RAG responses, a local multi-model API-wrapper/testing environment, and Python utilities for file organisation, web scraping, and data processing.",
+      "A conversational RAG chatbot for a portfolio website, answering recruiter questions from CV and project documents with semantic retrieval, alongside a local multi-model API-wrapper/testing environment and Python utilities for file organisation, web scraping, and data processing.",
     problem:
       "Answering questions about a portfolio accurately calls for retrieving the right information semantically rather than relying on a model alone, and LLM utilities need a practical local environment for testing.",
     contribution:
@@ -271,7 +271,7 @@ export const projects: Project[] = [
   {
     slug: "ai-sentiment-analyzer",
     seoTitle: "AI Sentiment Analyzer — ML Web App",
-    seoDescription: "Machine-learning web app classifying customer reviews as positive or negative, built with Scikit-Learn, TF-IDF and Streamlit.",
+    seoDescription: "Sentiment analysis web app using TF-IDF, Scikit-Learn and Streamlit to classify customer reviews as positive or negative.",
     image: "/projects/ai-sentiment-analyzer.jpg",
     name: "AI Sentiment Analyzer",
     tagline: "ML web app for customer review sentiment classification",
@@ -294,12 +294,12 @@ export const projects: Project[] = [
   {
     slug: "fbr-taxengine",
     seoTitle: "FBR TaxEngine — Pakistan Tax CLI",
-    seoDescription: "Python CLI for Pakistan FBR tax calculation and wealth-statement figures for salaried individuals and freelancers, an IRIS helper.",
+    seoDescription: "FBR tax calculator in Python for salaried and freelancer tax in Pakistan, with wealth-statement figures to help prepare an IRIS return.",
     image: "/projects/fbr-taxengine.jpg",
     name: "FBR TaxEngine — Tax & Wealth Statement CLI",
     tagline: "Pakistan FBR tax calculation CLI engine for salaried and freelancers",
     description:
-      "A Pakistan FBR tax calculation and wealth statement CLI engine for salaried individuals and freelancers, designed as an IRIS helper, built in Python.",
+      "A Pakistan FBR tax calculator and wealth-statement CLI for salaried individuals and freelancers, designed as an IRIS helper and built in Python. Tax slabs change each year, so check the figures against the current 2026-27 rates before filing.",
     problem:
       "Salaried workers and freelancers in Pakistan need a practical way to compute FBR tax liabilities and prepare wealth-statement figures for IRIS.",
     contribution:

@@ -4,6 +4,10 @@
 
 An AI accounts-payable system that reads supplier invoices from email and uploads, extracts and validates fields, cross-checks totals (subtotal + tax must equal the total, otherwise it never auto-posts), predicts GL coding, matches purchase orders, flags duplicates and mismatches for human review, routes by confidence, and posts approved bills to QuickBooks. Built with Python, FastAPI, React, PostgreSQL, Docker, Gemini Vision and the QuickBooks API. Benchmark: all fields correct on 20 clean, hand-labelled invoices; scanned or messy invoices are not benchmarked yet. Live at billmind.vercel.app, code at github.com/waki44/billmind.
 
+## Misbah-ul-Huda — Shia Islamic Companion App
+
+A Qaza namaz tracker app and installable PWA with Jafari prayer times, per-prayer Qaza tracking including Namaz-e-Ayat, a Qaza Khatam Plan, a Tasbeeh counter, and a library of 8 Arabic texts with English translation including Ziyarat-e-Ashura and Dua-e-Kumayl. Also written Qadha and Jaafari; Urdu terms include قضا نماز, جعفری اوقات نماز, زیارت عاشورہ and دعائے کمیل. Built with JavaScript, Supabase, PostgreSQL and Adhan.js. Live at waki44.github.io/islamic-companion, code at github.com/waki44/islamic-companion.
+
 ## Automated Database Code Audit Tool
 
 Built with Python, database schema analysis, security and compliance techniques. It automates schema and query analysis to find vulnerabilities and optimise performance. Available at github.com/waki44/Autonomous-code-autitor
@@ -38,4 +42,4 @@ Built with Python, Scikit-Learn, TF-IDF, and Streamlit. An end-to-end ML web app
 
 ## FBR TaxEngine — Tax & Wealth Statement CLI
 
-Built in Python. A Pakistan FBR tax calculation and wealth statement CLI engine for salaried individuals and freelancers, designed as an IRIS helper. Available at github.com/waki44/FBR-TaxEngine
+Built in Python. A Pakistan FBR tax calculator and wealth-statement CLI for salaried individuals and freelancers, designed as an IRIS helper. Tax slabs change each year, so check figures against the current 2026-27 rates before filing. Available at github.com/waki44/FBR-TaxEngine

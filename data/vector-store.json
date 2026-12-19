@@ -1,6 +1,6 @@
 {
   "model": "text-embedding-3-small",
-  "createdAt": "2026-12-19T18:41:33.943Z",
+  "createdAt": "2026-12-19T18:45:35.309Z",
   "chunks": [
     {
       "id": "CV — Certifications-0",
@@ -35,7 +35,7 @@
     {
       "id": "CV — Faq-0",
       "source": "CV — Faq",
-      "text": "# Frequently Asked Questions\n## Is Syed available for internships and roles?\nYes — he is open to AI/ML internships, AI Engineer and Python Developer roles, and freelance projects.\n## Does Syed work remotely?\nYes. He is based in Islamabad, available on-site in Islamabad/Rawalpindi, and works remotely with teams anywhere in the world.\n## What is Syed's tech stack?\nPython, PyTorch, machine learning, large language models (LLMs) and retrieval-augmented generation (RAG), FastAPI, React, TypeScript and MongoDB, along with data-analytics tooling across the Python ecosystem.\n## How can I contact Syed?",
+      "text": "# Frequently Asked Questions\n## Is Syed available for internships and roles?\nYes — he is open to an AI internship in Islamabad, AI Engineer and Python Developer roles, and freelance projects, including remote work.\n## Does Syed work remotely?\nYes. Based in Islamabad, he can work on-site as an AI engineer in Islamabad or Rawalpindi, and remotely with teams anywhere in the world.\n## What is Syed's tech stack?\nPython, PyTorch, machine learning, large language models (LLMs) and retrieval-augmented generation (RAG), FastAPI, React, TypeScript and MongoDB, along with data-analytics tooling across the Python ecosystem.\n## How can I contact Syed?",
       "embedding": []
     },
     {
@@ -47,11 +47,17 @@
     {
       "id": "CV — Profile-0",
       "source": "CV — Profile",
-      "text": "# Syed Waqar Raza Zaidi — Profile\n## Overview\nSyed Waqar Raza Zaidi is an AI Engineer | Python Automation & Software Developer based in Islamabad, Pakistan.\n## Professional Summary\nAI Engineer and BS Artificial Intelligence student with hands-on experience building AI-powered applications, LLM integrations, computer-vision demos, Python automation tools, and full-stack applications. Experienced with Python, PyTorch, Hugging Face Transformers, FastAPI, REST APIs, and web/mobile interfaces. Developing deeper ML skills with a long-term goal of specialising in ML engineering. Brings project ownership, team coordination, and a focus on practical, maintainable software.\n## Contact",
+      "text": "# Syed Waqar Raza Zaidi — Profile\n## Overview\nSyed Waqar Raza Zaidi (Waqar Zaidi) is an AI engineer in Islamabad and a Python automation developer in Pakistan.\n## Professional Summary",
       "embedding": []
     },
     {
       "id": "CV — Profile-1",
+      "source": "CV — Profile",
+      "text": "AI Engineer and BS Artificial Intelligence student at FUUAST, open to an AI internship in Islamabad or Rawalpindi and to remote roles, with hands-on experience building AI-powered applications, LLM integrations, computer-vision demos, Python automation tools, and full-stack applications. Experienced with Python, PyTorch, Hugging Face Transformers, FastAPI, REST APIs, and web/mobile interfaces. Developing deeper ML skills with a long-term goal of specialising in ML engineering. Brings project ownership, team coordination, and a focus on practical, maintainable software.\n## Contact",
+      "embedding": []
+    },
+    {
+      "id": "CV — Profile-2",
       "source": "CV — Profile",
       "text": "- Email: syedwaqarraza28@gmail.com\n- GitHub: github.com/waki44\n- LinkedIn: linkedin.com/in/syed-waqar-raza-zaidi\n- Instagram: instagram.com/waki_44\n- Location: Islamabad, Pakistan\n## Languages\n- Urdu: native\n- English: intermediate",
       "embedding": []
@@ -65,25 +71,31 @@
     {
       "id": "CV — Projects-1",
       "source": "CV — Projects",
-      "text": "## Automated Database Code Audit Tool\nBuilt with Python, database schema analysis, security and compliance techniques. It automates schema and query analysis to find vulnerabilities and optimise performance. Available at github.com/waki44/Autonomous-code-autitor\n## GymPro Gym Management System\nBuilt with React.js, FastAPI, MongoDB, Tailwind CSS, and Recharts. Features include member registration, membership records, fee tracking, expiry alerts, dashboard analytics, workout filters, and monthly revenue charts. Demo: workout-fee-manager.preview.emergentagent.com\n## DataNest AI Assistant",
+      "text": "## Misbah-ul-Huda — Shia Islamic Companion App\nA Qaza namaz tracker app and installable PWA with Jafari prayer times, per-prayer Qaza tracking including Namaz-e-Ayat, a Qaza Khatam Plan, a Tasbeeh counter, and a library of 8 Arabic texts with English translation including Ziyarat-e-Ashura and Dua-e-Kumayl. Also written Qadha and Jaafari; Urdu terms include قضا نماز, جعفری اوقات نماز, زیارت عاشورہ and دعائے کمیل. Built with JavaScript, Supabase, PostgreSQL and Adhan.js. Live at waki44.github.io/islamic-companion, code at github.com/waki44/islamic-companion.\n## Automated Database Code Audit Tool",
       "embedding": []
     },
     {
       "id": "CV — Projects-2",
       "source": "CV — Projects",
-      "text": "Built with Python, CustomTkinter, and the Google Gemini API. A Windows desktop AI operator with a custom GUI. Available at github.com/waki44/DataNest-AI-Assistant\n## AI Content Detector\nBuilt with HTML, CSS, JavaScript, the Claude API, and the Hugging Face Inference API. It provides text and image analysis with confidence scores and explanations. (The GitHub repository was deleted by the owner and is no longer available.)\n## Image Caption Generator\nBuilt with Python, PyTorch, Hugging Face Transformers, Salesforce BLIP, and Gradio. It uses BLIP for image captioning with a Gradio UI.\n## RumiCloud Share Space",
+      "text": "Built with Python, database schema analysis, security and compliance techniques. It automates schema and query analysis to find vulnerabilities and optimise performance. Available at github.com/waki44/Autonomous-code-autitor\n## GymPro Gym Management System\nBuilt with React.js, FastAPI, MongoDB, Tailwind CSS, and Recharts. Features include member registration, membership records, fee tracking, expiry alerts, dashboard analytics, workout filters, and monthly revenue charts. Demo: workout-fee-manager.preview.emergentagent.com\n## DataNest AI Assistant",
       "embedding": []
     },
     {
       "id": "CV — Projects-3",
       "source": "CV — Projects",
-      "text": "A full-stack cloud storage project built with Lovable AI. Features include uploads, shareable links, and file management. Demo: preview--rumicloud-share-space.lovable.app\n## RAG Portfolio Agent & LLM Utilities\nBuilt with Python, vector databases, semantic search, LLM APIs, and REST APIs. Includes a conversational portfolio agent with semantic retrieval and RAG, a local multi-model API wrapper and testing environment, and utilities for file organisation, web scraping, and data processing.\n## AI Sentiment Analyzer",
+      "text": "Built with Python, CustomTkinter, and the Google Gemini API. A Windows desktop AI operator with a custom GUI. Available at github.com/waki44/DataNest-AI-Assistant\n## AI Content Detector\nBuilt with HTML, CSS, JavaScript, the Claude API, and the Hugging Face Inference API. It provides text and image analysis with confidence scores and explanations. (The GitHub repository was deleted by the owner and is no longer available.)\n## Image Caption Generator\nBuilt with Python, PyTorch, Hugging Face Transformers, Salesforce BLIP, and Gradio. It uses BLIP for image captioning with a Gradio UI.\n## RumiCloud Share Space",
       "embedding": []
     },
     {
       "id": "CV — Projects-4",
       "source": "CV — Projects",
-      "text": "Built with Python, Scikit-Learn, TF-IDF, and Streamlit. An end-to-end ML web app that classifies customer reviews into positive or negative sentiments. Available at github.com/waki44/ai-sentiment-analyzer\n## FBR TaxEngine — Tax & Wealth Statement CLI\nBuilt in Python. A Pakistan FBR tax calculation and wealth statement CLI engine for salaried individuals and freelancers, designed as an IRIS helper. Available at github.com/waki44/FBR-TaxEngine",
+      "text": "A full-stack cloud storage project built with Lovable AI. Features include uploads, shareable links, and file management. Demo: preview--rumicloud-share-space.lovable.app\n## RAG Portfolio Agent & LLM Utilities\nBuilt with Python, vector databases, semantic search, LLM APIs, and REST APIs. Includes a conversational portfolio agent with semantic retrieval and RAG, a local multi-model API wrapper and testing environment, and utilities for file organisation, web scraping, and data processing.\n## AI Sentiment Analyzer",
+      "embedding": []
+    },
+    {
+      "id": "CV — Projects-5",
+      "source": "CV — Projects",
+      "text": "Built with Python, Scikit-Learn, TF-IDF, and Streamlit. An end-to-end ML web app that classifies customer reviews into positive or negative sentiments. Available at github.com/waki44/ai-sentiment-analyzer\n## FBR TaxEngine — Tax & Wealth Statement CLI\nBuilt in Python. A Pakistan FBR tax calculator and wealth-statement CLI for salaried individuals and freelancers, designed as an IRIS helper. Tax slabs change each year, so check figures against the current 2026-27 rates before filing. Available at github.com/waki44/FBR-TaxEngine",
       "embedding": []
     },
     {

@@ -29,7 +29,7 @@ export const profile = {
   seoDescription:
     "Syed Waqar Raza Zaidi — AI Engineer in Islamabad, Pakistan. Python automation & software developer building LLM, RAG and machine-learning products.",
   summary:
-    "Syed Waqar Raza Zaidi is an AI engineer and Python developer with hands-on experience building AI-powered applications, LLM integrations, computer-vision demos, Python automation tools, and full-stack applications. Experienced with Python, PyTorch, Hugging Face Transformers, FastAPI, REST APIs, and web/mobile interfaces. Long-term goal: specialising in ML engineering. Brings project ownership, team coordination, and a focus on practical, maintainable software.",
+    "Syed Waqar Raza Zaidi (Waqar Zaidi) is an AI engineer in Islamabad and a Python automation developer in Pakistan, with hands-on experience building AI-powered applications, LLM integrations, computer-vision demos, Python automation tools, and full-stack applications. Experienced with Python, PyTorch, Hugging Face Transformers, FastAPI, REST APIs, and web/mobile interfaces. A BS Artificial Intelligence student at FUUAST, he is open to an AI internship in Islamabad or Rawalpindi, as well as remote roles. Long-term goal: specialising in ML engineering. Brings project ownership, team coordination, and a focus on practical, maintainable software.",
   cvPath: "/Syed_Waqar_Raza_Zaidi_CV.pdf",
 } as const;
 
