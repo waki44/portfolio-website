@@ -14,10 +14,9 @@ const WELCOME: ChatMessage = {
 };
 
 const SUGGESTED_QUESTIONS = [
-  "Which project is closest to production?",
-  "What has Syed built with RAG and LLMs?",
-  "Is Syed open to internships or remote roles?",
-  "How can I contact Syed?",
+  "What is his latest project?",
+  "Is he open to remote roles?",
+  "How can I contact him?",
 ];
 
 export default function ChatWidget() {

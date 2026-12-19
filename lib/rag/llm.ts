@@ -32,6 +32,7 @@ export async function generateAnswer(
     body: JSON.stringify({
       model,
       temperature: 0.2,
+      max_tokens: 220,
       messages: [{ role: "system", content: systemPrompt }, ...messages],
     }),
   });
