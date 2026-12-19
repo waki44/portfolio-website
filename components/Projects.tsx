@@ -102,7 +102,15 @@ export default function Projects() {
       <style>{`
         .p3d-stage { --mx: 0; --my: 0; --spread: 1; perspective: 1600px; }
         @media (max-width: 1100px) { .p3d-stage { --spread: 0.72; } }
-        @media (max-width: 767px) { .p3d-stage { --spread: 0.34; } }
+        @media (max-width: 767px) {
+          .p3d-stage { --spread: 0.54; }
+          /* Side cards only peek in from the edges on phones, dimmed,
+             so they never cover the featured card's text. */
+          .p3d-card:not([data-featured="true"]) {
+            opacity: 0.38 !important;
+            filter: saturate(0.7) brightness(0.6) !important;
+          }
+        }
         .p3d-card {
           transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease, filter 0.6s ease;
           will-change: transform, opacity;
@@ -151,7 +159,7 @@ export default function Projects() {
             if (Math.abs(dx) > 48) go(dx < 0 ? 1 : -1);
             touchX.current = null;
           }}
-          className="p3d-stage relative mx-auto h-[660px] w-full max-w-6xl outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 sm:h-[760px]"
+          className="p3d-stage relative mx-auto h-[680px] w-full max-w-6xl outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 sm:h-[760px]"
         >
           {projects.map((project, index) => {
             const offset = circularOffset(index, active, total);
@@ -174,7 +182,8 @@ export default function Projects() {
               <article
                 key={project.slug}
                 aria-hidden={!isFeatured}
-                className="p3d-card absolute left-1/2 top-[44%] w-[min(560px,88vw)]"
+                data-featured={isFeatured}
+                className="p3d-card absolute left-1/2 top-[46%] w-[min(560px,88vw)] sm:top-[44%]"
                 style={{
                   transform,
                   opacity: slot.opacity,
@@ -191,7 +200,7 @@ export default function Projects() {
                 <div
                   className={`p3d-float glass-card relative overflow-hidden rounded-[1.8rem] ${
                     isFeatured
-                      ? "border-teal-300/45 shadow-[0_36px_90px_rgba(0,0,0,0.65),0_0_0_1px_rgba(94,234,212,0.18),0_24px_70px_rgba(20,184,166,0.28)]"
+                      ? "border-teal-300/45 max-md:bg-[#070b0a] shadow-[0_36px_90px_rgba(0,0,0,0.65),0_0_0_1px_rgba(94,234,212,0.18),0_24px_70px_rgba(20,184,166,0.28)]"
                       : "cursor-pointer hover:border-teal-300/50 hover:shadow-[0_28px_70px_rgba(0,0,0,0.6),0_0_44px_rgba(45,212,191,0.35)]"
                   }`}
                   style={{ animationDelay: `${(index % 5) * 0.7}s` }}

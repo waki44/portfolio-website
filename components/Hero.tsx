@@ -14,10 +14,10 @@ export function openChat() {
    Each tag flies in from its own direction on load (fromX/fromY),
    then floats gently and follows the mouse with its own depth. */
 const tags = [
-  { label: "BillMind", icon: "▤", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-2 top-[30%] lg:left-[48%] lg:top-[31%]" },
-  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-2 top-[30%] lg:right-[10%] lg:top-[32%]" },
-  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-2 top-[44%] lg:left-[46%] lg:top-[54%]" },
-  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-2 top-[44%] lg:right-[7%] lg:top-[55%]" },
+  { label: "BillMind", icon: "▤", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-2 top-[29%] lg:left-[48%] lg:top-[31%]" },
+  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-2 top-[29%] lg:right-[10%] lg:top-[32%]" },
+  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-2 top-[41%] lg:left-[46%] lg:top-[54%]" },
+  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-2 top-[41%] lg:right-[7%] lg:top-[55%]" },
   { label: "LLM Agents", icon: "✦", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "hidden lg:bottom-[19%] lg:left-[47%] lg:block" },
   { label: "FastAPI", icon: "⚡", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "hidden lg:bottom-[17%] lg:right-[9%] lg:block" },
 ];
@@ -91,7 +91,7 @@ export default function Hero() {
       {/* Teal glow behind the photo, like the mockup's light sweep */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-[4%] top-1/4 h-[34rem] w-[34rem] rounded-full bg-teal-500/20 blur-[130px]"
+        className="pointer-events-none absolute right-0 top-16 h-80 w-80 rounded-full bg-teal-500/15 blur-[100px] sm:right-[4%] sm:top-1/4 sm:h-[34rem] sm:w-[34rem] sm:bg-teal-500/20 sm:blur-[130px]"
       />
 
       {/* Huge PORTFOLIO backdrop spanning the full width:
@@ -99,7 +99,7 @@ export default function Hero() {
           On load each letter builds in one by one. */}
       <p
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-10 z-[15] -translate-x-1/2 select-none whitespace-nowrap text-[16.5vw] font-black leading-none tracking-normal lg:top-8 lg:text-[15.9vw]"
+        className="pointer-events-none absolute left-1/2 top-8 z-[15] -translate-x-1/2 select-none whitespace-nowrap text-[14.4vw] sm:top-10 font-black leading-none tracking-normal lg:top-8 lg:text-[15.9vw]"
       >
         {backdrop.map((letter, index) => (
           <span
@@ -119,7 +119,7 @@ export default function Hero() {
       {/* Large navy-suit photo, right of centre on desktop. The photo
           itself is untouched; a radial mask plus a black edge fade
           blend the light marble background into the black hero. */}
-      <div className="animate-hero-photo relative z-10 mx-auto mt-24 h-[54svh] w-[min(88vw,430px)] sm:mt-32 lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
+      <div className="animate-hero-photo relative z-10 mx-auto mt-[4.5rem] h-[46svh] w-[min(88vw,430px)] sm:mt-32 sm:h-[54svh] lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
         <Image
           src="/hero-navy-suit.jpg"
           alt="Portrait of Syed Waqar Raza Zaidi in a navy suit"
@@ -191,10 +191,10 @@ export default function Hero() {
           <span className="mb-3 block text-sm font-bold uppercase tracking-[0.32em] text-teal-300">
             Syed Waqar Raza Zaidi
           </span>
-          <span className="block whitespace-nowrap text-[clamp(2rem,8.1vw,3rem)] text-white sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
+          <span className="block whitespace-nowrap text-[clamp(1.85rem,7.4vw,3rem)] text-white sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
             AI Engineer <span className="font-light text-teal-300">|</span>
           </span>
-          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-[clamp(2rem,8.1vw,3rem)] text-transparent sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
+          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-[clamp(1.85rem,7.4vw,3rem)] text-transparent sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
             Software Engineer
           </span>
         </h1>
