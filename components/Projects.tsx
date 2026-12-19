@@ -30,12 +30,12 @@ type Slot = {
 /** Position for a card by its circular distance from the featured card. */
 const SLOTS: Record<number, Slot> = {
   0: { x: 0, y: 0, scale: 1, rotateY: 0, rotateX: 0, z: 60, opacity: 1, depth: 6 },
-  1: { x: 430, y: -46, scale: 0.62, rotateY: -26, rotateX: 4, z: 20, opacity: 0.92, depth: 14 },
-  [-1]: { x: -430, y: 34, scale: 0.62, rotateY: 26, rotateX: -3, z: 20, opacity: 0.92, depth: 14 },
-  2: { x: 660, y: 66, scale: 0.44, rotateY: -38, rotateX: -5, z: -30, opacity: 0.62, depth: 24 },
-  [-2]: { x: -660, y: -78, scale: 0.44, rotateY: 38, rotateX: 5, z: -30, opacity: 0.62, depth: 24 },
-  3: { x: 820, y: -120, scale: 0.32, rotateY: -48, rotateX: 8, z: -90, opacity: 0.34, depth: 34 },
-  [-3]: { x: -820, y: 110, scale: 0.32, rotateY: 48, rotateX: -8, z: -90, opacity: 0.34, depth: 34 },
+  1: { x: 360, y: -40, scale: 0.62, rotateY: -26, rotateX: 4, z: 20, opacity: 0.92, depth: 14 },
+  [-1]: { x: -360, y: 30, scale: 0.62, rotateY: 26, rotateX: -3, z: 20, opacity: 0.92, depth: 14 },
+  2: { x: 555, y: 56, scale: 0.44, rotateY: -38, rotateX: -5, z: -30, opacity: 0.62, depth: 24 },
+  [-2]: { x: -555, y: -66, scale: 0.44, rotateY: 38, rotateX: 5, z: -30, opacity: 0.62, depth: 24 },
+  3: { x: 695, y: -100, scale: 0.32, rotateY: -48, rotateX: 8, z: -90, opacity: 0.34, depth: 34 },
+  [-3]: { x: -695, y: 92, scale: 0.32, rotateY: 48, rotateX: -8, z: -90, opacity: 0.34, depth: 34 },
 };
 
 function circularOffset(index: number, active: number, total: number) {
@@ -127,7 +127,7 @@ export default function Projects() {
         }
       `}</style>
 
-      <div className="relative mx-auto max-w-7xl 2xl:max-w-[1600px] px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
+      <div className="relative mx-auto max-w-7xl 2xl:max-w-[1600px] px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
         <Reveal>
           <SectionHeading
             id="projects-heading"
@@ -159,7 +159,7 @@ export default function Projects() {
             if (Math.abs(dx) > 48) go(dx < 0 ? 1 : -1);
             touchX.current = null;
           }}
-          className="p3d-stage relative mx-auto h-[680px] w-full max-w-6xl 2xl:max-w-[1440px] outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 sm:h-[760px]"
+          className="p3d-stage relative mx-auto h-[570px] w-full max-w-5xl 2xl:max-w-[1240px] outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 sm:h-[630px]"
         >
           {projects.map((project, index) => {
             const offset = circularOffset(index, active, total);
@@ -183,7 +183,7 @@ export default function Projects() {
                 key={project.slug}
                 aria-hidden={!isFeatured}
                 data-featured={isFeatured}
-                className="p3d-card absolute left-1/2 top-[46%] w-[min(560px,88vw)] 2xl:w-[680px] sm:top-[44%]"
+                className="p3d-card absolute left-1/2 top-[46%] w-[min(470px,86vw)] 2xl:w-[560px] sm:top-[44%]"
                 style={{
                   transform,
                   opacity: slot.opacity,
@@ -198,19 +198,19 @@ export default function Projects() {
                 }}
               >
                 <div
-                  className={`p3d-float glass-card relative overflow-hidden rounded-[1.8rem] ${
+                  className={`p3d-float glass-card relative overflow-hidden rounded-[1.5rem] ${
                     isFeatured
                       ? "border-teal-300/45 max-md:bg-[#070b0a] shadow-[0_36px_90px_rgba(0,0,0,0.65)]"
                       : "cursor-pointer hover:border-teal-300/50"
                   }`}
                   style={{ animationDelay: `${(index % 5) * 0.7}s` }}
                 >
-                  <div className="relative aspect-[2/1] overflow-hidden border-b border-white/10">
+                  <div className="relative aspect-[21/9] overflow-hidden border-b border-white/10">
                     <Image
                       src={project.image}
                       alt={`${project.name} — project thumbnail`}
                       fill
-                      sizes="(max-width: 768px) 88vw, (min-width: 1536px) 680px, 560px"
+                      sizes="(max-width: 768px) 86vw, (min-width: 1536px) 560px, 470px"
                       quality={90}
                       className="object-cover"
                       priority={index === 0}
@@ -220,14 +220,14 @@ export default function Projects() {
                       className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent"
                     />
                     {isFeatured ? (
-                      <span className="glass-pill absolute left-4 top-4 rounded-full px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.22em] text-teal-200">
+                      <span className="glass-pill absolute left-3 top-3 rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.22em] text-teal-200">
                         Featured · {active + 1}/{total}
                       </span>
                     ) : null}
                   </div>
 
-                  <div className="p-6 sm:p-7">
-                    <h3 className="text-xl font-black tracking-tight text-white sm:text-2xl">
+                  <div className="p-5 sm:p-6">
+                    <h3 className="text-lg font-black tracking-tight text-white sm:text-xl">
                       {isFeatured ? (
                         <Link
                           href={`/projects/${project.slug}`}
@@ -239,29 +239,29 @@ export default function Projects() {
                         project.name
                       )}
                     </h3>
-                    <p className="mt-1.5 line-clamp-2 text-sm font-bold uppercase tracking-wide text-teal-300">
+                    <p className="mt-1 line-clamp-2 text-xs font-bold sm:text-[13px] uppercase tracking-wide text-teal-300">
                       {project.tagline}
                     </p>
 
                     {isFeatured ? (
                       <>
-                        <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-zinc-300">
+                        <p className="mt-2.5 line-clamp-3 text-[13px] leading-relaxed text-zinc-300">
                           {project.description}
                         </p>
-                        <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Technologies used">
+                        <ul className="mt-3.5 flex flex-wrap gap-1.5" aria-label="Technologies used">
                           {project.technologies.slice(0, 5).map((tech) => (
                             <li
                               key={tech}
-                              className="glass-pill rounded-full px-3 py-1.5 text-xs font-semibold text-zinc-100"
+                              className="glass-pill rounded-full px-2.5 py-1 text-[11px] font-semibold text-zinc-100"
                             >
                               {tech}
                             </li>
                           ))}
                         </ul>
-                        <div className="mt-6 flex flex-wrap gap-2.5">
+                        <div className="mt-5 flex flex-wrap gap-2">
                           <Link
                             href={`/projects/${project.slug}`}
-                            className="rounded-full bg-teal-400 px-5 py-2.5 text-sm font-black text-black transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-teal-200"
+                            className="rounded-full bg-teal-400 px-4 py-2 text-[13px] font-black text-black transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-teal-200"
                           >
                             View case study →
                           </Link>
@@ -270,7 +270,7 @@ export default function Projects() {
                               href={project.github}
                               target="_blank"
                               rel="noreferrer"
-                              className="glass-pill rounded-full px-5 py-2.5 text-sm font-bold text-zinc-100 transition hover:border-teal-300/50 hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
+                              className="glass-pill rounded-full px-4 py-2 text-[13px] font-bold text-zinc-100 transition hover:border-teal-300/50 hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
                             >
                               GitHub
                             </a>
@@ -280,7 +280,7 @@ export default function Projects() {
                               href={project.demo}
                               target="_blank"
                               rel="noreferrer"
-                              className="glass-pill rounded-full px-5 py-2.5 text-sm font-bold text-zinc-100 transition hover:border-teal-300/50 hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
+                              className="glass-pill rounded-full px-4 py-2 text-[13px] font-bold text-zinc-100 transition hover:border-teal-300/50 hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
                             >
                               Live demo
                             </a>
@@ -355,7 +355,7 @@ export default function Projects() {
               onClick={() => setActive(index)}
               aria-label={`Feature ${project.name}`}
               aria-current={index === active}
-              className={`group relative h-16 w-28 shrink-0 overflow-hidden rounded-xl border transition duration-300 focus-visible:outline-2 focus-visible:outline-teal-400 ${
+              className={`group relative h-14 w-24 shrink-0 overflow-hidden rounded-xl border transition duration-300 focus-visible:outline-2 focus-visible:outline-teal-400 ${
                 index === active
                   ? "border-teal-300"
                   : "border-white/10 opacity-55 hover:opacity-100 hover:border-teal-300/50"
@@ -365,7 +365,7 @@ export default function Projects() {
                 src={project.image}
                 alt=""
                 fill
-                sizes="112px"
+                sizes="96px"
                 quality={90}
                 className="object-cover transition duration-300 group-hover:scale-105"
               />
