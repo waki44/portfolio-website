@@ -113,29 +113,13 @@ export default function Projects() {
           0%, 100% { translate: 0 0; }
           50% { translate: 0 -12px; }
         }
-        .p3d-ring { animation: p3d-spin 26s linear infinite; }
-        .p3d-ring-rev { animation: p3d-spin-rev 38s linear infinite; }
-        @keyframes p3d-spin { to { transform: rotateX(72deg) rotateZ(360deg); } }
-        @keyframes p3d-spin-rev { to { transform: rotateX(72deg) rotateZ(-360deg); } }
-        .p3d-pulse { animation: p3d-pulse 3.6s ease-in-out infinite; }
-        @keyframes p3d-pulse {
-          0%, 100% { opacity: 0.55; scale: 1; }
-          50% { opacity: 0.95; scale: 1.05; }
-        }
         @media (prefers-reduced-motion: reduce) {
           .p3d-card { transition: none; }
-          .p3d-float, .p3d-ring, .p3d-ring-rev, .p3d-pulse { animation: none; }
+          .p3d-float { animation: none; }
         }
       `}</style>
 
       <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
-        {/* Ambient teal / blue light */}
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-          <div className="absolute left-1/2 top-[38%] h-[520px] w-[820px] max-w-[110vw] -translate-x-1/2 rounded-full bg-teal-500/12 blur-[130px]" />
-          <div className="absolute left-[8%] top-[55%] h-72 w-72 rounded-full bg-sky-500/10 blur-[110px]" />
-          <div className="absolute right-[6%] top-[30%] h-72 w-72 rounded-full bg-emerald-400/10 blur-[110px]" />
-        </div>
-
         <Reveal>
           <SectionHeading
             id="projects-heading"
@@ -169,19 +153,6 @@ export default function Projects() {
           }}
           className="p3d-stage relative mx-auto h-[660px] w-full max-w-6xl outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 sm:h-[760px]"
         >
-          {/* Holographic platform under the featured project */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute bottom-[46px] left-1/2 h-[210px] w-[min(620px,88vw)] -translate-x-1/2 sm:bottom-[38px]"
-            style={{ transformStyle: "preserve-3d" }}
-          >
-            <div className="p3d-pulse absolute inset-0 rounded-[50%] bg-[radial-gradient(ellipse_at_center,rgba(45,212,191,0.32),rgba(14,165,233,0.10)_55%,transparent_72%)] blur-md" />
-            <div className="p3d-ring absolute inset-0 rounded-[50%] border-2 border-dashed border-teal-300/50 shadow-[0_0_36px_rgba(45,212,191,0.35),inset_0_0_36px_rgba(45,212,191,0.18)]" />
-            <div className="p3d-ring-rev absolute inset-[13%] rounded-[50%] border border-sky-300/40" />
-            <div className="absolute inset-[27%] rounded-[50%] border border-teal-200/30 bg-teal-400/5" />
-            <div className="absolute inset-[42%] rounded-[50%] bg-teal-300/15 blur-sm" />
-          </div>
-
           {projects.map((project, index) => {
             const offset = circularOffset(index, active, total);
             const slot = SLOTS[offset];

@@ -1,5 +1,4 @@
 import Hero from "@/components/Hero";
-import ScrollParticles from "@/components/ScrollParticles";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
@@ -33,7 +32,6 @@ export default function Home() {
           __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c"),
         }}
       />
-      <ScrollParticles />
       <Hero />
       <About />
       <Skills />

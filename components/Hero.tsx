@@ -15,11 +15,11 @@ export function openChat() {
    then floats gently and follows the mouse with its own depth. */
 const tags = [
   { label: "BillMind", icon: "▤", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-2 top-[30%] lg:left-[48%] lg:top-[31%]" },
-  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-2 top-[30%] lg:right-[5%] lg:top-[32%]" },
-  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-2 top-[52%] lg:left-[46%] lg:top-[54%]" },
-  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-2 top-[52%] lg:right-[7%] lg:top-[55%]" },
-  { label: "LLM Agents", icon: "✦", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "bottom-[26%] left-2 lg:bottom-[19%] lg:left-[47%]" },
-  { label: "FastAPI", icon: "⚡", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "bottom-[26%] right-2 lg:bottom-[17%] lg:right-[9%]" },
+  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-2 top-[30%] lg:right-[10%] lg:top-[32%]" },
+  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-2 top-[44%] lg:left-[46%] lg:top-[54%]" },
+  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-2 top-[44%] lg:right-[7%] lg:top-[55%]" },
+  { label: "LLM Agents", icon: "✦", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "hidden lg:bottom-[19%] lg:left-[47%] lg:block" },
+  { label: "FastAPI", icon: "⚡", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "hidden lg:bottom-[17%] lg:right-[9%] lg:block" },
 ];
 
 const backdrop = "PORTFOLIO".split("");
@@ -99,7 +99,7 @@ export default function Hero() {
           On load each letter builds in one by one. */}
       <p
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-10 z-[15] -translate-x-1/2 select-none whitespace-nowrap text-[16.5vw] font-black leading-none tracking-[-0.03em] lg:top-8 lg:text-[17vw]"
+        className="pointer-events-none absolute left-1/2 top-10 z-[15] -translate-x-1/2 select-none whitespace-nowrap text-[16.5vw] font-black leading-none tracking-normal lg:top-8 lg:text-[15.9vw]"
       >
         {backdrop.map((letter, index) => (
           <span
@@ -108,7 +108,7 @@ export default function Hero() {
             className={
               index < 4
                 ? "animate-hero-letter inline-block text-zinc-100"
-                : "animate-hero-letter inline-block text-transparent [-webkit-text-stroke:2px_rgba(204,251,241,0.75)]"
+                : "animate-hero-letter inline-block text-transparent [-webkit-text-stroke:1.5px_rgba(204,251,241,0.75)]"
             }
           >
             {letter}
@@ -126,13 +126,13 @@ export default function Hero() {
           fill
           priority
           sizes="(min-width: 1024px) 540px, 88vw"
-          className="object-cover object-[50%_12%] [mask-image:radial-gradient(ellipse_68%_66%_at_50%_40%,black_52%,transparent_96%)] lg:[mask-image:radial-gradient(ellipse_66%_62%_at_50%_42%,black_46%,transparent_95%)]"
+          className="object-cover object-[50%_12%] [mask-image:radial-gradient(ellipse_64%_62%_at_50%_42%,black_40%,transparent_90%)] lg:[mask-image:radial-gradient(ellipse_62%_60%_at_50%_44%,black_36%,transparent_88%)]"
         />
         {/* Edge fade: darkens only the photo's outer marble edges so
             they melt into the black background. Face stays untouched. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_68%_66%_at_50%_40%,transparent_48%,rgba(0,0,0,0.55)_78%,#000_100%)] lg:bg-[radial-gradient(ellipse_66%_62%_at_50%_42%,transparent_42%,rgba(0,0,0,0.6)_76%,#000_100%)]"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_64%_62%_at_50%_42%,transparent_38%,rgba(0,0,0,0.65)_72%,#000_100%)] lg:bg-[radial-gradient(ellipse_62%_60%_at_50%_44%,transparent_34%,rgba(0,0,0,0.7)_70%,#000_100%)]"
         />
       </div>
 
@@ -191,10 +191,10 @@ export default function Hero() {
           <span className="mb-3 block text-sm font-bold uppercase tracking-[0.32em] text-teal-300">
             Syed Waqar Raza Zaidi
           </span>
-          <span className="block text-5xl text-white sm:text-6xl xl:text-7xl">
+          <span className="block whitespace-nowrap text-[clamp(2rem,8.1vw,3rem)] text-white sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
             AI Engineer <span className="font-light text-teal-300">|</span>
           </span>
-          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-5xl text-transparent sm:text-6xl xl:text-[4.35rem]">
+          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-[clamp(2rem,8.1vw,3rem)] text-transparent sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
             Software Engineer
           </span>
         </h1>
