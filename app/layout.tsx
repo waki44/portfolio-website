@@ -4,9 +4,6 @@ import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ChatWidget from "@/components/ChatWidget";
-import ModelLoader from "@/components/ModelLoader";
-import TrainingPanel from "@/components/TrainingPanel";
-import ClickSmoke from "@/components/ClickSmoke";
 import { profile } from "@/data/profile";
 
 const siteUrl = "https://syedwaqarraza.vercel.app";
@@ -197,10 +194,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body className="flex min-h-full flex-col bg-black font-sans text-zinc-100">
-        <ModelLoader />
-        <TrainingPanel />
-        <ClickSmoke />
-        {/* Film-grain texture overlay, above content but below the loader. */}
+        {/* Film-grain texture overlay. */}
         <div aria-hidden="true" className="grain pointer-events-none fixed inset-0 z-[90]" />
         <a
           href="#main"

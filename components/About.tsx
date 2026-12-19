@@ -13,7 +13,7 @@ export default function About() {
                 aria-hidden="true"
                 className="animate-hero-float glass-pill absolute right-6 top-6 hidden rounded-2xl px-4 py-2 text-xs font-semibold text-zinc-100 sm:block"
               >
-                <span className="mr-2 text-teal-300">✦</span>AI Engineer
+                AI Engineer
               </span>
               <p className="max-w-2xl text-[15px] font-normal leading-7 text-zinc-300 sm:text-base sm:leading-8">
                 {profile.summary}

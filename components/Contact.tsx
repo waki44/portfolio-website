@@ -107,17 +107,6 @@ export default function Contact() {
                 </a>
               </div>
               <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
-                <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">Instagram</h3>
-                <a
-                  href={profile.instagram.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-1 block break-all text-base font-bold text-white transition hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
-                >
-                  {profile.instagram.label}
-                </a>
-              </div>
-              <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
                 <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">Location</h3>
                 <p className="mt-1 text-base font-bold text-white">{profile.location}</p>
               </div>

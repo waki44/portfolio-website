@@ -14,11 +14,10 @@ const WELCOME: ChatMessage = {
 };
 
 const SUGGESTED_QUESTIONS = [
-  "Summarise Syed's professional background",
-  "What programming languages does Syed know?",
-  "What AI projects has Syed completed?",
-  "Does Syed have leadership experience?",
-  "What is Syed's educational background?",
+  "Which project is closest to production?",
+  "What has Syed built with RAG and LLMs?",
+  "Is Syed open to internships or remote roles?",
+  "How can I contact Syed?",
 ];
 
 export default function ChatWidget() {

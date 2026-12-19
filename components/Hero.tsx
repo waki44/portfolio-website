@@ -4,22 +4,18 @@ import Image from "next/image";
 import { useEffect, useRef } from "react";
 import { profile } from "@/data/profile";
 
-export function openChat() {
-  window.dispatchEvent(new CustomEvent("open-chat"));
-}
-
 /* Glass tags floating around the photo, positioned like the approved
    mockup: BillMind/Clockwrk at shoulder height, RAG/Python mid-body,
    LLM Agents/FastAPI near the bottom. On mobile they hug the photo.
    Each tag flies in from its own direction on load (fromX/fromY),
    then floats gently and follows the mouse with its own depth. */
 const tags = [
-  { label: "BillMind", icon: "▤", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-[51%] top-[18.5rem] sm:left-2 sm:top-[29%] lg:left-[48%] lg:top-[31%]" },
-  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-1 top-[18.5rem] sm:right-2 sm:top-[29%] lg:right-[10%] lg:top-[32%]" },
-  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-[51%] top-[25rem] sm:left-2 sm:top-[41%] lg:left-[46%] lg:top-[54%]" },
-  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-1 top-[25rem] sm:right-2 sm:top-[41%] lg:right-[7%] lg:top-[55%]" },
-  { label: "LLM Agents", icon: "✦", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "left-[51%] top-[31.5rem] sm:left-2 sm:top-[53%] lg:bottom-[19%] lg:left-[47%] lg:top-auto" },
-  { label: "FastAPI", icon: "⚡", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "right-1 top-[31.5rem] sm:right-2 sm:top-[53%] lg:bottom-[17%] lg:right-[9%] lg:top-auto" },
+  { label: "BillMind", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-[51%] top-[18.5rem] sm:left-2 sm:top-[29%] lg:left-[48%] lg:top-[31%]" },
+  { label: "Clockwrk", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-1 top-[18.5rem] sm:right-2 sm:top-[29%] lg:right-[10%] lg:top-[32%]" },
+  { label: "RAG", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-[51%] top-[25rem] sm:left-2 sm:top-[41%] lg:left-[46%] lg:top-[54%]" },
+  { label: "Python", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-1 top-[25rem] sm:right-2 sm:top-[41%] lg:right-[7%] lg:top-[55%]" },
+  { label: "LLM Agents", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "left-[51%] top-[31.5rem] sm:left-2 sm:top-[53%] lg:bottom-[19%] lg:left-[47%] lg:top-auto" },
+  { label: "FastAPI", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "right-1 top-[31.5rem] sm:right-2 sm:top-[53%] lg:bottom-[17%] lg:right-[9%] lg:top-auto" },
 ];
 
 const backdrop = "PORTFOLIO".split("");
@@ -172,7 +168,6 @@ export default function Hero() {
               style={{ animationDelay: tag.delay }}
               className="animate-hero-float flex items-center gap-1.5 rounded-2xl border border-white/15 bg-white/[0.06] px-2.5 py-1 text-[10px] sm:gap-2 font-semibold text-zinc-100 shadow-[0_10px_36px_rgba(0,0,0,0.55)] backdrop-blur-md sm:px-5 sm:py-3 sm:text-base"
             >
-              <span aria-hidden="true" className="text-teal-300">{tag.icon}</span>
               {tag.label}
             </span>
           </span>
@@ -236,13 +231,6 @@ export default function Hero() {
           >
             Download CV
           </a>
-          <button
-            type="button"
-            onClick={openChat}
-            className="whitespace-nowrap rounded-full border border-teal-400/70 px-3 py-2.5 text-[10px] sm:px-8 sm:py-4 sm:text-sm font-semibold text-teal-200 transition hover:bg-teal-950"
-          >
-            Chat With My AI Assistant
-          </button>
         </div>
 
         {/* Bottom strip scaled for mobile: same elements as desktop */}
