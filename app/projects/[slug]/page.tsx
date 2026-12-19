@@ -40,7 +40,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   if (!project) notFound();
 
   return (
-    <article className="section-glow relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+    <article className="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
       <Link
         href="/#projects"
         className="glass-pill relative inline-flex items-center rounded-full px-5 py-2.5 text-sm font-bold text-teal-200 transition hover:border-teal-300/50 focus-visible:outline-2 focus-visible:outline-teal-400"

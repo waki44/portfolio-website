@@ -21,7 +21,7 @@ const highlights = [
 
 export default function Leadership() {
   return (
-    <section id="leadership" aria-labelledby="leadership-heading" className="section-glow scroll-mt-20 bg-black">
+    <section id="leadership" aria-labelledby="leadership-heading" className="scroll-mt-20 overflow-hidden bg-black">
       <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading

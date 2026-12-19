@@ -3,7 +3,7 @@ import { experience } from "@/data/profile";
 
 export default function Experience() {
   return (
-    <section id="experience" aria-labelledby="experience-heading" className="section-glow section-glow-alt scroll-mt-20 bg-black">
+    <section id="experience" aria-labelledby="experience-heading" className="scroll-mt-20 overflow-hidden bg-black">
       <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading id="experience-heading" eyebrow="Experience" title="Experience" />

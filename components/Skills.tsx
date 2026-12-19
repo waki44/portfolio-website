@@ -4,7 +4,7 @@ import { skillGroups } from "@/data/profile";
 
 export default function Skills() {
   return (
-    <section id="skills" aria-labelledby="skills-heading" className="section-glow section-glow-alt scroll-mt-20 bg-black">
+    <section id="skills" aria-labelledby="skills-heading" className="scroll-mt-20 overflow-hidden bg-black">
       <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading

@@ -6,7 +6,7 @@ const linkClass =
 
 export default function Footer() {
   return (
-    <footer className="section-glow border-t border-white/10 bg-black">
+    <footer className="border-t border-white/10 bg-black">
       <div className="relative mx-auto flex max-w-7xl flex-col gap-8 px-4 py-14 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
         <div>
           <p className="text-xl font-black tracking-tight text-white">{profile.name}</p>
@@ -35,12 +35,6 @@ export default function Footer() {
             </li>
           </ul>
         </nav>
-      </div>
-      <div aria-hidden="true" className="relative overflow-hidden px-2 pb-2 pt-4 text-center">
-        <p className="whitespace-nowrap text-[12.5vw] font-black leading-none tracking-[-0.03em]">
-          <span className="text-zinc-100">WAQAR </span>
-          <span className="text-transparent [-webkit-text-stroke:2px_rgba(204,251,241,0.7)]">RAZA</span>
-        </p>
       </div>
       <div className="relative border-t border-white/10 py-5">
         <p className="mx-auto max-w-7xl px-4 text-xs font-medium text-zinc-500 sm:px-6 lg:px-8">

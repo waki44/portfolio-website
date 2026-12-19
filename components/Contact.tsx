@@ -55,7 +55,7 @@ export default function Contact() {
   const errorClass = "mt-1.5 text-sm text-red-600 dark:text-red-400";
 
   return (
-    <section id="contact" aria-labelledby="contact-heading" className="section-glow scroll-mt-20 bg-black">
+    <section id="contact" aria-labelledby="contact-heading" className="scroll-mt-20 overflow-hidden bg-black">
       <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading

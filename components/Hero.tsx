@@ -30,10 +30,6 @@ export default function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute right-[4%] top-1/4 h-[34rem] w-[34rem] rounded-full bg-teal-500/20 blur-[130px]"
       />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-teal-600/10 blur-[110px]"
-      />
 
       {/* Huge PORTFOLIO backdrop spanning the full width:
           PORT solid white, FOLIO outlined — exactly like the mockup. */}

@@ -1,6 +1,5 @@
 import Hero from "@/components/Hero";
 import ScrollParticles from "@/components/ScrollParticles";
-import Marquee from "@/components/Marquee";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
@@ -36,7 +35,6 @@ export default function Home() {
       />
       <ScrollParticles />
       <Hero />
-      <Marquee />
       <About />
       <Skills />
       <Projects />

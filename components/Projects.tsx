@@ -4,7 +4,7 @@ import { projects } from "@/data/projects";
 
 export default function Projects() {
   return (
-    <section id="projects" aria-labelledby="projects-heading" className="section-glow scroll-mt-20 bg-black">
+    <section id="projects" aria-labelledby="projects-heading" className="scroll-mt-20 overflow-hidden bg-black">
       <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading

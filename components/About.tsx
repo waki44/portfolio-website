@@ -3,7 +3,7 @@ import { profile, languages } from "@/data/profile";
 
 export default function About() {
   return (
-    <section id="about" aria-labelledby="about-heading" className="section-glow scroll-mt-20 bg-black">
+    <section id="about" aria-labelledby="about-heading" className="scroll-mt-20 overflow-hidden bg-black">
       <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading id="about-heading" eyebrow="About" title="About me" />

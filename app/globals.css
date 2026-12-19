@@ -267,15 +267,6 @@ body {
   }
 }
 
-/* MSA-inspired marquee strip */
-@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-.marquee-track { animation: marquee 28s linear infinite; }
-.marquee-track-rev { animation: marquee 34s linear infinite reverse; }
-.text-outline { color: transparent; -webkit-text-stroke: 1px rgba(153,246,228,.55); }
-.no-scrollbar::-webkit-scrollbar { display:none; }
-.no-scrollbar { scrollbar-width:none; }
-@media (prefers-reduced-motion: reduce) { .marquee-track,.marquee-track-rev{animation:none} }
-
 /* Hero-matched section design system (19 Dec 2026 redesign):
    black + teal, huge headings, glass cards, floating-tag pills. */
 .glass-card {
@@ -295,12 +286,6 @@ body {
   background: rgba(255,255,255,.05);
   backdrop-filter: blur(10px);
 }
-.section-glow { position: relative; overflow: hidden; }
-.section-glow::before {
-  content: ""; position: absolute; pointer-events: none;
-  width: 34rem; height: 34rem; border-radius: 9999px;
-  background: radial-gradient(circle, rgba(20,184,166,.16), transparent 65%);
-  filter: blur(70px); top: -12rem; right: -10rem;
-}
-.section-glow-alt::before { right: auto; left: -12rem; background: radial-gradient(circle, rgba(16,185,129,.13), transparent 65%); }
 @media (prefers-reduced-motion: reduce) { .glass-card-hover:hover { transform: none; } }
+.no-scrollbar::-webkit-scrollbar { display:none; }
+.no-scrollbar { scrollbar-width:none; }
