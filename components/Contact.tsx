@@ -212,7 +212,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status.kind === "submitting"}
-                className="mt-7 inline-flex items-center rounded-full bg-teal-400 px-8 py-4 text-sm font-bold text-black shadow-[0_12px_40px_rgba(45,212,191,0.35)] transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400 disabled:cursor-not-allowed disabled:opacity-60"
+                className="mt-7 inline-flex items-center rounded-full bg-teal-400 px-8 py-4 text-sm font-bold text-black transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status.kind === "submitting" ? "Sending…" : "Send message"}
               </button>

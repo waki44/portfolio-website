@@ -200,8 +200,8 @@ export default function Projects() {
                 <div
                   className={`p3d-float glass-card relative overflow-hidden rounded-[1.8rem] ${
                     isFeatured
-                      ? "border-teal-300/45 max-md:bg-[#070b0a] shadow-[0_36px_90px_rgba(0,0,0,0.65),0_0_0_1px_rgba(94,234,212,0.18),0_24px_70px_rgba(20,184,166,0.28)]"
-                      : "cursor-pointer hover:border-teal-300/50 hover:shadow-[0_28px_70px_rgba(0,0,0,0.6),0_0_44px_rgba(45,212,191,0.35)]"
+                      ? "border-teal-300/45 max-md:bg-[#070b0a] shadow-[0_36px_90px_rgba(0,0,0,0.65)]"
+                      : "cursor-pointer hover:border-teal-300/50"
                   }`}
                   style={{ animationDelay: `${(index % 5) * 0.7}s` }}
                 >
@@ -261,7 +261,7 @@ export default function Projects() {
                         <div className="mt-6 flex flex-wrap gap-2.5">
                           <Link
                             href={`/projects/${project.slug}`}
-                            className="rounded-full bg-teal-400 px-5 py-2.5 text-sm font-black text-black shadow-[0_10px_34px_rgba(45,212,191,0.4)] transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-teal-200"
+                            className="rounded-full bg-teal-400 px-5 py-2.5 text-sm font-black text-black transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-teal-200"
                           >
                             View case study →
                           </Link>
@@ -305,7 +305,7 @@ export default function Projects() {
             type="button"
             onClick={() => go(-1)}
             aria-label={`Previous project: ${projects[(active - 1 + total) % total].name}`}
-            className="glass-pill flex h-11 w-11 items-center justify-center rounded-full text-lg font-black text-teal-200 transition hover:border-teal-300/60 hover:shadow-[0_0_26px_rgba(45,212,191,0.4)] focus-visible:outline-2 focus-visible:outline-teal-400"
+            className="glass-pill flex h-11 w-11 items-center justify-center rounded-full text-lg font-black text-teal-200 transition hover:border-teal-300/60 focus-visible:outline-2 focus-visible:outline-teal-400"
           >
             ←
           </button>
@@ -320,7 +320,7 @@ export default function Projects() {
                 onClick={() => setActive(index)}
                 className={`h-2.5 rounded-full transition-all duration-500 focus-visible:outline-2 focus-visible:outline-teal-400 ${
                   index === active
-                    ? "w-9 bg-teal-300 shadow-[0_0_14px_rgba(94,234,212,0.9)]"
+                    ? "w-9 bg-teal-300"
                     : "w-2.5 bg-zinc-600 hover:bg-teal-400/70"
                 }`}
               />
@@ -330,7 +330,7 @@ export default function Projects() {
             type="button"
             onClick={() => go(1)}
             aria-label={`Next project: ${projects[(active + 1) % total].name}`}
-            className="glass-pill flex h-11 w-11 items-center justify-center rounded-full text-lg font-black text-teal-200 transition hover:border-teal-300/60 hover:shadow-[0_0_26px_rgba(45,212,191,0.4)] focus-visible:outline-2 focus-visible:outline-teal-400"
+            className="glass-pill flex h-11 w-11 items-center justify-center rounded-full text-lg font-black text-teal-200 transition hover:border-teal-300/60 focus-visible:outline-2 focus-visible:outline-teal-400"
           >
             →
           </button>
@@ -357,7 +357,7 @@ export default function Projects() {
               aria-current={index === active}
               className={`group relative h-16 w-28 shrink-0 overflow-hidden rounded-xl border transition duration-300 focus-visible:outline-2 focus-visible:outline-teal-400 ${
                 index === active
-                  ? "border-teal-300 shadow-[0_0_24px_rgba(45,212,191,0.45)]"
+                  ? "border-teal-300"
                   : "border-white/10 opacity-55 hover:opacity-100 hover:border-teal-300/50"
               }`}
             >

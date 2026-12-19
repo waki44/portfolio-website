@@ -64,7 +64,7 @@ export function SectionHeading({
       </p>
       <div className="relative max-w-3xl pt-8 sm:pt-12">
         <p className="glass-pill inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">
-          <span aria-hidden="true" className="h-2 w-2 rounded-full bg-teal-300 shadow-[0_0_10px_rgba(94,234,212,0.9)]" />
+          <span aria-hidden="true" className="h-2 w-2 rounded-full bg-teal-300" />
           {eyebrow}
         </p>
         <h2

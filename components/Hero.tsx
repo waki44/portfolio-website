@@ -181,7 +181,7 @@ export default function Hero() {
           style={{ animationDelay: "0.55s" }}
           className="animate-fade-up inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-2.5 py-1.5 text-[10px] leading-snug text-zinc-200 backdrop-blur sm:gap-2.5 sm:px-4 sm:py-2 sm:text-sm"
         >
-          <span aria-hidden="true" className="h-2 w-2 rounded-full bg-teal-300 shadow-[0_0_10px_rgba(94,234,212,0.9)]" />
+          <span aria-hidden="true" className="h-2 w-2 rounded-full bg-teal-300" />
           Available for new projects
         </p>
 
@@ -220,7 +220,7 @@ export default function Hero() {
         >
           <a
             href="#projects"
-            className="rounded-full bg-teal-400 px-4 py-2.5 text-[11px] sm:px-8 sm:py-4 sm:text-sm font-bold text-black shadow-[0_12px_40px_rgba(45,212,191,0.35)] transition hover:bg-teal-300"
+            className="rounded-full bg-teal-400 px-4 py-2.5 text-[11px] sm:px-8 sm:py-4 sm:text-sm font-bold text-black transition hover:bg-teal-300"
           >
             View My Work →
           </a>

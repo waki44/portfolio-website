@@ -34,7 +34,7 @@ export default function Nav() {
         >
           <span
             aria-hidden="true"
-            className="flex h-10 w-10 items-center justify-center rounded-2xl bg-teal-400 text-xs font-black tracking-wide text-black shadow-[0_10px_30px_rgba(45,212,191,0.35)]"
+            className="flex h-10 w-10 items-center justify-center rounded-2xl bg-teal-400 text-xs font-black tracking-wide text-black"
           >
             {profile.initials}
           </span>

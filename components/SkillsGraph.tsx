@@ -137,9 +137,9 @@ export default function SkillsGraph() {
               onBlur={() => setHoveredId(null)}
               className={`absolute z-10 -translate-x-1/2 -translate-y-1/2 rounded-full border px-3 py-1.5 font-mono text-[11px] transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-teal-400 sm:text-xs ${
                 isCenter
-                  ? "border-teal-400 bg-teal-400 font-bold text-zinc-950 shadow-lg shadow-teal-400/30"
+                  ? "border-teal-400 bg-teal-400 font-bold text-zinc-950"
                   : isActive
-                    ? "border-teal-400 bg-zinc-900 text-teal-300 shadow-lg shadow-teal-400/20"
+                    ? "border-teal-400 bg-zinc-900 text-teal-300"
                     : "border-white/15 bg-white/[0.06] text-zinc-100 backdrop-blur hover:border-teal-300/50"
               } ${dimmed ? "opacity-40" : "opacity-100"}`}
               style={{ left: `${n.x}%`, top: `${n.y}%` }}

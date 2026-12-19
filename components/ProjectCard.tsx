@@ -6,9 +6,8 @@ import Link from "next/link";
 import type { Project } from "@/data/projects";
 
 /**
- * Project card as a "model card": 3D tilt following the mouse, a soft neon
- * glow behind it on hover. Tilt is desktop-only and disabled for
- * reduced motion.
+ * Project card as a "model card": 3D tilt following the mouse.
+ * Tilt is desktop-only and disabled for reduced motion.
  */
 export default function ProjectCard({ project }: { project: Project }) {
   const cardRef = useRef<HTMLElement | null>(null);
@@ -37,11 +36,6 @@ export default function ProjectCard({ project }: { project: Project }) {
 
   return (
     <div className="group relative h-full">
-      {/* Soft neon glow behind the card, visible on hover. */}
-      <div
-        aria-hidden="true"
-        className="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-r from-teal-400/25 to-emerald-500/20 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
-      />
       <article
         ref={cardRef}
         onMouseMove={onMove}

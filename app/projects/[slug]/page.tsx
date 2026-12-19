@@ -82,7 +82,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             href={project.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full bg-teal-400 px-7 py-3.5 text-sm font-bold text-black shadow-[0_12px_40px_rgba(45,212,191,0.35)] transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400"
+            className="inline-flex items-center rounded-full bg-teal-400 px-7 py-3.5 text-sm font-bold text-black transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400"
           >
             {project.githubNote ? project.githubNote : "View on GitHub"}
           </a>

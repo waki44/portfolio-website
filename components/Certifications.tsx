@@ -14,7 +14,7 @@ export default function Certifications() {
               <div className="glass-card glass-card-hover flex h-full items-start gap-4 rounded-[1.75rem] p-6">
                 <span
                   aria-hidden="true"
-                  className="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-teal-400 text-black shadow-[0_10px_30px_rgba(45,212,191,0.35)]"
+                  className="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-teal-400 text-black"
                 >
                   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <circle cx="12" cy="8" r="6" />
