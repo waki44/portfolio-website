@@ -15,7 +15,7 @@ export default function About() {
               >
                 <span className="mr-2 text-teal-300">✦</span>AI Engineer
               </span>
-              <p className="max-w-3xl text-xl font-medium leading-relaxed text-zinc-100 sm:text-2xl sm:leading-relaxed">
+              <p className="max-w-2xl text-[15px] font-normal leading-7 text-zinc-300 sm:text-base sm:leading-8">
                 {profile.summary}
               </p>
             </div>
@@ -33,7 +33,7 @@ export default function About() {
                 ))}
               </ul>
               <h3 className="mt-8 text-xs font-bold uppercase tracking-[0.3em] text-teal-300">Location</h3>
-              <p className="mt-3 text-lg font-bold text-white">{profile.location}</p>
+              <p className="mt-3 text-base font-medium text-zinc-100">{profile.location}</p>
             </div>
           </div>
         </Reveal>
