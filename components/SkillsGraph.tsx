@@ -82,7 +82,7 @@ export default function SkillsGraph() {
     <div>
       <div
         ref={containerRef}
-        className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-950/60 sm:aspect-[16/10]"
+        className="glass-card relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] sm:aspect-[16/10]"
       >
         {/* Edges */}
         <svg
@@ -140,7 +140,7 @@ export default function SkillsGraph() {
                   ? "border-teal-400 bg-teal-400 font-bold text-zinc-950 shadow-lg shadow-teal-400/30"
                   : isActive
                     ? "border-teal-400 bg-zinc-900 text-teal-300 shadow-lg shadow-teal-400/20"
-                    : "border-zinc-700 bg-zinc-900 text-zinc-200 hover:border-zinc-500"
+                    : "border-white/15 bg-white/[0.06] text-zinc-100 backdrop-blur hover:border-teal-300/50"
               } ${dimmed ? "opacity-40" : "opacity-100"}`}
               style={{ left: `${n.x}%`, top: `${n.y}%` }}
             >
@@ -151,9 +151,9 @@ export default function SkillsGraph() {
       </div>
 
       {/* Detail panel */}
-      <div className="mt-6 rounded-2xl border border-zinc-800 bg-zinc-950/60 p-5" aria-live="polite">
-        <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-300">{selected.group}</p>
-        <h3 className="mt-1 font-mono text-lg font-bold text-zinc-50">{selected.label}</h3>
+      <div className="glass-card mt-6 rounded-[1.75rem] p-6 sm:p-8" aria-live="polite">
+        <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">{selected.group}</p>
+        <h3 className="mt-2 text-2xl font-black tracking-tight text-white">{selected.label}</h3>
         <p className="mt-2 text-sm leading-relaxed text-zinc-200">{selected.detail}</p>
         <div className="mt-4 flex flex-wrap gap-1.5">
           {neighborsOf(selected.id).map((n) => (
@@ -161,7 +161,7 @@ export default function SkillsGraph() {
               key={n.id}
               type="button"
               onClick={() => setSelectedId(n.id)}
-              className="rounded-full border border-zinc-700 px-2.5 py-0.5 text-xs font-medium text-zinc-300 transition hover:border-teal-400 hover:text-teal-300 focus-visible:outline-2 focus-visible:outline-teal-400"
+              className="glass-pill rounded-full px-3 py-1.5 text-xs font-semibold text-zinc-200 transition hover:border-teal-400 hover:text-teal-300 focus-visible:outline-2 focus-visible:outline-teal-400"
             >
               {n.label}
             </button>

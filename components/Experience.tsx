@@ -3,23 +3,32 @@ import { experience } from "@/data/profile";
 
 export default function Experience() {
   return (
-    <section id="experience" aria-labelledby="experience-heading" className="scroll-mt-20 bg-zinc-50 dark:bg-transparent">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+    <section id="experience" aria-labelledby="experience-heading" className="section-glow section-glow-alt scroll-mt-20 bg-black">
+      <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading id="experience-heading" eyebrow="Experience" title="Experience" />
         </Reveal>
         <div className="grid gap-6 md:grid-cols-2">
-          {experience.map((item) => (
+          {experience.map((item, i) => (
             <Reveal key={`${item.role}-${item.organisation}`} className="h-full">
-              <article className="h-full rounded-2xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-950">
-                <h3 className="text-lg font-semibold text-zinc-900 dark:text-zinc-50">{item.role}</h3>
-                <p className="mt-1 text-sm font-medium text-teal-400 dark:text-teal-300">
+              <article className="glass-card glass-card-hover relative h-full overflow-hidden rounded-[2rem] p-7 sm:p-9">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -right-2 -top-6 select-none text-[7rem] font-black leading-none text-transparent opacity-70 [-webkit-text-stroke:1px_rgba(94,234,212,0.22)]"
+                >
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <h3 className="relative max-w-[85%] text-2xl font-black tracking-tight text-white">{item.role}</h3>
+                <p className="relative mt-2 text-sm font-bold uppercase tracking-wide text-teal-300">
                   {item.organisation}
-                  {item.handle ? <span className="text-zinc-300 dark:text-zinc-200"> · {item.handle}</span> : null}
+                  {item.handle ? <span className="font-semibold normal-case tracking-normal text-zinc-400"> · {item.handle}</span> : null}
                 </p>
-                <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-200">
+                <ul className="relative mt-5 space-y-3 text-sm leading-relaxed text-zinc-300">
                   {item.points.map((point) => (
-                    <li key={point}>{point}</li>
+                    <li key={point} className="flex gap-3">
+                      <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-400" />
+                      <span>{point}</span>
+                    </li>
                   ))}
                 </ul>
               </article>

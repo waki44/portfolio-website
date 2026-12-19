@@ -275,3 +275,32 @@ body {
 .no-scrollbar::-webkit-scrollbar { display:none; }
 .no-scrollbar { scrollbar-width:none; }
 @media (prefers-reduced-motion: reduce) { .marquee-track,.marquee-track-rev{animation:none} }
+
+/* Hero-matched section design system (19 Dec 2026 redesign):
+   black + teal, huge headings, glass cards, floating-tag pills. */
+.glass-card {
+  border: 1px solid rgba(255,255,255,.10);
+  background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.02));
+  box-shadow: 0 24px 60px rgba(0,0,0,.45);
+  backdrop-filter: blur(14px);
+}
+.glass-card-hover { transition: transform .35s var(--ease-out), border-color .35s, box-shadow .35s; }
+.glass-card-hover:hover {
+  transform: translateY(-5px);
+  border-color: rgba(94,234,212,.45);
+  box-shadow: 0 28px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(94,234,212,.12), 0 18px 50px rgba(20,184,166,.14);
+}
+.glass-pill {
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.05);
+  backdrop-filter: blur(10px);
+}
+.section-glow { position: relative; overflow: hidden; }
+.section-glow::before {
+  content: ""; position: absolute; pointer-events: none;
+  width: 34rem; height: 34rem; border-radius: 9999px;
+  background: radial-gradient(circle, rgba(20,184,166,.16), transparent 65%);
+  filter: blur(70px); top: -12rem; right: -10rem;
+}
+.section-glow-alt::before { right: auto; left: -12rem; background: radial-gradient(circle, rgba(16,185,129,.13), transparent 65%); }
+@media (prefers-reduced-motion: reduce) { .glass-card-hover:hover { transform: none; } }

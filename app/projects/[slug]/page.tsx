@@ -40,21 +40,21 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   if (!project) notFound();
 
   return (
-    <article className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+    <article className="section-glow relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
       <Link
         href="/#projects"
-        className="inline-flex items-center text-sm font-medium text-emerald-600 hover:underline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:text-emerald-400"
+        className="glass-pill relative inline-flex items-center rounded-full px-5 py-2.5 text-sm font-bold text-teal-200 transition hover:border-teal-300/50 focus-visible:outline-2 focus-visible:outline-teal-400"
       >
         ← Back to projects
       </Link>
 
-      <header className="mt-8">
-        <h1 className="text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-4xl">{project.name}</h1>
-        <p className="mt-2 text-lg font-medium text-emerald-600 dark:text-emerald-400">{project.tagline}</p>
-        <p className="mt-4 text-base leading-relaxed text-zinc-600 dark:text-zinc-200">{project.description}</p>
+      <header className="relative mt-12">
+        <h1 className="max-w-4xl text-5xl font-black leading-[0.98] tracking-tight text-white sm:text-7xl">{project.name}<span aria-hidden="true" className="text-teal-400">.</span></h1>
+        <p className="mt-5 text-base font-bold uppercase tracking-wide text-teal-300 sm:text-lg">{project.tagline}</p>
+        <p className="mt-5 max-w-3xl text-lg leading-relaxed text-zinc-300">{project.description}</p>
       </header>
 
-      <div className="relative mt-8 aspect-[2/1] overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800">
+      <div className="glass-card relative mt-12 aspect-[2/1] overflow-hidden rounded-[2rem]">
         <Image
           src={project.image}
           alt={`${project.name} — project thumbnail`}
@@ -68,7 +68,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       {project.gallery ? (
         <div className="mt-8 flex gap-4 overflow-x-auto pb-2" aria-label="App screenshots">
           {project.gallery.map((src) => (
-            <div key={src} className="relative h-80 w-[156px] shrink-0 overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800">
+            <div key={src} className="glass-card relative h-80 w-[156px] shrink-0 overflow-hidden rounded-[1.5rem]">
               <Image src={src} alt={`${project.name} — app screenshot`} fill sizes="156px" className="object-cover object-top" />
             </div>
           ))}
@@ -81,7 +81,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             href={project.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
+            className="inline-flex items-center rounded-full bg-teal-400 px-7 py-3.5 text-sm font-bold text-black shadow-[0_12px_40px_rgba(45,212,191,0.35)] transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400"
           >
             {project.githubNote ? project.githubNote : "View on GitHub"}
           </a>
@@ -91,69 +91,69 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             href={project.demo}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full border border-zinc-300 px-5 py-2.5 text-sm font-semibold text-zinc-800 transition hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:border-zinc-700 dark:text-zinc-100 dark:hover:bg-zinc-900"
+            className="glass-pill inline-flex items-center rounded-full px-7 py-3.5 text-sm font-bold text-white transition hover:border-teal-300/50 hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400"
           >
             View live demo
           </a>
         ) : null}
         {!project.github && !project.demo ? (
-          <p className="text-sm text-zinc-300 dark:text-zinc-200">No public repository or live demo link provided for this project yet.</p>
+          <p className="text-sm text-zinc-400">No public repository or live demo link provided for this project yet.</p>
         ) : null}
       </div>
       {project.github && project.githubNote ? (
-        <p className="mt-3 text-sm text-zinc-300 dark:text-zinc-200">
+        <p className="mt-3 text-sm text-zinc-400">
           Note: an exact repository URL was not provided — the button above links to the GitHub profile.
         </p>
       ) : null}
 
-      <section aria-labelledby="project-problem" className="mt-12">
-        <h2 id="project-problem" className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">
+      <section aria-labelledby="project-problem" className="glass-card relative mt-8 rounded-[2rem] p-7 sm:p-10">
+        <h2 id="project-problem" className="text-3xl font-black tracking-tight text-white sm:text-4xl">
           The problem
         </h2>
-        <p className="mt-3 leading-relaxed text-zinc-600 dark:text-zinc-200">{project.problem}</p>
+        <p className="mt-3 leading-relaxed text-zinc-300">{project.problem}</p>
       </section>
 
-      <section aria-labelledby="project-contribution" className="mt-10">
-        <h2 id="project-contribution" className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">
+      <section aria-labelledby="project-contribution" className="glass-card relative mt-8 rounded-[2rem] p-7 sm:p-10">
+        <h2 id="project-contribution" className="text-3xl font-black tracking-tight text-white sm:text-4xl">
           My contribution
         </h2>
-        <p className="mt-3 leading-relaxed text-zinc-600 dark:text-zinc-200">{project.contribution}</p>
+        <p className="mt-3 leading-relaxed text-zinc-300">{project.contribution}</p>
       </section>
 
       {project.caseStudy ? (
-        <section aria-labelledby="project-case-study" className="mt-12">
-          <h2 id="project-case-study" className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">
+        <section aria-labelledby="project-case-study" className="glass-card relative mt-8 rounded-[2rem] p-7 sm:p-10">
+          <h2 id="project-case-study" className="text-3xl font-black tracking-tight text-white sm:text-4xl">
             Case study
           </h2>
           {project.caseStudy.map((part) => (
             <div key={part.heading} className="mt-6">
-              <h3 className="text-base font-semibold text-zinc-900 dark:text-zinc-50">{part.heading}</h3>
-              <p className="mt-2 leading-relaxed text-zinc-600 dark:text-zinc-200">{part.body}</p>
+              <h3 className="text-xl font-black tracking-tight text-white">{part.heading}</h3>
+              <p className="mt-2 leading-relaxed text-zinc-300">{part.body}</p>
             </div>
           ))}
         </section>
       ) : null}
 
-      <section aria-labelledby="project-features" className="mt-10">
-        <h2 id="project-features" className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">
+      <section aria-labelledby="project-features" className="glass-card relative mt-8 rounded-[2rem] p-7 sm:p-10">
+        <h2 id="project-features" className="text-3xl font-black tracking-tight text-white sm:text-4xl">
           Key features
         </h2>
-        <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-zinc-600 dark:text-zinc-200">
+        <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-zinc-300">
           {project.features.map((feature) => (
             <li key={feature}>{feature}</li>
           ))}
         </ul>
       </section>
 
-      <section aria-labelledby="project-tech" className="mt-10">
-        <h2 id="project-tech" className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">
+      <section aria-labelledby="project-tech" className="glass-card relative mt-8 rounded-[2rem] p-7 sm:p-10">
+        <h2 id="project-tech" className="text-3xl font-black tracking-tight text-white sm:text-4xl">
           Technologies
         </h2>
         <ul className="mt-3 flex flex-wrap gap-2" aria-label="Technologies used">
           {project.technologies.map((tech) => (
             <li
               key={tech}
-              className="rounded-full bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"
+              className="glass-pill rounded-full px-4 py-2 text-sm font-semibold text-zinc-100"
             >
               {tech}
             </li>

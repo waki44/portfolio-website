@@ -55,14 +55,29 @@ export function SectionHeading({
   description?: string;
 }) {
   return (
-    <div className="mb-10 max-w-2xl">
-      <p className="mb-2 font-mono text-sm font-semibold uppercase tracking-widest text-teal-400">
+    <div className="relative mb-12 sm:mb-16">
+      <p
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-8 left-0 select-none whitespace-nowrap text-[13vw] font-black uppercase leading-none tracking-tight text-transparent opacity-60 [-webkit-text-stroke:1px_rgba(94,234,212,0.16)] sm:-top-12 lg:text-[9rem]"
+      >
         {eyebrow}
       </p>
-      <h2 id={id} className="font-mono text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-4xl">
-        {title}
-      </h2>
-      {description ? <p className="mt-3 text-base leading-relaxed text-zinc-600 dark:text-zinc-200">{description}</p> : null}
+      <div className="relative max-w-3xl pt-8 sm:pt-12">
+        <p className="glass-pill inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">
+          <span aria-hidden="true" className="h-2 w-2 rounded-full bg-teal-300 shadow-[0_0_10px_rgba(94,234,212,0.9)]" />
+          {eyebrow}
+        </p>
+        <h2
+          id={id}
+          className="mt-5 text-5xl font-black leading-[0.98] tracking-tight text-white sm:text-6xl lg:text-7xl"
+        >
+          {title}
+          <span aria-hidden="true" className="text-teal-400">.</span>
+        </h2>
+        {description ? (
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">{description}</p>
+        ) : null}
+      </div>
     </div>
   );
 }

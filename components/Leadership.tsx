@@ -21,8 +21,8 @@ const highlights = [
 
 export default function Leadership() {
   return (
-    <section id="leadership" aria-labelledby="leadership-heading" className="scroll-mt-20">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+    <section id="leadership" aria-labelledby="leadership-heading" className="section-glow scroll-mt-20 bg-black">
+      <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading
             id="leadership-heading"
@@ -32,11 +32,12 @@ export default function Leadership() {
           />
         </Reveal>
         <ul className="grid gap-6 sm:grid-cols-2">
-          {highlights.map((item) => (
+          {highlights.map((item, i) => (
             <Reveal key={item.title} as="li" className="h-full">
-              <div className="h-full rounded-2xl border border-zinc-200 p-6 dark:border-zinc-800">
-                <h3 className="text-base font-semibold text-zinc-900 dark:text-zinc-50">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-200">{item.text}</p>
+              <div className="glass-card glass-card-hover relative h-full overflow-hidden rounded-[2rem] p-7 sm:p-9">
+                <span aria-hidden="true" className="text-sm font-black text-teal-400">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="mt-3 text-xl font-black tracking-tight text-white">{item.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-zinc-300">{item.text}</p>
               </div>
             </Reveal>
           ))}

@@ -4,8 +4,8 @@ import { skillGroups } from "@/data/profile";
 
 export default function Skills() {
   return (
-    <section id="skills" aria-labelledby="skills-heading" className="scroll-mt-20 bg-zinc-50 dark:bg-transparent">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+    <section id="skills" aria-labelledby="skills-heading" className="section-glow section-glow-alt scroll-mt-20 bg-black">
+      <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading
             id="skills-heading"
@@ -19,17 +19,22 @@ export default function Skills() {
         </Reveal>
         {/* Full skill list, kept compact below the graph so nothing a
             recruiter might search for is lost. */}
-        <Reveal className="mt-12">
-          <p className="mb-4 font-mono text-xs uppercase tracking-widest text-zinc-300">Full skill set</p>
-          <div className="space-y-4">
-            {skillGroups.map((group) => (
-              <div key={group.title}>
-                <p className="mb-2 text-xs font-semibold text-zinc-200">{group.title}</p>
-                <ul className="flex flex-wrap gap-1.5" aria-label={`${group.title} skills`}>
+        <Reveal className="mt-14">
+          <p className="mb-6 text-xs font-bold uppercase tracking-[0.3em] text-teal-300">Full skill set</p>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {skillGroups.map((group, i) => (
+              <div key={group.title} className="glass-card glass-card-hover rounded-[1.75rem] p-6">
+                <p className="flex items-baseline gap-3">
+                  <span aria-hidden="true" className="text-sm font-black text-teal-400">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <span className="text-base font-bold text-white">{group.title}</span>
+                </p>
+                <ul className="mt-4 flex flex-wrap gap-2" aria-label={`${group.title} skills`}>
                   {group.skills.map((skill) => (
                     <li
                       key={skill}
-                      className="rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-medium text-zinc-600 dark:bg-zinc-900 dark:text-zinc-200"
+                      className="glass-pill rounded-full px-3 py-1.5 text-xs font-semibold text-zinc-100 transition hover:border-teal-300/50 hover:text-teal-200"
                     >
                       {skill}
                     </li>

@@ -51,12 +51,12 @@ export default function Contact() {
   }
 
   const inputClass =
-    "w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 text-sm text-zinc-900 placeholder:text-zinc-200 focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-400/30 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100";
+    "w-full rounded-2xl border border-white/12 bg-black/50 px-5 py-4 text-sm font-medium text-white placeholder:text-zinc-500 backdrop-blur focus:border-teal-300 focus:outline-none focus:ring-2 focus:ring-teal-400/30";
   const errorClass = "mt-1.5 text-sm text-red-600 dark:text-red-400";
 
   return (
-    <section id="contact" aria-labelledby="contact-heading" className="scroll-mt-20 bg-zinc-50 dark:bg-transparent">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+    <section id="contact" aria-labelledby="contact-heading" className="section-glow scroll-mt-20 bg-black">
+      <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading
             id="contact-heading"
@@ -68,27 +68,27 @@ export default function Contact() {
 
         <div className="grid gap-10 lg:grid-cols-5">
           <Reveal className="lg:col-span-2">
-            <div className="space-y-6">
-              <div>
-                <h3 className="text-sm font-semibold uppercase tracking-widest text-zinc-300 dark:text-zinc-200">Email</h3>
+            <div className="grid gap-4">
+              <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
+                <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">Email</h3>
                 <a
                   href={`mailto:${profile.email}`}
-                  className="mt-1 block break-all text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
+                  className="mt-1 block break-all text-base font-bold text-white transition hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
                 >
                   {profile.email}
                 </a>
               </div>
-              <div>
-                <h3 className="text-sm font-semibold uppercase tracking-widest text-zinc-300 dark:text-zinc-200">Phone</h3>
+              <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
+                <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">Phone</h3>
                 <a
                   href={profile.phone.href}
-                  className="mt-1 block text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
+                  className="mt-1 block text-base font-bold text-white transition hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
                 >
                   {profile.phone.display}
                 </a>
               </div>
-              <div>
-                <h3 className="text-sm font-semibold uppercase tracking-widest text-zinc-300 dark:text-zinc-200">GitHub</h3>
+              <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
+                <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">GitHub</h3>
                 <ul className="mt-1 space-y-1">
                   {profile.github.map((g) => (
                     <li key={g.url}>
@@ -96,7 +96,7 @@ export default function Contact() {
                         href={g.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
+                        className="text-base font-bold text-white transition hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
                       >
                         {g.label}
                       </a>
@@ -104,40 +104,40 @@ export default function Contact() {
                   ))}
                 </ul>
               </div>
-              <div>
-                <h3 className="text-sm font-semibold uppercase tracking-widest text-zinc-300 dark:text-zinc-200">LinkedIn</h3>
+              <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
+                <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">LinkedIn</h3>
                 <a
                   href={profile.linkedin.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-1 block break-all text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
+                  className="mt-1 block break-all text-base font-bold text-white transition hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
                 >
                   {profile.linkedin.label}
                 </a>
               </div>
-              <div>
-                <h3 className="text-sm font-semibold uppercase tracking-widest text-zinc-300 dark:text-zinc-200">Instagram</h3>
+              <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
+                <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">Instagram</h3>
                 <a
                   href={profile.instagram.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-1 block break-all text-base font-medium text-teal-400 hover:underline focus-visible:outline-2 focus-visible:outline-teal-400 dark:text-teal-300"
+                  className="mt-1 block break-all text-base font-bold text-white transition hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
                 >
                   {profile.instagram.label}
                 </a>
               </div>
-              <div>
-                <h3 className="text-sm font-semibold uppercase tracking-widest text-zinc-300 dark:text-zinc-200">Location</h3>
-                <p className="mt-1 text-base text-zinc-600 dark:text-zinc-200">{profile.location}</p>
+              <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
+                <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">Location</h3>
+                <p className="mt-1 text-base font-bold text-white">{profile.location}</p>
               </div>
             </div>
           </Reveal>
 
           <Reveal className="lg:col-span-3">
-            <form onSubmit={onSubmit} noValidate className="rounded-2xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-950 sm:p-8">
+            <form onSubmit={onSubmit} noValidate className="glass-card relative rounded-[2rem] p-7 sm:p-10">
               <div className="grid gap-5 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="contact-name" className="mb-1.5 block text-sm font-medium text-zinc-800 dark:text-zinc-200">
+                  <label htmlFor="contact-name" className="mb-2 block text-sm font-bold text-zinc-100">
                     Name
                   </label>
                   <input
@@ -159,7 +159,7 @@ export default function Contact() {
                   ) : null}
                 </div>
                 <div>
-                  <label htmlFor="contact-email" className="mb-1.5 block text-sm font-medium text-zinc-800 dark:text-zinc-200">
+                  <label htmlFor="contact-email" className="mb-2 block text-sm font-bold text-zinc-100">
                     Email
                   </label>
                   <input
@@ -183,7 +183,7 @@ export default function Contact() {
               </div>
 
               <div className="mt-5">
-                <label htmlFor="contact-message" className="mb-1.5 block text-sm font-medium text-zinc-800 dark:text-zinc-200">
+                <label htmlFor="contact-message" className="mb-2 block text-sm font-bold text-zinc-100">
                   Message
                 </label>
                 <textarea
@@ -232,7 +232,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status.kind === "submitting"}
-                className="mt-6 inline-flex items-center rounded-full bg-emerald-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-emerald-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400 disabled:cursor-not-allowed disabled:opacity-60"
+                className="mt-7 inline-flex items-center rounded-full bg-teal-400 px-8 py-4 text-sm font-bold text-black shadow-[0_12px_40px_rgba(45,212,191,0.35)] transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status.kind === "submitting" ? "Sending…" : "Send message"}
               </button>
