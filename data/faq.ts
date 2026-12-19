@@ -8,7 +8,7 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "Is Syed available for internships and roles?",
     answer:
-      "Yes — he is open to an AI internship in Islamabad, AI Engineer and Python Developer roles, and freelance projects, including remote work.",
+      "Yes — he was selected for the Clockwrk AI internship in December 2026, and remains open to AI Engineer and Python Developer roles and freelance projects, including remote work.",
   },
   {
     question: "Does Syed work remotely?",

@@ -111,6 +111,14 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
+    role: "AI Intern (selected December 2026)",
+    organisation: "Clockwrk",
+    points: [
+      "Selected for the Clockwrk AI internship after a trial task and walkthrough in December 2026.",
+      "Built the Clockwrk Question Bot: a grounded RAG chatbot answering only from clockwrk.io public pages with source links, refusing uncovered and off-topic questions — 14/15 tests passed at $0 in no-API mode, 15/15 with Gemini embeddings.",
+    ],
+  },
+  {
     role: "Tech Lead & Content Creator",
     organisation: "Duo Byte AI",
     handle: "@duobyte_AI",

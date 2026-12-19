@@ -2,7 +2,7 @@
 
 ## Is Syed available for internships and roles?
 
-Yes — he is open to an AI internship in Islamabad, AI Engineer and Python Developer roles, and freelance projects, including remote work.
+Yes — he was selected for the Clockwrk AI internship in December 2026, and remains open to AI Engineer and Python Developer roles and freelance projects, including remote work.
 
 ## Does Syed work remotely?
 

@@ -188,15 +188,15 @@ export default function Hero() {
         <h1
           id="hero-heading"
           style={{ animationDelay: "0.7s" }}
-          className="animate-fade-up mt-5 font-black sm:mt-6 leading-[1.08] tracking-tight"
+          className="animate-fade-up relative z-30 mt-5 font-black sm:mt-6 leading-[1.08] tracking-tight"
         >
           <span className="mb-2 block text-[9px] font-bold uppercase leading-relaxed tracking-[0.16em] sm:mb-3 sm:text-sm sm:tracking-[0.32em] text-teal-300">
             Syed Waqar Raza Zaidi
           </span>
-          <span className="block whitespace-nowrap text-[clamp(1rem,4.7vw,1.4rem)] text-white sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem] 2xl:text-[4rem]">
+          <span className="block whitespace-nowrap text-[clamp(1rem,4.7vw,1.4rem)] text-white sm:text-6xl lg:text-[2.9rem] xl:text-[3.15rem] 2xl:text-[3.6rem]">
             AI Engineer <span className="font-light text-teal-300">|</span>
           </span>
-          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-[clamp(1rem,4.7vw,1.4rem)] text-transparent sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem] 2xl:text-[4rem]">
+          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text pr-[0.1em] text-[clamp(1rem,4.7vw,1.4rem)] text-transparent sm:text-6xl lg:text-[2.9rem] xl:text-[3.15rem] 2xl:text-[3.6rem]">
             Software Engineer
           </span>
         </h1>

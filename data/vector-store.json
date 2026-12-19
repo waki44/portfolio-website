@@ -1,6 +1,6 @@
 {
   "model": "text-embedding-3-small",
-  "createdAt": "2026-12-19T18:45:35.309Z",
+  "createdAt": "2026-12-19T18:49:59.140Z",
   "chunks": [
     {
       "id": "CV — Certifications-0",
@@ -29,13 +29,19 @@
     {
       "id": "CV — Experience-0",
       "source": "CV — Experience",
-      "text": "# Experience & Leadership\n## Tech Lead & Content Creator at Duo Byte AI\nTech Lead & Content Creator at Duo Byte AI (@duobyte_AI), creating educational tech content on AI tools, developer utilities, productivity apps, and student resources, including practical tutorials on AI-assisted tools and developer workflows.\n## Academic Project Team Lead at FUUAST\nAcademic Project Team Lead at FUUAST. Led teams of 3–4 students, covering planning, task allocation, progress, and delivery. Reviewed and integrated contributions, resolved issues, and checked deliverables, with a focus on team coordination, ownership, and quality review.",
+      "text": "# Experience & Leadership\n## Tech Lead & Content Creator at Duo Byte AI\nTech Lead & Content Creator at Duo Byte AI (@duobyte_AI), creating educational tech content on AI tools, developer utilities, productivity apps, and student resources, including practical tutorials on AI-assisted tools and developer workflows.\n## Academic Project Team Lead at FUUAST\nAcademic Project Team Lead at FUUAST. Led teams of 3–4 students, covering planning, task allocation, progress, and delivery. Reviewed and integrated contributions, resolved issues, and checked deliverables, with a focus on team coordination, ownership, and quality review.\n## AI Intern at Clockwrk (selected December 2026)",
+      "embedding": []
+    },
+    {
+      "id": "CV — Experience-1",
+      "source": "CV — Experience",
+      "text": "Selected for the Clockwrk AI internship in December 2026 after a trial task and walkthrough. Built the Clockwrk Question Bot, a grounded RAG chatbot for clockwrk.io. Clockwrk is a remote design, development and AI studio serving agencies, startups and founders worldwide.",
       "embedding": []
     },
     {
       "id": "CV — Faq-0",
       "source": "CV — Faq",
-      "text": "# Frequently Asked Questions\n## Is Syed available for internships and roles?\nYes — he is open to an AI internship in Islamabad, AI Engineer and Python Developer roles, and freelance projects, including remote work.\n## Does Syed work remotely?\nYes. Based in Islamabad, he can work on-site as an AI engineer in Islamabad or Rawalpindi, and remotely with teams anywhere in the world.\n## What is Syed's tech stack?\nPython, PyTorch, machine learning, large language models (LLMs) and retrieval-augmented generation (RAG), FastAPI, React, TypeScript and MongoDB, along with data-analytics tooling across the Python ecosystem.\n## How can I contact Syed?",
+      "text": "# Frequently Asked Questions\n## Is Syed available for internships and roles?\nYes — he was selected for the Clockwrk AI internship in December 2026, and remains open to AI Engineer and Python Developer roles and freelance projects, including remote work.\n## Does Syed work remotely?\nYes. Based in Islamabad, he can work on-site as an AI engineer in Islamabad or Rawalpindi, and remotely with teams anywhere in the world.\n## What is Syed's tech stack?\nPython, PyTorch, machine learning, large language models (LLMs) and retrieval-augmented generation (RAG), FastAPI, React, TypeScript and MongoDB, along with data-analytics tooling across the Python ecosystem.\n## How can I contact Syed?",
       "embedding": []
     },
     {
@@ -53,7 +59,7 @@
     {
       "id": "CV — Profile-1",
       "source": "CV — Profile",
-      "text": "AI Engineer and BS Artificial Intelligence student at FUUAST, open to an AI internship in Islamabad or Rawalpindi and to remote roles, with hands-on experience building AI-powered applications, LLM integrations, computer-vision demos, Python automation tools, and full-stack applications. Experienced with Python, PyTorch, Hugging Face Transformers, FastAPI, REST APIs, and web/mobile interfaces. Developing deeper ML skills with a long-term goal of specialising in ML engineering. Brings project ownership, team coordination, and a focus on practical, maintainable software.\n## Contact",
+      "text": "AI Engineer and BS Artificial Intelligence student at FUUAST, selected for the Clockwrk AI internship in December 2026 and open to remote roles, with hands-on experience building AI-powered applications, LLM integrations, computer-vision demos, Python automation tools, and full-stack applications. Experienced with Python, PyTorch, Hugging Face Transformers, FastAPI, REST APIs, and web/mobile interfaces. Developing deeper ML skills with a long-term goal of specialising in ML engineering. Brings project ownership, team coordination, and a focus on practical, maintainable software.\n## Contact",
       "embedding": []
     },
     {
@@ -71,29 +77,35 @@
     {
       "id": "CV — Projects-1",
       "source": "CV — Projects",
-      "text": "## Misbah-ul-Huda — Shia Islamic Companion App\nA Qaza namaz tracker app and installable PWA with Jafari prayer times, per-prayer Qaza tracking including Namaz-e-Ayat, a Qaza Khatam Plan, a Tasbeeh counter, and a library of 8 Arabic texts with English translation including Ziyarat-e-Ashura and Dua-e-Kumayl. Also written Qadha and Jaafari; Urdu terms include قضا نماز, جعفری اوقات نماز, زیارت عاشورہ and دعائے کمیل. Built with JavaScript, Supabase, PostgreSQL and Adhan.js. Live at waki44.github.io/islamic-companion, code at github.com/waki44/islamic-companion.\n## Automated Database Code Audit Tool",
+      "text": "## Clockwrk Question Bot — Grounded RAG Chatbot\nA question bot for clockwrk.io built as a Clockwrk trial task; Syed was selected for the Clockwrk AI internship in December 2026 after the walkthrough. It answers only from 17 public clockwrk.io pages split into 242 chunks, retrieved with BM25 plus optional Gemini embeddings, with clickable source-page links on every answer. It refuses questions the pages do not cover (suggesting a free call instead), off-topic questions and prompt-injection attempts, and supports English and Roman Urdu. Test results: 14/15 on a 15-question suite in no-API mode at $0 per question, 15/15 with Gemini embeddings. Code at github.com/waki44/clockwrk-question-bot.",
       "embedding": []
     },
     {
       "id": "CV — Projects-2",
       "source": "CV — Projects",
-      "text": "Built with Python, database schema analysis, security and compliance techniques. It automates schema and query analysis to find vulnerabilities and optimise performance. Available at github.com/waki44/Autonomous-code-autitor\n## GymPro Gym Management System\nBuilt with React.js, FastAPI, MongoDB, Tailwind CSS, and Recharts. Features include member registration, membership records, fee tracking, expiry alerts, dashboard analytics, workout filters, and monthly revenue charts. Demo: workout-fee-manager.preview.emergentagent.com\n## DataNest AI Assistant",
+      "text": "## Misbah-ul-Huda — Shia Islamic Companion App\nA Qaza namaz tracker app and installable PWA with Jafari prayer times, per-prayer Qaza tracking including Namaz-e-Ayat, a Qaza Khatam Plan, a Tasbeeh counter, and a library of 8 Arabic texts with English translation including Ziyarat-e-Ashura and Dua-e-Kumayl. Also written Qadha and Jaafari; Urdu terms include قضا نماز, جعفری اوقات نماز, زیارت عاشورہ and دعائے کمیل. Built with JavaScript, Supabase, PostgreSQL and Adhan.js. Live at waki44.github.io/islamic-companion, code at github.com/waki44/islamic-companion.\n## Automated Database Code Audit Tool",
       "embedding": []
     },
     {
       "id": "CV — Projects-3",
       "source": "CV — Projects",
-      "text": "Built with Python, CustomTkinter, and the Google Gemini API. A Windows desktop AI operator with a custom GUI. Available at github.com/waki44/DataNest-AI-Assistant\n## AI Content Detector\nBuilt with HTML, CSS, JavaScript, the Claude API, and the Hugging Face Inference API. It provides text and image analysis with confidence scores and explanations. (The GitHub repository was deleted by the owner and is no longer available.)\n## Image Caption Generator\nBuilt with Python, PyTorch, Hugging Face Transformers, Salesforce BLIP, and Gradio. It uses BLIP for image captioning with a Gradio UI.\n## RumiCloud Share Space",
+      "text": "Built with Python, database schema analysis, security and compliance techniques. It automates schema and query analysis to find vulnerabilities and optimise performance. Available at github.com/waki44/Autonomous-code-autitor\n## GymPro Gym Management System\nBuilt with React.js, FastAPI, MongoDB, Tailwind CSS, and Recharts. Features include member registration, membership records, fee tracking, expiry alerts, dashboard analytics, workout filters, and monthly revenue charts. Demo: workout-fee-manager.preview.emergentagent.com\n## DataNest AI Assistant",
       "embedding": []
     },
     {
       "id": "CV — Projects-4",
       "source": "CV — Projects",
-      "text": "A full-stack cloud storage project built with Lovable AI. Features include uploads, shareable links, and file management. Demo: preview--rumicloud-share-space.lovable.app\n## RAG Portfolio Agent & LLM Utilities\nBuilt with Python, vector databases, semantic search, LLM APIs, and REST APIs. Includes a conversational portfolio agent with semantic retrieval and RAG, a local multi-model API wrapper and testing environment, and utilities for file organisation, web scraping, and data processing.\n## AI Sentiment Analyzer",
+      "text": "Built with Python, CustomTkinter, and the Google Gemini API. A Windows desktop AI operator with a custom GUI. Available at github.com/waki44/DataNest-AI-Assistant\n## AI Content Detector\nBuilt with HTML, CSS, JavaScript, the Claude API, and the Hugging Face Inference API. It provides text and image analysis with confidence scores and explanations. (The GitHub repository was deleted by the owner and is no longer available.)\n## Image Caption Generator\nBuilt with Python, PyTorch, Hugging Face Transformers, Salesforce BLIP, and Gradio. It uses BLIP for image captioning with a Gradio UI.\n## RumiCloud Share Space",
       "embedding": []
     },
     {
       "id": "CV — Projects-5",
+      "source": "CV — Projects",
+      "text": "A full-stack cloud storage project built with Lovable AI. Features include uploads, shareable links, and file management. Demo: preview--rumicloud-share-space.lovable.app\n## RAG Portfolio Agent & LLM Utilities\nBuilt with Python, vector databases, semantic search, LLM APIs, and REST APIs. Includes a conversational portfolio agent with semantic retrieval and RAG, a local multi-model API wrapper and testing environment, and utilities for file organisation, web scraping, and data processing.\n## AI Sentiment Analyzer",
+      "embedding": []
+    },
+    {
+      "id": "CV — Projects-6",
       "source": "CV — Projects",
       "text": "Built with Python, Scikit-Learn, TF-IDF, and Streamlit. An end-to-end ML web app that classifies customer reviews into positive or negative sentiments. Available at github.com/waki44/ai-sentiment-analyzer\n## FBR TaxEngine — Tax & Wealth Statement CLI\nBuilt in Python. A Pakistan FBR tax calculator and wealth-statement CLI for salaried individuals and freelancers, designed as an IRIS helper. Tax slabs change each year, so check figures against the current 2026-27 rates before filing. Available at github.com/waki44/FBR-TaxEngine",
       "embedding": []

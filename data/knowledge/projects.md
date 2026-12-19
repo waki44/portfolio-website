@@ -4,6 +4,10 @@
 
 An AI accounts-payable system that reads supplier invoices from email and uploads, extracts and validates fields, cross-checks totals (subtotal + tax must equal the total, otherwise it never auto-posts), predicts GL coding, matches purchase orders, flags duplicates and mismatches for human review, routes by confidence, and posts approved bills to QuickBooks. Built with Python, FastAPI, React, PostgreSQL, Docker, Gemini Vision and the QuickBooks API. Benchmark: all fields correct on 20 clean, hand-labelled invoices; scanned or messy invoices are not benchmarked yet. Live at billmind.vercel.app, code at github.com/waki44/billmind.
 
+## Clockwrk Question Bot — Grounded RAG Chatbot
+
+A question bot for clockwrk.io built as a Clockwrk trial task; Syed was selected for the Clockwrk AI internship in December 2026 after the walkthrough. It answers only from 17 public clockwrk.io pages split into 242 chunks, retrieved with BM25 plus optional Gemini embeddings, with clickable source-page links on every answer. It refuses questions the pages do not cover (suggesting a free call instead), off-topic questions and prompt-injection attempts, and supports English and Roman Urdu. Test results: 14/15 on a 15-question suite in no-API mode at $0 per question, 15/15 with Gemini embeddings. Code at github.com/waki44/clockwrk-question-bot.
+
 ## Misbah-ul-Huda — Shia Islamic Companion App
 
 A Qaza namaz tracker app and installable PWA with Jafari prayer times, per-prayer Qaza tracking including Namaz-e-Ayat, a Qaza Khatam Plan, a Tasbeeh counter, and a library of 8 Arabic texts with English translation including Ziyarat-e-Ashura and Dua-e-Kumayl. Also written Qadha and Jaafari; Urdu terms include قضا نماز, جعفری اوقات نماز, زیارت عاشورہ and دعائے کمیل. Built with JavaScript, Supabase, PostgreSQL and Adhan.js. Live at waki44.github.io/islamic-companion, code at github.com/waki44/islamic-companion.

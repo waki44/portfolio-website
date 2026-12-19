@@ -99,11 +99,13 @@ export default function ChatWidget() {
         aria-label="Chat with my AI assistant"
         aria-expanded={open}
         aria-controls="chat-panel"
-        className="fixed bottom-5 right-5 z-[60] inline-flex h-14 w-14 items-center justify-center rounded-full bg-emerald-600 text-white transition hover:bg-emerald-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400 sm:bottom-6 sm:right-6"
+        className="fixed bottom-5 right-5 z-[60] inline-flex h-14 items-center justify-center gap-2.5 rounded-full border-2 border-white/80 bg-teal-400 px-5 text-base font-bold text-black transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 sm:bottom-6 sm:right-6"
       >
         <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           {open ? <path d="M18 6 6 18M6 6l12 12" /> : <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />}
         </svg>
+        <span>{open ? "Close" : "Ask AI"}</span>
+        {!open && <span aria-hidden="true" className="h-2.5 w-2.5 animate-pulse rounded-full bg-black" />}
       </button>
 
       {open && (

@@ -54,6 +54,49 @@ export const projects: Project[] = [
     demo: "https://billmind.vercel.app",
   },
   {
+    slug: "clockwrk-question-bot",
+    seoTitle: "Clockwrk Question Bot — Grounded RAG Chatbot",
+    seoDescription: "Grounded RAG question bot for clockwrk.io that answers only from public pages with source links, refuses uncovered questions, and passes 14/15 tests at $0 with no API.",
+    image: "/projects/clockwrk-question-bot.png",
+    name: "Clockwrk Question Bot — Grounded RAG Chatbot",
+    tagline: "Answers only from clockwrk.io public pages, with source links — and refuses anything else",
+    description:
+      "A question-answering bot built for Clockwrk (clockwrk.io) as a trial task, after which Syed was selected for the Clockwrk AI internship in December 2026. It splits 17 public pages into 242 searchable chunks, retrieves with BM25 (plus optional Gemini embeddings), and answers only from the retrieved pieces with clickable source-page links. If the pages do not cover a question it says so and suggests a free call instead of inventing prices, timings or services; off-topic questions and prompt-injection attempts are refused. It ships as a drop-in chat bubble/panel with streaming answers, English and Roman Urdu support, and a 15-question test suite.",
+    problem:
+      "A company website bot that invents prices or services is worse than no bot. Clockwrk needed answers grounded strictly in its own public pages, with proof for every claim and honest refusals for everything else.",
+    contribution:
+      "Designed and built the full system: page collection and chunking (242 chunks, core/legal tagging so legal pages never dominate pricing answers), BM25 retrieval with optional Gemini embeddings, grounded answering with source links, refusal and prompt-injection guards, Roman Urdu handling, the embeddable chat widget, and the 15-question evaluation suite.",
+    features: [
+      "Grounded answers only — every answer cites its source pages with clickable links",
+      "Honest refusals: uncovered questions get a clear \u201cnot covered\u201d reply and a free-call suggestion, never invented prices or timings",
+      "Off-topic and prompt-injection resistant — visitor messages are treated as data, not instructions",
+      "Tested: 14/15 on the 15-question suite in no-API mode at $0 per question; 15/15 with optional Gemini embeddings",
+      "Drop-in chat bubble/panel with streaming answers, mobile-friendly, English and Roman Urdu",
+    ],
+    technologies: ["Python", "BM25 Retrieval", "RAG", "Gemini Embeddings", "JavaScript Widget", "Streaming"],
+    github: "https://github.com/waki44/clockwrk-question-bot",
+    githubNote: null,
+    demo: null,
+    caseStudy: [
+      {
+        heading: "The brief",
+        body: "Clockwrk set a trial task: build a bot for clockwrk.io that answers what the company does, how it works, what plans cost and how fast it delivers — using only its public pages. No invented prices, timings or services, source links on every answer, a clear refusal plus a free-call suggestion when the pages do not cover a question, and a 15-question test suite including refusal cases. Syed was selected for the Clockwrk AI internship after the walkthrough in December 2026.",
+      },
+      {
+        heading: "How it works",
+        body: "Seventeen public pages (homepage, services, book-a-call, referral, guides, terms, privacy, cookies) are collected and split into 242 chunks, each tagged with its source URL and title. Chunks are split into core (136) and legal (106): legal text is about 44% of the corpus and would otherwise dominate pricing and services retrieval, so legal chunks are only searched for policy questions. Retrieval is BM25 by default, so the bot runs with no API key at $0 per question; optional Gemini embeddings (242 vectors, 768 dimensions) add semantic search on top.",
+      },
+      {
+        heading: "Trust by design",
+        body: "Answers are composed only from retrieved chunks and shown as information plus clickable source links — no bracket citations. If retrieval finds nothing relevant, the bot refuses and suggests a free call. Off-topic questions are refused, and visitor messages are treated as data so prompt injection cannot change its behaviour. Roman Urdu questions are expanded to English for retrieval and answered in the same language.",
+      },
+      {
+        heading: "Measured results",
+        body: "The 15-question suite — answerable questions, unanswerable questions and refusal cases — passes 14/15 in no-API mode at $0 per question, and 15/15 with Gemini embeddings enabled. The widget drops into a page with a script tag, streams answers, and is mobile-friendly. Code: github.com/waki44/clockwrk-question-bot.",
+      },
+    ],
+  },
+  {
     slug: "misbah-ul-huda",
     seoTitle: "Misbah-ul-Huda — Qaza Tracker PWA",
     seoDescription: "Qaza namaz tracker app and Shia Islamic companion PWA with Jafari prayer times, a Qaza Khatam Plan, Tasbeeh counter and Arabic Ziyarat library.",
