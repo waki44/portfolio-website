@@ -13,8 +13,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const project = getProject(slug);
   if (!project) return { title: "Project not found" };
   return {
-    title: { absolute: project.seoTitle },
+    title: { absolute: `${project.seoTitle} | Syed Waqar Raza Zaidi` },
     description: project.seoDescription,
+    keywords: [project.name, ...project.technologies, "Syed Waqar Raza Zaidi", "Waqar Zaidi", "AI Engineer Islamabad"],
+    authors: [{ name: "Syed Waqar Raza Zaidi", url: "https://syedwaqarraza.vercel.app" }],
     alternates: {
       canonical: `/projects/${project.slug}`,
     },
@@ -39,8 +41,40 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const project = getProject(slug);
   if (!project) notFound();
 
+  const siteUrl = "https://syedwaqarraza.vercel.app";
+  const projectJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Syed Waqar Raza Zaidi", item: siteUrl },
+          { "@type": "ListItem", position: 2, name: "Projects", item: `${siteUrl}/#projects` },
+          { "@type": "ListItem", position: 3, name: project.name, item: `${siteUrl}/projects/${project.slug}` },
+        ],
+      },
+      {
+        "@type": "SoftwareApplication",
+        name: project.name,
+        description: project.seoDescription,
+        url: `${siteUrl}/projects/${project.slug}`,
+        image: `${siteUrl}${project.image}`,
+        applicationCategory: "DeveloperApplication",
+        operatingSystem: "Web",
+        author: { "@id": `${siteUrl}/#person` },
+        creator: { "@id": `${siteUrl}/#person` },
+        keywords: project.technologies.join(", "),
+        ...(project.github ? { codeRepository: project.github } : {}),
+      },
+    ],
+  };
+
   return (
     <article className="relative mx-auto max-w-6xl 2xl:max-w-[1400px] px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectJsonLd).replace(/</g, "\\u003c") }}
+      />
       <Link
         href="/#projects"
         className="glass-pill relative inline-flex items-center rounded-full px-5 py-2.5 text-sm font-bold text-teal-200 transition hover:border-teal-300/50 focus-visible:outline-2 focus-visible:outline-teal-400"

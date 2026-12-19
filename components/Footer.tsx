@@ -11,7 +11,7 @@ export default function Footer() {
         <div>
           <p className="text-xl font-black tracking-tight text-white">{profile.name}</p>
           <p className="mt-1.5 text-sm font-medium text-zinc-400">
-            {profile.title} · {profile.location}
+            {profile.displayTitle} · {profile.location}
           </p>
         </div>
         <nav aria-label="Footer">
@@ -31,6 +31,21 @@ export default function Footer() {
             <li>
               <Link href="/#projects" className={linkClass}>
                 Projects
+              </Link>
+            </li>
+            <li>
+              <Link href="/projects/billmind" className={linkClass}>
+                BillMind
+              </Link>
+            </li>
+            <li>
+              <Link href="/projects/clockwrk-question-bot" className={linkClass}>
+                Clockwrk Bot
+              </Link>
+            </li>
+            <li>
+              <Link href="/#contact" className={linkClass}>
+                Contact
               </Link>
             </li>
           </ul>

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/Nav";
@@ -10,7 +10,12 @@ const ChatWidget = dynamic(() => import("@/components/ChatWidget"));
 import { profile } from "@/data/profile";
 
 const siteUrl = "https://syedwaqarraza.vercel.app";
-const homeTitle = "Syed Waqar Raza Zaidi — AI Engineer, Islamabad";
+const homeTitle = "Syed Waqar Raza Zaidi — AI Engineer in Islamabad, Pakistan";
+
+export const viewport: Viewport = {
+  themeColor: "#000000",
+  colorScheme: "dark",
+};
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,13 +36,33 @@ export const metadata: Metadata = {
     template: `%s | ${profile.name}`,
   },
   description: profile.seoDescription,
+  keywords: [
+    "Syed Waqar Raza Zaidi",
+    "Syed Waqar Raza",
+    "Syed Waqar",
+    "Waqar Zaidi",
+    "Waqar",
+    "AI Engineer",
+    "AI Engineer in Islamabad",
+    "AI Engineer Islamabad",
+    "AI Engineer Pakistan",
+    "Syed AI Engineer",
+    "Python Developer Islamabad",
+    "Machine Learning Engineer Pakistan",
+    "RAG Developer",
+    "LLM Engineer",
+    "waki44",
+  ],
+  creator: profile.name,
+  publisher: profile.name,
+  category: "technology",
   alternates: {
     canonical: "/",
   },
   verification: {
     google: "UJN524NbaFLvwblfhlseRRld4NwQKsaiJz9QtUCwjiQ",
   },
-  authors: [{ name: profile.name }],
+  authors: [{ name: profile.name, url: siteUrl }],
   openGraph: {
     type: "website",
     url: siteUrl,
@@ -78,6 +103,9 @@ const personJsonLd = {
       "@id": `${siteUrl}/#website`,
       url: siteUrl,
       name: `${profile.name} — Portfolio`,
+      alternateName: ["Syed Waqar Raza", "Waqar Zaidi", "Waqar"],
+      inLanguage: "en",
+      publisher: { "@id": `${siteUrl}/#person` },
       about: { "@id": `${siteUrl}/#person` },
     },
     {
@@ -92,8 +120,24 @@ const personJsonLd = {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
       name: profile.name,
-  alternateName: "waki44",
-  jobTitle: "AI Engineer",
+      givenName: "Syed Waqar Raza",
+      familyName: "Zaidi",
+      alternateName: ["Waqar", "Syed Waqar", "Syed Waqar Raza", "Waqar Zaidi", "waki44"],
+      jobTitle: "AI Engineer",
+      email: `mailto:${profile.email}`,
+      nationality: "Pakistani",
+      knowsLanguage: ["Urdu", "English"],
+      worksFor: { "@type": "Organization", name: "Clockwrk" },
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "Federal Urdu University of Arts, Science and Technology (FUUAST)",
+      },
+      hasOccupation: {
+        "@type": "Occupation",
+        name: "AI Engineer",
+        occupationLocation: { "@type": "City", name: "Islamabad" },
+        skills: "Python, Machine Learning, LLMs, RAG, FastAPI, React",
+      },
   description: profile.summary,
   url: siteUrl,
   address: {
@@ -101,10 +145,15 @@ const personJsonLd = {
     addressLocality: "Islamabad",
     addressCountry: "PK",
   },
-  knowsAbout: ["Machine learning", "RAG", "LLMs", "Python", "FastAPI"],
+  knowsAbout: ["Artificial Intelligence", "Machine Learning", "Deep Learning", "RAG", "LLMs", "Python Automation", "FastAPI", "React", "Data Analytics", "Computer Vision", "NLP"],
       image: `${siteUrl}${profile.photo}`,
       mainEntityOfPage: { "@id": `${siteUrl}/#profilepage` },
-      sameAs: ["https://github.com/waki44", "https://www.linkedin.com/in/syed-waqar-raza-zaidi/"],
+      sameAs: [
+        "https://github.com/waki44",
+        "https://www.linkedin.com/in/syed-waqar-raza-zaidi/",
+        "https://www.instagram.com/waki_44/",
+        "https://x.com/raza_syedwaqar",
+      ],
     },
   ],
 };
