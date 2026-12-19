@@ -7,10 +7,13 @@ can browse the portfolio — or simply ask the chatbot questions about skills,
 projects, experience, education, and certifications, and get answers grounded
 strictly in the CV.
 
+**Live site:** https://syedwaqarraza.vercel.app
+
+![Portfolio preview](public/og-image.jpg)
+
 > **Content policy:** everything published on this site comes **only from the
 > CV** (`Syed_Waqar_Raza_Zaidi_CV.pdf`). Nothing is invented. Missing or
-> unapproved details use clearly marked placeholders — see
-> [`MISSING_INFO.md`](./MISSING_INFO.md).
+> unapproved details are omitted rather than invented.
 
 ## Features
 
@@ -27,8 +30,9 @@ strictly in the CV.
   - Suggested recruiter questions, conversation history, loading state,
     readable errors, and a clear-chat control.
   - Keyword-search fallback when no API key is configured (see below).
-- Contact form (`/api/contact`) with server-side validation and a honeypot
-  field for spam protection.
+- Contact form (`/api/contact`) with server-side validation, a honeypot
+  field for spam protection, IP rate limiting, and email delivery via
+  Resend when `RESEND_API_KEY` is configured (see below).
 - Light/dark mode, responsive layout, semantic HTML, and accessible
   navigation (skip link, ARIA labels, focus states, keyboard-friendly chat).
 - SEO basics: generated sitemap and robots rules.
@@ -60,7 +64,7 @@ flowchart TD
     ContactAPI --> Validate["validateContactForm<br/>(lib/validation.ts)"]
     Validate --> Honeypot{"isSpamSubmission<br/>honeypot: company?"}
     Honeypot -- "filled (spam)" --> Drop["Silently drop"]
-    Honeypot -- "empty (human)" --> Accept["Accept / log submission"]
+    Honeypot -- "empty (human)" --> Accept["Email via Resend<br/>(if RESEND_API_KEY set)"]
 ```
 
 In words:
@@ -81,9 +85,12 @@ In words:
   keyword search over the knowledge base instead of calling the LLM, so the
   site still works for local demos and testing without a key.
 - **Contact (`/api/contact`):** submissions are validated server-side
-  (`lib/validation.ts`) and screened by a honeypot: a hidden `company` field
-  that humans leave empty and bots tend to fill. Filled honeypot =
-  submission treated as spam.
+  (`lib/validation.ts`), IP rate-limited (10/minute), and screened by a
+  honeypot: a hidden `company` field that humans leave empty and bots tend
+  to fill. Filled honeypot = submission treated as spam. Valid submissions
+  are emailed to the owner's inbox via Resend when `RESEND_API_KEY` is set
+  in the server environment; without it they are only written to the server
+  log, so set the key in production.
 
 ## Tech stack
 
@@ -126,8 +133,6 @@ portfolio-website/
 │   ├── similarity.test.ts
 │   └── validation.test.ts
 ├── .env.example                 # Copy to .env.local
-├── MISSING_INFO.md              # Placeholders & info still needed
-├── PLAN.md                      # Implementation plan
 ├── package.json
 └── vitest.config.ts
 ```
@@ -157,6 +162,7 @@ OPENAI_API_KEY=
 OPENAI_BASE_URL=https://api.openai.com/v1
 EMBEDDING_MODEL=text-embedding-3-small
 LLM_MODEL=gpt-4o-mini
+RESEND_API_KEY=
 ```
 
 Notes:
@@ -262,7 +268,8 @@ Vitest (Node environment, `tests/**/*.test.ts`) covers:
 3. Set the environment variables from `.env.example` in
    **Project Settings → Environment Variables** — at minimum
    `OPENAI_API_KEY`, plus `OPENAI_BASE_URL`, `EMBEDDING_MODEL`, and
-   `LLM_MODEL` if you changed them.
+   `LLM_MODEL` if you changed them, and `RESEND_API_KEY` so contact-form
+   submissions are emailed instead of only logged.
 4. Deploy.
 
 > **Important — ingest before deploy:** the chatbot reads
@@ -291,17 +298,14 @@ source.
 
 ## Privacy notes
 
-- **Phone number intentionally not published.** A phone number appears on
-  the CV but is deliberately **not** shown on the website or given to the
-  chatbot; it will only be added with explicit approval.
-- **LinkedIn and profile photo are placeholders.** No LinkedIn URL or photo
-  was provided in the CV, so the site shows clearly marked placeholders
-  rather than invented links or images — see
-  [`MISSING_INFO.md`](./MISSING_INFO.md) for the full list.
+- **Contact details are published deliberately.** The email, phone, and
+  LinkedIn/GitHub/Instagram links shown on the site are the owner's real
+  public contact channels.
 - **Content comes only from the CV.** All portfolio and knowledge-base
   content is transcribed from `Syed_Waqar_Raza_Zaidi_CV.pdf`; anything not
   in the CV is omitted or marked as a placeholder.
 - **API keys stay server-side** and are never committed (`.env.local` is
   git-ignored) or exposed to the browser.
-- Contact form submissions are validated server-side and screened with a
-  honeypot; no email/CRM service is connected by default.
+- Contact form submissions are validated server-side, rate-limited, and
+  screened with a honeypot; when `RESEND_API_KEY` is configured they are
+  emailed to the owner's inbox via Resend.

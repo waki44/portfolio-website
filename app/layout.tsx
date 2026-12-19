@@ -9,7 +9,7 @@ import TrainingPanel from "@/components/TrainingPanel";
 import ClickSmoke from "@/components/ClickSmoke";
 import { profile } from "@/data/profile";
 
-const siteUrl = "https://portfolio-website-sigma-ashen-90.vercel.app";
+const siteUrl = "https://syedwaqarraza.vercel.app";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
