@@ -14,12 +14,12 @@ export function openChat() {
    Each tag flies in from its own direction on load (fromX/fromY),
    then floats gently and follows the mouse with its own depth. */
 const tags = [
-  { label: "BillMind", icon: "▤", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-[51%] top-[16.25rem] sm:left-2 sm:top-[29%] lg:left-[48%] lg:top-[31%]" },
-  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-1 top-[16.25rem] sm:right-2 sm:top-[29%] lg:right-[10%] lg:top-[32%]" },
-  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-[51%] top-[21rem] sm:left-2 sm:top-[41%] lg:left-[46%] lg:top-[54%]" },
-  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-1 top-[21rem] sm:right-2 sm:top-[41%] lg:right-[7%] lg:top-[55%]" },
-  { label: "LLM Agents", icon: "✦", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "left-[51%] top-[25.75rem] sm:left-2 sm:top-[53%] lg:bottom-[19%] lg:left-[47%] lg:top-auto" },
-  { label: "FastAPI", icon: "⚡", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "right-1 top-[25.75rem] sm:right-2 sm:top-[53%] lg:bottom-[17%] lg:right-[9%] lg:top-auto" },
+  { label: "BillMind", icon: "▤", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-[51%] top-[18.5rem] sm:left-2 sm:top-[29%] lg:left-[48%] lg:top-[31%]" },
+  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-1 top-[18.5rem] sm:right-2 sm:top-[29%] lg:right-[10%] lg:top-[32%]" },
+  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-[51%] top-[25rem] sm:left-2 sm:top-[41%] lg:left-[46%] lg:top-[54%]" },
+  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-1 top-[25rem] sm:right-2 sm:top-[41%] lg:right-[7%] lg:top-[55%]" },
+  { label: "LLM Agents", icon: "✦", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "left-[51%] top-[31.5rem] sm:left-2 sm:top-[53%] lg:bottom-[19%] lg:left-[47%] lg:top-auto" },
+  { label: "FastAPI", icon: "⚡", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "right-1 top-[31.5rem] sm:right-2 sm:top-[53%] lg:bottom-[17%] lg:right-[9%] lg:top-auto" },
 ];
 
 const backdrop = "PORTFOLIO".split("");
@@ -86,7 +86,7 @@ export default function Hero() {
     <section
       ref={sectionRef}
       aria-labelledby="hero-heading"
-      className="relative overflow-hidden bg-black max-sm:grid max-sm:grid-cols-[54%_46%] max-sm:items-start max-sm:pt-[5.5rem] lg:min-h-[calc(100svh-4.5rem)]"
+      className="relative overflow-hidden bg-black max-sm:grid max-sm:grid-cols-[54%_46%] max-sm:items-stretch max-sm:pt-[5.5rem] lg:min-h-[calc(100svh-4.5rem)]"
     >
       {/* Teal glow behind the photo, like the mockup's light sweep */}
       <div
@@ -119,7 +119,7 @@ export default function Hero() {
       {/* Large navy-suit photo, right of centre on desktop. The photo
           itself is untouched; a radial mask plus a black edge fade
           blend the light marble background into the black hero. */}
-      <div className="animate-hero-photo relative z-10 mx-auto mt-14 h-[37svh] w-[min(82vw,380px)] max-sm:col-start-2 max-sm:row-start-1 max-sm:mx-0 max-sm:mt-0 max-sm:h-[27rem] max-sm:w-full sm:mt-32 sm:h-[54svh] sm:w-[min(88vw,430px)] lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
+      <div className="animate-hero-photo relative z-10 mx-auto mt-14 h-[37svh] w-[min(82vw,380px)] max-sm:col-start-2 max-sm:row-start-1 max-sm:mx-0 max-sm:mt-0 max-sm:h-[34rem] max-sm:w-full sm:mt-32 sm:h-[54svh] sm:w-[min(88vw,430px)] lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
         <Image
           src="/hero-navy-suit.jpg"
           alt="Portrait of Syed Waqar Raza Zaidi in a navy suit"
@@ -180,7 +180,7 @@ export default function Hero() {
 
       {/* Left column: availability, title, copy, CTAs — staggered in
           after the backdrop letters, like the design assembling. */}
-      <div className="relative z-20 px-4 pb-10 pt-4 max-sm:col-start-1 max-sm:row-start-1 max-sm:px-3 max-sm:pb-8 max-sm:pt-0 sm:px-6 sm:pb-16 sm:pt-6 lg:absolute lg:bottom-14 lg:left-0 lg:max-w-[44rem] lg:px-14 lg:pb-0 lg:pt-0 xl:px-20">
+      <div className="relative z-20 px-4 pb-10 pt-4 max-sm:col-start-1 max-sm:row-start-1 max-sm:flex max-sm:flex-col max-sm:px-3 max-sm:pb-4 max-sm:pt-1 sm:px-6 sm:pb-16 sm:pt-6 lg:absolute lg:bottom-14 lg:left-0 lg:max-w-[44rem] lg:px-14 lg:pb-0 lg:pt-0 xl:px-20">
         <p
           style={{ animationDelay: "0.55s" }}
           className="animate-fade-up inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-2.5 py-1.5 text-[10px] leading-snug text-zinc-200 backdrop-blur sm:gap-2.5 sm:px-4 sm:py-2 sm:text-sm"
@@ -192,7 +192,7 @@ export default function Hero() {
         <h1
           id="hero-heading"
           style={{ animationDelay: "0.7s" }}
-          className="animate-fade-up mt-3 font-black sm:mt-6 leading-[1.08] tracking-tight"
+          className="animate-fade-up mt-5 font-black sm:mt-6 leading-[1.08] tracking-tight"
         >
           <span className="mb-2 block text-[9px] font-bold uppercase leading-relaxed tracking-[0.16em] sm:mb-3 sm:text-sm sm:tracking-[0.32em] text-teal-300">
             Syed Waqar Raza Zaidi
@@ -207,20 +207,20 @@ export default function Hero() {
 
         <p
           style={{ animationDelay: "0.85s" }}
-          className="animate-fade-up mt-3 max-w-xl text-[13px] leading-relaxed text-zinc-300 sm:mt-6 sm:text-lg"
+          className="animate-fade-up mt-5 max-w-xl text-[13px] leading-relaxed text-zinc-300 sm:mt-6 sm:text-lg"
         >
           I build AI that reads supplier invoices, checks the totals, and flags anything that doesn&rsquo;t add up for a human.
         </p>
         <p
           style={{ animationDelay: "0.95s" }}
-          className="animate-fade-up mt-2 text-[10px] font-medium uppercase leading-relaxed tracking-[0.14em] text-zinc-400 sm:mt-3 sm:text-sm sm:tracking-[0.22em]"
+          className="animate-fade-up mt-4 text-[10px] font-medium uppercase leading-relaxed tracking-[0.14em] text-zinc-400 sm:mt-3 sm:text-sm sm:tracking-[0.22em]"
         >
           {profile.location} · Open to AI/ML roles &amp; internships
         </p>
 
         <div
           style={{ animationDelay: "1.05s" }}
-          className="animate-fade-up mt-5 flex flex-wrap gap-2 sm:mt-9 sm:gap-3.5"
+          className="animate-fade-up mt-5 flex flex-wrap gap-2 max-sm:mt-auto max-sm:pt-10 sm:mt-9 sm:gap-3.5"
         >
           <a
             href="#projects"
@@ -247,7 +247,7 @@ export default function Hero() {
         {/* Bottom strip scaled for mobile: same elements as desktop */}
         <div
           aria-hidden="true"
-          className="mt-7 flex flex-col items-start gap-1.5 text-[9px] font-semibold uppercase tracking-[0.2em] text-zinc-500 sm:hidden"
+          className="mt-6 flex flex-col items-start gap-1.5 text-[9px] font-semibold uppercase tracking-[0.2em] text-zinc-500 sm:hidden"
         >
           <span><span className="mr-1.5 text-teal-400">•</span>Based in Pakistan</span>
           <span>Scroll <span className="text-teal-400">↓</span></span>
