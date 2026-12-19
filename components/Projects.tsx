@@ -127,7 +127,7 @@ export default function Projects() {
         }
       `}</style>
 
-      <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
+      <div className="relative mx-auto max-w-7xl 2xl:max-w-[1600px] px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading
             id="projects-heading"
@@ -159,7 +159,7 @@ export default function Projects() {
             if (Math.abs(dx) > 48) go(dx < 0 ? 1 : -1);
             touchX.current = null;
           }}
-          className="p3d-stage relative mx-auto h-[680px] w-full max-w-6xl outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 sm:h-[760px]"
+          className="p3d-stage relative mx-auto h-[680px] w-full max-w-6xl 2xl:max-w-[1440px] outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 sm:h-[760px]"
         >
           {projects.map((project, index) => {
             const offset = circularOffset(index, active, total);
@@ -183,7 +183,7 @@ export default function Projects() {
                 key={project.slug}
                 aria-hidden={!isFeatured}
                 data-featured={isFeatured}
-                className="p3d-card absolute left-1/2 top-[46%] w-[min(560px,88vw)] sm:top-[44%]"
+                className="p3d-card absolute left-1/2 top-[46%] w-[min(560px,88vw)] 2xl:w-[680px] sm:top-[44%]"
                 style={{
                   transform,
                   opacity: slot.opacity,
@@ -210,7 +210,8 @@ export default function Projects() {
                       src={project.image}
                       alt={`${project.name} — project thumbnail`}
                       fill
-                      sizes="(max-width: 768px) 88vw, 560px"
+                      sizes="(max-width: 768px) 88vw, (min-width: 1536px) 680px, 560px"
+                      quality={90}
                       className="object-cover"
                       priority={index === 0}
                     />
@@ -365,6 +366,7 @@ export default function Projects() {
                 alt=""
                 fill
                 sizes="112px"
+                quality={90}
                 className="object-cover transition duration-300 group-hover:scale-105"
               />
               <span className="absolute inset-x-0 bottom-0 truncate bg-black/70 px-2 py-1 text-left text-[10px] font-bold text-zinc-100">

@@ -40,7 +40,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   if (!project) notFound();
 
   return (
-    <article className="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+    <article className="relative mx-auto max-w-6xl 2xl:max-w-[1400px] px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
       <Link
         href="/#projects"
         className="glass-pill relative inline-flex items-center rounded-full px-5 py-2.5 text-sm font-bold text-teal-200 transition hover:border-teal-300/50 focus-visible:outline-2 focus-visible:outline-teal-400"
@@ -59,7 +59,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           src={project.image}
           alt={`${project.name} — project thumbnail`}
           fill
-          sizes="(max-width: 1024px) 100vw, 896px"
+          sizes="(max-width: 1024px) 100vw, (min-width: 1536px) 1336px, 896px"
+          quality={90}
           className="object-cover"
           priority
         />
@@ -69,7 +70,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <div className="mt-8 flex gap-4 overflow-x-auto pb-2" aria-label="App screenshots">
           {project.gallery.map((src) => (
             <div key={src} className="glass-card relative h-80 w-[156px] shrink-0 overflow-hidden rounded-[1.5rem]">
-              <Image src={src} alt={`${project.name} — app screenshot`} fill sizes="156px" className="object-cover object-top" />
+              <Image src={src} alt={`${project.name} — app screenshot`} fill sizes="156px" quality={90} className="object-cover object-top" />
             </div>
           ))}
         </div>

@@ -4,7 +4,7 @@ import { faqs } from "@/data/faq";
 export default function Faq() {
   return (
     <section id="faq" aria-labelledby="faq-heading" className="scroll-mt-20 overflow-hidden bg-black">
-      <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
+      <div className="relative mx-auto max-w-7xl 2xl:max-w-[1600px] px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading id="faq-heading" eyebrow="FAQ" title="Frequently Asked Questions" />
         </Reveal>

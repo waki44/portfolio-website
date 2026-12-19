@@ -4,7 +4,7 @@ import { profile, languages } from "@/data/profile";
 export default function About() {
   return (
     <section id="about" aria-labelledby="about-heading" className="scroll-mt-20 overflow-hidden bg-black">
-      <div className="relative mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-28 lg:px-8">
+      <div className="relative mx-auto max-w-7xl 2xl:max-w-[1600px] px-4 py-10 sm:px-6 sm:py-28 lg:px-8">
         <Reveal>
           <SectionHeading id="about-heading" eyebrow="About" title="About me" />
           <div className="grid gap-6 lg:grid-cols-3">

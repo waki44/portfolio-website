@@ -119,13 +119,14 @@ export default function Hero() {
       {/* Large navy-suit photo, right of centre on desktop. The photo
           itself is untouched; a radial mask plus a black edge fade
           blend the light marble background into the black hero. */}
-      <div className="animate-hero-photo relative z-10 mx-auto mt-14 h-[37svh] w-[min(82vw,380px)] max-sm:col-start-2 max-sm:row-start-1 max-sm:mx-0 max-sm:mt-0 max-sm:h-[34rem] max-sm:w-full sm:mt-32 sm:h-[54svh] sm:w-[min(88vw,430px)] lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
+      <div className="animate-hero-photo relative z-10 mx-auto mt-14 h-[37svh] w-[min(82vw,380px)] max-sm:col-start-2 max-sm:row-start-1 max-sm:mx-0 max-sm:mt-0 max-sm:h-[34rem] max-sm:w-full sm:mt-32 sm:h-[54svh] sm:w-[min(88vw,430px)] lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)] 2xl:w-[min(30vw,680px)]">
         <Image
           src="/hero-navy-suit.jpg"
           alt="Portrait of Syed Waqar Raza Zaidi in a navy suit"
           fill
           priority
-          sizes="(min-width: 1024px) 540px, 88vw"
+          sizes="(min-width: 1536px) 680px, (min-width: 1024px) 540px, 88vw"
+          quality={90}
           className="object-cover object-[50%_12%] [mask-image:radial-gradient(ellipse_64%_62%_at_50%_42%,black_40%,transparent_90%)] lg:[mask-image:radial-gradient(ellipse_62%_60%_at_50%_44%,black_36%,transparent_88%)]"
         />
         {/* Edge fade: darkens only the photo's outer marble edges so
@@ -197,10 +198,10 @@ export default function Hero() {
           <span className="mb-2 block text-[9px] font-bold uppercase leading-relaxed tracking-[0.16em] sm:mb-3 sm:text-sm sm:tracking-[0.32em] text-teal-300">
             Syed Waqar Raza Zaidi
           </span>
-          <span className="block whitespace-nowrap text-[clamp(1rem,4.7vw,1.4rem)] text-white sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
+          <span className="block whitespace-nowrap text-[clamp(1rem,4.7vw,1.4rem)] text-white sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem] 2xl:text-[4rem]">
             AI Engineer <span className="font-light text-teal-300">|</span>
           </span>
-          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-[clamp(1rem,4.7vw,1.4rem)] text-transparent sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
+          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-[clamp(1rem,4.7vw,1.4rem)] text-transparent sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem] 2xl:text-[4rem]">
             Software Engineer
           </span>
         </h1>

@@ -7,7 +7,7 @@ const linkClass =
 export default function Footer() {
   return (
     <footer className="border-t border-white/10 bg-black">
-      <div className="relative mx-auto flex max-w-7xl flex-col gap-8 px-4 py-14 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+      <div className="relative mx-auto flex max-w-7xl 2xl:max-w-[1600px] flex-col gap-8 px-4 py-14 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
         <div>
           <p className="text-xl font-black tracking-tight text-white">{profile.name}</p>
           <p className="mt-1.5 text-sm font-medium text-zinc-400">
@@ -37,7 +37,7 @@ export default function Footer() {
         </nav>
       </div>
       <div className="relative border-t border-white/10 py-5">
-        <p className="mx-auto max-w-7xl px-4 text-xs font-medium text-zinc-500 sm:px-6 lg:px-8">
+        <p className="mx-auto max-w-7xl 2xl:max-w-[1600px] px-4 text-xs font-medium text-zinc-500 sm:px-6 lg:px-8">
           © 2026 {profile.name}. All rights reserved.
         </p>
       </div>

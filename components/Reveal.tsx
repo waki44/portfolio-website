@@ -69,7 +69,7 @@ export function SectionHeading({
         </p>
         <h2
           id={id}
-          className="mt-5 text-5xl font-black leading-[0.98] tracking-tight text-white sm:text-6xl lg:text-7xl"
+          className="mt-5 text-5xl font-black leading-[0.98] tracking-tight text-white sm:text-6xl lg:text-7xl 2xl:text-8xl"
         >
           {title}
           <span aria-hidden="true" className="text-teal-400">.</span>

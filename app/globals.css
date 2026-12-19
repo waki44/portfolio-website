@@ -26,6 +26,18 @@ html {
 
 body {
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* 4K / very large displays: rem-based type and spacing scale up a
+   little so the layout does not look lost in the middle of the screen. */
+@media (min-width: 2560px) {
+  html { font-size: 18px; }
+}
+@media (min-width: 3440px) {
+  html { font-size: 20px; }
 }
 
 ::selection {
