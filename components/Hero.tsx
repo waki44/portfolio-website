@@ -11,11 +11,11 @@ export function openChat() {
    mockup: BillMind/Clockwrk at shoulder height, RAG/Python mid-body,
    LLM Agents/FastAPI near the bottom. On mobile they hug the photo. */
 const tags = [
-  { label: "BillMind", icon: "▤", delay: "0s", className: "left-2 top-[30%] lg:left-[41%] lg:top-[31%]" },
+  { label: "BillMind", icon: "▤", delay: "0s", className: "left-2 top-[30%] lg:left-[48%] lg:top-[31%]" },
   { label: "Clockwrk", icon: "◷", delay: "0.6s", className: "right-2 top-[30%] lg:right-[5%] lg:top-[32%]" },
-  { label: "RAG", icon: "⛃", delay: "1.1s", className: "left-2 top-[52%] lg:left-[37%] lg:top-[54%]" },
+  { label: "RAG", icon: "⛃", delay: "1.1s", className: "left-2 top-[52%] lg:left-[46%] lg:top-[54%]" },
   { label: "Python", icon: "🐍", delay: "0.3s", className: "right-2 top-[52%] lg:right-[7%] lg:top-[55%]" },
-  { label: "LLM Agents", icon: "✦", delay: "0.9s", className: "bottom-[26%] left-2 lg:bottom-[19%] lg:left-[39%]" },
+  { label: "LLM Agents", icon: "✦", delay: "0.9s", className: "bottom-[26%] left-2 lg:bottom-[19%] lg:left-[47%]" },
   { label: "FastAPI", icon: "⚡", delay: "1.4s", className: "bottom-[26%] right-2 lg:bottom-[17%] lg:right-[9%]" },
 ];
 
@@ -39,7 +39,7 @@ export default function Hero() {
           PORT solid white, FOLIO outlined — exactly like the mockup. */}
       <p
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-10 z-0 -translate-x-1/2 select-none whitespace-nowrap text-[16.5vw] font-black leading-none tracking-[-0.02em] lg:top-14 lg:text-[15.5vw] xl:text-[16rem]"
+        className="pointer-events-none absolute left-1/2 top-10 z-[15] -translate-x-1/2 select-none whitespace-nowrap text-[16.5vw] font-black leading-none tracking-[-0.03em] lg:top-8 lg:text-[17vw]"
       >
         <span className="text-zinc-100">PORT</span>
         <span className="text-transparent [-webkit-text-stroke:2px_rgba(204,251,241,0.75)]">FOLIO</span>
@@ -47,14 +47,14 @@ export default function Hero() {
 
       {/* Large suit photo, right of centre on desktop, edges faded into
           the black background so it reads as a cutout like the mockup. */}
-      <div className="animate-fade-up relative z-10 mx-auto mt-24 h-[54svh] w-[min(88vw,430px)] sm:mt-32 lg:absolute lg:bottom-0 lg:right-[13%] lg:mt-0 lg:h-[88%] lg:w-[min(34vw,540px)]">
+      <div className="animate-fade-up relative z-10 mx-auto mt-24 h-[54svh] w-[min(88vw,430px)] sm:mt-32 lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
         <Image
           src="/hero-suit.jpg"
           alt="Portrait of Syed Waqar Raza Zaidi in a suit"
           fill
           priority
           sizes="(min-width: 1024px) 540px, 88vw"
-          className="object-cover object-top [mask-image:radial-gradient(ellipse_72%_68%_at_50%_42%,black_58%,transparent_98%)] lg:[mask-image:radial-gradient(ellipse_78%_72%_at_50%_40%,black_62%,transparent_99%)]"
+          className="object-cover object-top [mask-image:radial-gradient(ellipse_72%_68%_at_50%_42%,black_58%,transparent_98%)] lg:[mask-image:radial-gradient(ellipse_70%_64%_at_50%_44%,black_52%,transparent_97%)]"
         />
       </div>
 
@@ -84,7 +84,7 @@ export default function Hero() {
           <span className="block text-5xl text-white sm:text-6xl xl:text-7xl">
             AI Engineer <span className="font-light text-teal-300">|</span>
           </span>
-          <span className="block bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-5xl text-transparent sm:text-6xl xl:text-7xl">
+          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-5xl text-transparent sm:text-6xl xl:text-[4.35rem]">
             Software Engineer
           </span>
         </h1>
@@ -131,7 +131,7 @@ export default function Hero() {
       </div>
       <p
         aria-hidden="true"
-        className="absolute bottom-6 right-10 z-10 hidden text-[11px] font-semibold uppercase tracking-[0.3em] text-zinc-500 lg:block"
+        className="absolute bottom-6 right-32 z-10 hidden text-[11px] font-semibold uppercase tracking-[0.3em] text-zinc-500 lg:block"
       >
         Scroll <span className="text-teal-400">↓</span>
       </p>
