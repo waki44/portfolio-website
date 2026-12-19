@@ -12,7 +12,7 @@ AI Engineer and BS Artificial Intelligence student with hands-on experience buil
 
 - Email: syedwaqarraza28@gmail.com
 - GitHub: github.com/waki44
-- LinkedIn: linkedin.com/in/syed-waqar-raza-zaidi-65672b242
+- LinkedIn: linkedin.com/in/syed-waqar-raza-zaidi
 - Instagram: instagram.com/waki_44
 - Location: Islamabad, Pakistan
 

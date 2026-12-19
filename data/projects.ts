@@ -4,6 +4,9 @@ export type Project = {
   name: string;
   tagline: string;
   description: string;
+  /** Concise search title (~60 chars) and meta description for the project page. */
+  seoTitle: string;
+  seoDescription: string;
   problem: string;
   contribution: string;
   features: string[];
@@ -27,6 +30,8 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "billmind",
+    seoTitle: "BillMind — AI Invoice Automation",
+    seoDescription: "AI invoice automation with FastAPI: reads supplier invoices, checks totals, matches purchase orders and posts approved bills to QuickBooks.",
     image: "/projects/billmind.png",
     name: "BillMind — AI Invoice Automation",
     tagline: "Reads invoices, cross-checks totals, and flags anything that doesn't add up for human review",
@@ -50,6 +55,8 @@ export const projects: Project[] = [
   },
   {
     slug: "misbah-ul-huda",
+    seoTitle: "Misbah-ul-Huda — Qaza Tracker PWA",
+    seoDescription: "Installable PWA with Jafari prayer times, per-prayer Qaza tracking with a finish-date plan, Tasbeeh counter and an Arabic Ziyarat library.",
     image: "/projects/misbah-ul-huda.jpg",
     name: "Misbah-ul-Huda — Shia Islamic Companion App",
     tagline: "Installable web app with prayer & Qaza tracking, Tasbeeh and a full Ziyarat library",
@@ -100,6 +107,8 @@ export const projects: Project[] = [
   },
   {
     slug: "automated-database-code-audit-tool",
+    seoTitle: "Database Code Audit Tool — Security Checks",
+    seoDescription: "Automated analysis of database schemas and queries to surface security vulnerabilities, compliance issues and performance problems.",
     image: "/projects/automated-database-code-audit-tool.jpg",
     name: "Automated Database Code Audit Tool",
     tagline: "Streamlined security and compliance checks for database code",
@@ -123,6 +132,8 @@ export const projects: Project[] = [
   },
   {
     slug: "gympro",
+    seoTitle: "GymPro — Gym Management System",
+    seoDescription: "Full-stack gym management with React, FastAPI and MongoDB: members, fee tracking, expiry alerts and monthly revenue analytics.",
     image: "/projects/gympro.jpg",
     name: "GymPro — Gym Management System",
     tagline: "Full-stack gym management with analytics and fee tracking",
@@ -146,6 +157,8 @@ export const projects: Project[] = [
   },
   {
     slug: "datanest-ai-assistant",
+    seoTitle: "DataNest — Desktop AI Assistant",
+    seoDescription: "Windows desktop AI assistant built with Python and CustomTkinter, connected to LLM workflows through the Google Gemini API.",
     image: "/projects/datanest-ai-assistant.jpg",
     name: "DataNest AI Assistant — Desktop AI Operator",
     tagline: "Windows desktop assistant with API-connected LLM workflows",
@@ -167,6 +180,8 @@ export const projects: Project[] = [
   },
   {
     slug: "ai-content-detector",
+    seoTitle: "AI Content Detector — Text & Image Analysis",
+    seoDescription: "Multimodal web app that analyses text and images for AI-generated content, with confidence scores and explanatory results.",
     image: "/projects/ai-content-detector.jpg",
     name: "AI Content Detector — Multimodal Web Application",
     tagline: "Text and image analysis with confidence scores",
@@ -189,6 +204,8 @@ export const projects: Project[] = [
   },
   {
     slug: "image-caption-generator",
+    seoTitle: "Image Caption Generator — BLIP + PyTorch",
+    seoDescription: "Image captioning with Salesforce BLIP, PyTorch and Hugging Face Transformers, served through an interactive Gradio interface.",
     image: "/projects/image-caption-generator.jpg",
     name: "Image Caption Generator",
     tagline: "BLIP-powered image captioning with an interactive Gradio interface",
@@ -210,6 +227,8 @@ export const projects: Project[] = [
   },
   {
     slug: "rumicloud-share-space",
+    seoTitle: "RumiCloud — File-Sharing Platform",
+    seoDescription: "Cloud file-sharing prototype with uploads, shareable links and file management, built on a full-stack web architecture.",
     image: "/projects/rumicloud-share-space.jpg",
     name: "RumiCloud Share Space — File-Sharing Platform",
     tagline: "Cloud file-sharing prototype with shareable links",
@@ -227,6 +246,8 @@ export const projects: Project[] = [
   },
   {
     slug: "rag-portfolio-agent",
+    seoTitle: "RAG Portfolio Agent — Semantic Retrieval",
+    seoDescription: "Conversational portfolio agent using semantic retrieval and RAG, plus Python utilities for scraping, files and data processing.",
     image: "/projects/rag-portfolio-agent.jpg",
     name: "RAG Portfolio Agent & LLM Utilities",
     tagline: "Conversational portfolio agent using semantic retrieval and RAG",
@@ -249,6 +270,8 @@ export const projects: Project[] = [
   },
   {
     slug: "ai-sentiment-analyzer",
+    seoTitle: "AI Sentiment Analyzer — ML Web App",
+    seoDescription: "Machine-learning web app classifying customer reviews as positive or negative, built with Scikit-Learn, TF-IDF and Streamlit.",
     image: "/projects/ai-sentiment-analyzer.jpg",
     name: "AI Sentiment Analyzer",
     tagline: "ML web app for customer review sentiment classification",
@@ -270,6 +293,8 @@ export const projects: Project[] = [
   },
   {
     slug: "fbr-taxengine",
+    seoTitle: "FBR TaxEngine — Pakistan Tax CLI",
+    seoDescription: "Python CLI for Pakistan FBR tax calculation and wealth-statement figures for salaried individuals and freelancers, an IRIS helper.",
     image: "/projects/fbr-taxengine.jpg",
     name: "FBR TaxEngine — Tax & Wealth Statement CLI",
     tagline: "Pakistan FBR tax calculation CLI engine for salaried and freelancers",

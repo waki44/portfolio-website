@@ -13,22 +13,22 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const project = getProject(slug);
   if (!project) return { title: "Project not found" };
   return {
-    title: project.name,
-    description: project.description,
+    title: { absolute: project.seoTitle },
+    description: project.seoDescription,
     alternates: {
       canonical: `/projects/${project.slug}`,
     },
     openGraph: {
-      title: project.name,
-      description: project.description,
+      title: project.seoTitle,
+      description: project.seoDescription,
       type: "article",
       url: `/projects/${project.slug}`,
       images: [{ url: project.image, alt: `${project.name} — project by Syed Waqar Raza Zaidi` }],
     },
     twitter: {
       card: "summary_large_image",
-      title: project.name,
-      description: project.description,
+      title: project.seoTitle,
+      description: project.seoDescription,
       images: [project.image],
     },
   };

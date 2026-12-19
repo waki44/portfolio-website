@@ -3,10 +3,14 @@ import { Geist, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
-import ChatWidget from "@/components/ChatWidget";
+import dynamic from "next/dynamic";
+
+// Lazy-loaded: the chat widget is not needed for first paint / LCP.
+const ChatWidget = dynamic(() => import("@/components/ChatWidget"));
 import { profile } from "@/data/profile";
 
 const siteUrl = "https://syedwaqarraza.vercel.app";
+const homeTitle = "Syed Waqar Raza Zaidi — AI Engineer, Islamabad";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,7 +27,7 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${profile.name} — ${profile.title}`,
+    default: homeTitle,
     template: `%s | ${profile.name}`,
   },
   description: profile.seoDescription,
@@ -33,54 +37,19 @@ export const metadata: Metadata = {
   verification: {
     google: "UJN524NbaFLvwblfhlseRRld4NwQKsaiJz9QtUCwjiQ",
   },
-  keywords: [
-    "Syed Waqar Raza Zaidi",
-    "Syed Waqar Raza",
-    "Waqar Zaidi",
-    "Waqar Raza Zaidi",
-    "Waqar Raza",
-    "Waqar",
-    "AI Engineer",
-    "AI Engineer in Islamabad",
-    "AI Engineer Islamabad",
-    "AI Engineer Islamabad Pakistan",
-    "AI Engineer Pakistan",
-    "Python developer",
-    "Python developer in Islamabad",
-    "Python developer Pakistan",
-    "Python automation developer",
-    "Python Automation & Software Developer",
-    "Software developer",
-    "Data Analyst",
-    "Data Analyst Islamabad",
-    "Machine Learning engineer",
-    "ML engineer",
-    "RAG developer",
-    "RAG chatbot developer",
-    "LLM developer",
-    "FastAPI developer",
-    "React developer",
-    "Python",
-    "Machine Learning",
-    "LLM",
-    "RAG",
-    "FastAPI",
-    "React",
-    "Islamabad",
-  ],
   authors: [{ name: profile.name }],
   openGraph: {
     type: "website",
     url: siteUrl,
     siteName: profile.name,
-    title: `${profile.name} — ${profile.title}`,
+    title: homeTitle,
     description: profile.seoDescription,
     locale: "en_US",
     images: [{ url: "/og-image.jpg", width: 1200, height: 600, alt: `${profile.name} — AI Engineer, Portfolio` }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} — ${profile.title}`,
+    title: homeTitle,
     description: profile.seoDescription,
     images: ["/og-image.jpg"],
   },
@@ -115,7 +84,7 @@ const personJsonLd = {
       "@type": "ProfilePage",
       "@id": `${siteUrl}/#profilepage`,
       url: siteUrl,
-      name: `${profile.name} — ${profile.title}`,
+      name: homeTitle,
       isPartOf: { "@id": `${siteUrl}/#website` },
       mainEntity: { "@id": `${siteUrl}/#person` },
     },
@@ -123,55 +92,19 @@ const personJsonLd = {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
       name: profile.name,
-  alternateName: ["Waqar", "Waqar Zaidi", "Syed Waqar Zaidi", "Syed Waqar Raza", "Waqar Raza Zaidi", "Waqar Raza"],
+  alternateName: "waki44",
   jobTitle: "AI Engineer",
-  hasOccupation: [
-    { "@type": "Occupation", name: "AI Engineer" },
-    { "@type": "Occupation", name: "Python Developer" },
-    { "@type": "Occupation", name: "Software Developer" },
-    { "@type": "Occupation", name: "Data Analyst" },
-  ],
   description: profile.summary,
   url: siteUrl,
-  email: profile.email,
   address: {
     "@type": "PostalAddress",
     addressLocality: "Islamabad",
     addressCountry: "PK",
   },
-  workLocation: {
-    "@type": "City",
-    name: "Islamabad, Pakistan",
-  },
-  alumniOf: {
-    "@type": "CollegeOrUniversity",
-    name: "Federal Urdu University of Arts, Sciences & Technology (FUUAST)",
-  },
-  knowsAbout: [
-    "Artificial Intelligence",
-    "Machine Learning",
-    "Python",
-    "Python development",
-    "Python automation",
-    "Software development",
-    "AI engineering",
-    "PyTorch",
-    "Large Language Models",
-    "RAG",
-    "RAG chatbots",
-    "Data Analytics",
-    "Data Analysis",
-    "FastAPI",
-    "React",
-  ],
+  knowsAbout: ["Machine learning", "RAG", "LLMs", "Python", "FastAPI"],
       image: `${siteUrl}${profile.photo}`,
       mainEntityOfPage: { "@id": `${siteUrl}/#profilepage` },
-      sameAs: [
-        profile.linkedin.url,
-        "https://github.com/waki44",
-        profile.instagram.url,
-        profile.x.url,
-      ],
+      sameAs: ["https://github.com/waki44", "https://www.linkedin.com/in/syed-waqar-raza-zaidi/"],
     },
   ],
 };

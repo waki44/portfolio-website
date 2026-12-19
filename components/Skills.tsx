@@ -1,5 +1,8 @@
 import Reveal, { SectionHeading } from "./Reveal";
-import SkillsGraph from "./SkillsGraph";
+import dynamic from "next/dynamic";
+
+// Lazy-loaded: interactive map is below the fold, plain list is default.
+const SkillsGraph = dynamic(() => import("./SkillsGraph"));
 import { skillGroups } from "@/data/profile";
 import { projects } from "@/data/projects";
 
