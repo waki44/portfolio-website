@@ -164,6 +164,36 @@ body {
   animation-delay: 0.3s;
 }
 
+/* Chat button invite (19 Dec 2026): a gentle nudge every few seconds,
+   a shine sweep across the pill, and a wiggling sparkle. Flat colours
+   only — no glow, per the owner's instruction. */
+@keyframes chat-nudge {
+  0%, 82%, 100% { transform: translateY(0); }
+  86% { transform: translateY(-7px) rotate(-1deg); }
+  90% { transform: translateY(0); }
+  94% { transform: translateY(-4px) rotate(1deg); }
+  97% { transform: translateY(0); }
+}
+.animate-chat-nudge {
+  animation: chat-nudge 4.5s ease-in-out infinite;
+}
+@keyframes chat-shine {
+  0%, 55% { transform: translateX(-220%) skewX(-18deg); }
+  85%, 100% { transform: translateX(420%) skewX(-18deg); }
+}
+.animate-chat-shine {
+  left: 0;
+  animation: chat-shine 4.5s ease-in-out infinite;
+}
+@keyframes chat-sparkle {
+  0%, 82%, 100% { transform: rotate(0deg) scale(1); }
+  88% { transform: rotate(18deg) scale(1.18); }
+  94% { transform: rotate(-10deg) scale(1.08); }
+}
+.animate-chat-sparkle {
+  animation: chat-sparkle 4.5s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -178,6 +208,9 @@ body {
   .animate-hero-letter,
   .animate-hero-photo,
   .animate-hero-tag-in,
+  .animate-chat-nudge,
+  .animate-chat-shine,
+  .animate-chat-sparkle,
   .typing-dot {
     animation: none;
     opacity: 1;

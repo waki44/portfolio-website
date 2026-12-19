@@ -99,13 +99,35 @@ export default function ChatWidget() {
         aria-label="Chat with my AI assistant"
         aria-expanded={open}
         aria-controls="chat-panel"
-        className="fixed bottom-5 right-5 z-[60] inline-flex h-14 items-center justify-center gap-2.5 rounded-full border-2 border-white/80 bg-teal-400 px-5 text-base font-bold text-black transition hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 sm:bottom-6 sm:right-6"
+        className={`group fixed bottom-5 right-5 z-[60] inline-flex items-center gap-3 overflow-hidden rounded-full border-2 border-white/80 bg-gradient-to-r from-teal-300 via-teal-400 to-emerald-400 py-2 pl-2 pr-5 text-left text-black transition duration-300 hover:scale-[1.04] hover:from-teal-200 hover:to-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 active:scale-95 sm:bottom-6 sm:right-6 ${open ? "" : "animate-chat-nudge"}`}
       >
-        <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          {open ? <path d="M18 6 6 18M6 6l12 12" /> : <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />}
-        </svg>
-        <span>{open ? "Close" : "Ask AI"}</span>
-        {!open && <span aria-hidden="true" className="h-2.5 w-2.5 animate-pulse rounded-full bg-black" />}
+        {/* Shine sweep that glides across the pill every few seconds */}
+        {!open && (
+          <span aria-hidden="true" className="animate-chat-shine pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/50 to-transparent" />
+        )}
+        <span className="relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-black text-teal-300">
+          {open ? (
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          ) : (
+            <>
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="animate-chat-sparkle h-6 w-6" fill="currentColor">
+                <path d="M12 2.5c.6 4.9 2.6 6.9 7.5 7.5-4.9.6-6.9 2.6-7.5 7.5-.6-4.9-2.6-6.9-7.5-7.5C9.4 9.4 11.4 7.4 12 2.5Z" />
+                <path d="M19 14.5c.3 2.4 1.3 3.4 3.7 3.7-2.4.3-3.4 1.3-3.7 3.7-.3-2.4-1.3-3.4-3.7-3.7 2.4-.3 3.4-1.3 3.7-3.7Z" />
+              </svg>
+              <span aria-hidden="true" className="absolute -right-0.5 -top-0.5 h-3 w-3 animate-pulse rounded-full border-2 border-teal-400 bg-emerald-500" />
+            </>
+          )}
+        </span>
+        {open ? (
+          <span className="text-base font-bold">Close</span>
+        ) : (
+          <span className="relative leading-tight">
+            <span className="block text-[15px] font-extrabold tracking-tight">Psst… ask my AI</span>
+            <span className="block text-[11px] font-semibold text-black/70">It knows everything about me</span>
+          </span>
+        )}
       </button>
 
       {open && (

@@ -251,13 +251,9 @@ export default function Hero() {
         <span><span className="mr-2 text-teal-400">•</span>Based in Pakistan</span>
         <span className="h-px w-16 bg-zinc-700" />
         <span>Working globally</span>
+        <span className="h-px w-16 bg-zinc-700" />
+        <span>Scroll <span className="text-teal-400">↓</span></span>
       </div>
-      <p
-        aria-hidden="true"
-        className="absolute bottom-6 right-32 z-10 hidden text-[11px] font-semibold uppercase tracking-[0.3em] text-zinc-500 lg:block"
-      >
-        Scroll <span className="text-teal-400">↓</span>
-      </p>
     </section>
   );
 }
