@@ -104,7 +104,7 @@ export default function Hero() {
             className={
               index < 4
                 ? "animate-hero-letter inline-block text-zinc-100"
-                : "animate-hero-letter inline-block text-transparent [-webkit-text-stroke:1.5px_rgba(204,251,241,0.75)]"
+                : "animate-hero-letter inline-block text-transparent [-webkit-text-stroke:1.5px_rgba(226,218,202,0.75)]"
             }
           >
             {letter}
@@ -129,13 +129,13 @@ export default function Hero() {
             they melt into the black background. Face stays untouched. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_64%_62%_at_50%_42%,transparent_38%,rgba(0,0,0,0.65)_72%,#000_100%)] lg:bg-[radial-gradient(ellipse_62%_60%_at_50%_44%,transparent_34%,rgba(0,0,0,0.7)_70%,#000_100%)]"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_64%_62%_at_50%_42%,transparent_38%,rgba(0,0,0,0.65)_72%,#0c0c0f_100%)] lg:bg-[radial-gradient(ellipse_62%_60%_at_50%_44%,transparent_34%,rgba(0,0,0,0.7)_70%,#0c0c0f_100%)]"
         />
         {/* Mobile only: long soft fades so no hard rectangle edge
             shows at the photo bottom or sides. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,#000_0%,rgba(0,0,0,0.55)_18%,transparent_42%),linear-gradient(to_right,rgba(0,0,0,0.85)_0%,transparent_26%),linear-gradient(to_left,rgba(0,0,0,0.7)_0%,transparent_22%)] sm:hidden"
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,#0c0c0f_0%,rgba(0,0,0,0.55)_18%,transparent_42%),linear-gradient(to_right,rgba(0,0,0,0.85)_0%,transparent_26%),linear-gradient(to_left,rgba(0,0,0,0.7)_0%,transparent_22%)] sm:hidden"
         />
       </div>
 

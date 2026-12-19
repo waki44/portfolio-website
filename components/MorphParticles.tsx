@@ -47,7 +47,7 @@ export default function MorphParticles() {
         p.x += (targets[i].x - p.x) * 0.045; p.y += (targets[i].y - p.y) * 0.045;
         const jx = Math.sin(t * 2 + i) * 0.006, jy = Math.cos(t * 1.7 + i * .7) * 0.006;
         ctx!.beginPath(); ctx!.arc(S/2 + (p.x + jx) * S * .42, S/2 + (p.y + jy) * S * .42, p.r, 0, 7);
-        ctx!.fillStyle = i % 5 === 0 ? "rgba(204,251,241,.95)" : "rgba(45,212,191,.85)"; ctx!.fill();
+        ctx!.fillStyle = i % 5 === 0 ? "rgba(226,218,202,.95)" : "rgba(165,140,118,.85)"; ctx!.fill();
       });
       raf = requestAnimationFrame(frame);
     }

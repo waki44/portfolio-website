@@ -14,12 +14,12 @@ type Particle = {
   color: string;
 };
 
-const GRADIENT_FROM = { r: 45, g: 212, b: 191 }; // teal-400
-const GRADIENT_TO = { r: 52, g: 211, b: 153 }; // emerald-400
+const GRADIENT_FROM = { r: 201, g: 178, b: 153 }; // accent-300
+const GRADIENT_TO = { r: 165, g: 140, b: 118 }; // accent-400
 
 /**
  * The hero name as a particle field: extra-bold capital letters, coloured
- * in one smooth teal→emerald gradient (the site accent). Dots fly in once
+ * in one smooth gold-brown gradient (the site accent). Dots fly in once
  * on load and form the name — then, the moment every dot has settled, the
  * name resolves into solid bold gradient text. That final solid state is
  * the point: dotted letters alone stay hard to read and never look quite
@@ -112,7 +112,7 @@ export default function ParticleName() {
       // Thin out randomly if the name sampled more particles than the cap.
       while (points.length > cap) points.splice(Math.floor(Math.random() * points.length), 1);
       particles = points.map((p) => {
-        // One smooth gradient across the name (left teal → right emerald):
+        // One smooth gradient across the name (left light gold → right accent):
         // neighbouring dots share a colour, so letterforms stay coherent
         // and readable, unlike the old random colour mix.
         const t = w > 0 ? p.x / w : 0;
@@ -176,8 +176,8 @@ export default function ParticleName() {
         if (allSettled) {
           ctx2d.clearRect(0, 0, w, h);
           const grad = ctx2d.createLinearGradient(0, 0, w, 0);
-          grad.addColorStop(0, "#2dd4bf");
-          grad.addColorStop(1, "#14b8a6");
+          grad.addColorStop(0, "#a58c76");
+          grad.addColorStop(1, "#8f7660");
           ctx2d.fillStyle = grad;
           ctx2d.font = `800 ${fontSizeRef.current}px "JetBrains Mono", monospace`;
           ctx2d.textAlign = "left";

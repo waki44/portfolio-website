@@ -108,7 +108,7 @@ export default function SkillsGraph() {
                 y2={nb.y}
                 vectorEffect="non-scaling-stroke"
                 className="transition-opacity duration-300"
-                stroke={highlighted ? "#2dd4bf" : "#3f3f46"}
+                stroke={highlighted ? "#a58c76" : "#453b2e"}
                 strokeWidth={highlighted ? 1.5 : 1}
                 opacity={activeId && !highlighted && activeId !== a && activeId !== b ? 0.35 : 1}
               />
