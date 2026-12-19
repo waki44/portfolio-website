@@ -1,5 +1,9 @@
 # Projects
 
+## BillMind — AI Invoice Automation
+
+An AI accounts-payable system that reads supplier invoices from email and uploads, extracts and validates fields, cross-checks totals (subtotal + tax must equal the total, otherwise it never auto-posts), predicts GL coding, matches purchase orders, flags duplicates and mismatches for human review, routes by confidence, and posts approved bills to QuickBooks. Built with Python, FastAPI, React, PostgreSQL, Docker, Gemini Vision and the QuickBooks API. Benchmark: all fields correct on 20 clean, hand-labelled invoices; scanned or messy invoices are not benchmarked yet. Live at billmind.vercel.app, code at github.com/waki44/billmind.
+
 ## Automated Database Code Audit Tool
 
 Built with Python, database schema analysis, security and compliance techniques. It automates schema and query analysis to find vulnerabilities and optimise performance. Available at github.com/waki44/Autonomous-code-autitor

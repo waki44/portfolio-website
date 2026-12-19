@@ -3,7 +3,6 @@ import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
 import Experience from "@/components/Experience";
-import Leadership from "@/components/Leadership";
 import Education from "@/components/Education";
 import Certifications from "@/components/Certifications";
 import Faq from "@/components/Faq";
@@ -37,7 +36,6 @@ export default function Home() {
       <Skills />
       <Projects />
       <Experience />
-      <Leadership />
       <Education />
       <Certifications />
       <Faq />

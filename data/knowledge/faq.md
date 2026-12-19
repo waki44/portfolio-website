@@ -30,8 +30,8 @@ Yes — he is open to AI/ML internships, AI Engineer and Python Developer roles,
 
 ## What certifications does Waqar hold?
 
-He holds certifications from Google, IBM, AWS (Machine Learning) and HP LIFE, and has completed the first four courses of DeepLearning.AI's Deep Learning Specialization — Neural Networks and Deep Learning (grade 96.66%), Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization, Structuring Machine Learning Projects, and Convolutional Neural Networks.
+He has completed the first four courses of DeepLearning.AI's Deep Learning Specialization — Neural Networks and Deep Learning, Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization, Structuring Machine Learning Projects, and Convolutional Neural Networks — plus the Deloitte Australia Data Analytics Job Simulation on Forage (December 2026), Google and IBM Coursera certificates, a Machine Learning course from Innovista Learn Easy, and HP LIFE Critical Thinking in the AI Era.
 
 ## How can I contact Waqar?
 
-Through the contact form on the portfolio site, by email at syedwaqarraza27@gmail.com, or on LinkedIn at linkedin.com/in/syed-waqar-raza-zaidi-65672b242. His code is on GitHub at github.com/waki44.
+Through the contact form on the portfolio site, by email at syedwaqarraza28@gmail.com, or on LinkedIn at linkedin.com/in/syed-waqar-raza-zaidi-65672b242. His code is on GitHub at github.com/waki44.

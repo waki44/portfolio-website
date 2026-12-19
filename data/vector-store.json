@@ -1,6 +1,6 @@
 {
   "model": "text-embedding-3-small",
-  "createdAt": "2026-12-12T12:02:37.339Z",
+  "createdAt": "2026-12-19T17:37:37.695Z",
   "chunks": [
     {
       "id": "CV — Certifications-0",
@@ -11,13 +11,13 @@
     {
       "id": "CV — Certifications-1",
       "source": "CV — Certifications",
-      "text": "- Neural Networks and Deep Learning — DeepLearning.AI / Coursera (verified, November 2026)\n- Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization — DeepLearning.AI / Coursera (verified, November 2026)\n- Structuring Machine Learning Projects — DeepLearning.AI / Coursera (verified, November 2026)\n- Convolutional Neural Networks — DeepLearning.AI / Coursera (verified, December 2026)\n- Crash Course on Python — Google / Coursera (verified)\n- Python for Data Science, AI & Development — IBM / Coursera (verified)\n- Machine Learning Course — Innovista Learn Easy\n- Critical Thinking in the AI Era — HP LIFE\n- CS101 Intro to Programming I — Saylor Academy\n- ChatGPT and",
+      "text": "- Data Analytics Job Simulation — Deloitte Australia / Forage (December 2026)\n- Neural Networks and Deep Learning — DeepLearning.AI / Coursera (verified, November 2026)\n- Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization — DeepLearning.AI / Coursera (verified, November 2026)\n- Structuring Machine Learning Projects — DeepLearning.AI / Coursera (verified, November 2026)\n- Convolutional Neural Networks — DeepLearning.AI / Coursera (verified, December 2026)\n- Foundations: Data, Data, Everywhere — Google / Coursera (verified)\n- Crash Course on Python — Google / Coursera (verified)\n- Python for Data Science, AI & Development — IBM / Coursera (verified)\n- Machin",
       "embedding": []
     },
     {
       "id": "CV — Certifications-2",
       "source": "CV — Certifications",
-      "text": "ical Thinking in the AI Era — HP LIFE\n- CS101 Intro to Programming I — Saylor Academy\n- ChatGPT and OpenAI API — freeCodeCamp / Cursa",
+      "text": "Coursera (verified)\n- Python for Data Science, AI & Development — IBM / Coursera (verified)\n- Machine Learning Course — Innovista Learn Easy\n- Critical Thinking in the AI Era — HP LIFE\n- CS101 Intro to Programming I — Saylor Academy\n- ChatGPT and OpenAI API — freeCodeCamp / Cursa",
       "embedding": []
     },
     {
@@ -59,7 +59,13 @@
     {
       "id": "CV — Faq-4",
       "source": "CV — Faq",
-      "text": "He holds certifications from Google, IBM, AWS (Machine Learning) and HP LIFE, and has completed the first four courses of DeepLearning.AI's Deep Learning Specialization — Neural Networks and Deep Learning (grade 96.66%), Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization, Structuring Machine Learning Projects, and Convolutional Neural Networks.\n## How can I contact Waqar?\nThrough the contact form on the portfolio site, by email at syedwaqarraza27@gmail.com, or on LinkedIn at linkedin.com/in/syed-waqar-raza-zaidi-65672b242. His code is on GitHub at github.com/waki44.",
+      "text": "He has completed the first four courses of DeepLearning.AI's Deep Learning Specialization — Neural Networks and Deep Learning, Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization, Structuring Machine Learning Projects, and Convolutional Neural Networks — plus the Deloitte Australia Data Analytics Job Simulation on Forage (December 2026), Google and IBM Coursera certificates, a Machine Learning course from Innovista Learn Easy, and HP LIFE Critical Thinking in the AI Era.\n## How can I contact Waqar?",
+      "embedding": []
+    },
+    {
+      "id": "CV — Faq-5",
+      "source": "CV — Faq",
+      "text": "Through the contact form on the portfolio site, by email at syedwaqarraza28@gmail.com, or on LinkedIn at linkedin.com/in/syed-waqar-raza-zaidi-65672b242. His code is on GitHub at github.com/waki44.",
       "embedding": []
     },
     {
@@ -71,29 +77,35 @@
     {
       "id": "CV — Profile-1",
       "source": "CV — Profile",
-      "text": "- Email: syedwaqarraza27@gmail.com\n- GitHub: github.com/waki44\n- GitHub: github.com/waki_44\n- LinkedIn: linkedin.com/in/syed-waqar-raza-zaidi-65672b242\n- Instagram: instagram.com/waki_44\n- Phone: +92 332-8569629\n- Location: Islamabad, Pakistan\n## Languages\n- Urdu: native\n- English: intermediate",
+      "text": "- Email: syedwaqarraza28@gmail.com\n- GitHub: github.com/waki44\n- LinkedIn: linkedin.com/in/syed-waqar-raza-zaidi-65672b242\n- Instagram: instagram.com/waki_44\n- Location: Islamabad, Pakistan\n## Languages\n- Urdu: native\n- English: intermediate",
       "embedding": []
     },
     {
       "id": "CV — Projects-0",
       "source": "CV — Projects",
-      "text": "# Projects\n## Automated Database Code Audit Tool\nBuilt with Python, database schema analysis, security and compliance techniques. It automates schema and query analysis to find vulnerabilities and optimise performance. Available at github.com/waki44/Autonomous-code-autitor\n## GymPro Gym Management System\nBuilt with React.js, FastAPI, MongoDB, Tailwind CSS, and Recharts. Features include member registration, membership records, fee tracking, expiry alerts, dashboard analytics, workout filters, and monthly revenue charts. Demo: workout-fee-manager.preview.emergentagent.com\n## DataNest AI Assistant",
+      "text": "# Projects\n## BillMind — AI Invoice Automation\nAn AI accounts-payable system that reads supplier invoices from email and uploads, extracts and validates fields, cross-checks totals (subtotal + tax must equal the total, otherwise it never auto-posts), predicts GL coding, matches purchase orders, flags duplicates and mismatches for human review, routes by confidence, and posts approved bills to QuickBooks. Built with Python, FastAPI, React, PostgreSQL, Docker, Gemini Vision and the QuickBooks API. Benchmark: all fields correct on 20 clean, hand-labelled invoices; scanned or messy invoices are not benchmarked yet. Live at billmind.vercel.app, code at github.com/waki44/billmind.",
       "embedding": []
     },
     {
       "id": "CV — Projects-1",
       "source": "CV — Projects",
-      "text": "Built with Python, CustomTkinter, and the Google Gemini API. A Windows desktop AI operator with a custom GUI. Available at github.com/waki44/DataNest-AI-Assistant\n## AI Content Detector\nBuilt with HTML, CSS, JavaScript, the Claude API, and the Hugging Face Inference API. It provides text and image analysis with confidence scores and explanations. (The GitHub repository was deleted by the owner and is no longer available.)\n## Image Caption Generator\nBuilt with Python, PyTorch, Hugging Face Transformers, Salesforce BLIP, and Gradio. It uses BLIP for image captioning with a Gradio UI.\n## RumiCloud Share Space",
+      "text": "## Automated Database Code Audit Tool\nBuilt with Python, database schema analysis, security and compliance techniques. It automates schema and query analysis to find vulnerabilities and optimise performance. Available at github.com/waki44/Autonomous-code-autitor\n## GymPro Gym Management System\nBuilt with React.js, FastAPI, MongoDB, Tailwind CSS, and Recharts. Features include member registration, membership records, fee tracking, expiry alerts, dashboard analytics, workout filters, and monthly revenue charts. Demo: workout-fee-manager.preview.emergentagent.com\n## DataNest AI Assistant",
       "embedding": []
     },
     {
       "id": "CV — Projects-2",
       "source": "CV — Projects",
-      "text": "A full-stack cloud storage project built with Lovable AI. Features include uploads, shareable links, and file management. Demo: preview--rumicloud-share-space.lovable.app\n## RAG Portfolio Agent & LLM Utilities\nBuilt with Python, vector databases, semantic search, LLM APIs, and REST APIs. Includes a conversational portfolio agent with semantic retrieval and RAG, a local multi-model API wrapper and testing environment, and utilities for file organisation, web scraping, and data processing.\n## AI Sentiment Analyzer",
+      "text": "Built with Python, CustomTkinter, and the Google Gemini API. A Windows desktop AI operator with a custom GUI. Available at github.com/waki44/DataNest-AI-Assistant\n## AI Content Detector\nBuilt with HTML, CSS, JavaScript, the Claude API, and the Hugging Face Inference API. It provides text and image analysis with confidence scores and explanations. (The GitHub repository was deleted by the owner and is no longer available.)\n## Image Caption Generator\nBuilt with Python, PyTorch, Hugging Face Transformers, Salesforce BLIP, and Gradio. It uses BLIP for image captioning with a Gradio UI.\n## RumiCloud Share Space",
       "embedding": []
     },
     {
       "id": "CV — Projects-3",
+      "source": "CV — Projects",
+      "text": "A full-stack cloud storage project built with Lovable AI. Features include uploads, shareable links, and file management. Demo: preview--rumicloud-share-space.lovable.app\n## RAG Portfolio Agent & LLM Utilities\nBuilt with Python, vector databases, semantic search, LLM APIs, and REST APIs. Includes a conversational portfolio agent with semantic retrieval and RAG, a local multi-model API wrapper and testing environment, and utilities for file organisation, web scraping, and data processing.\n## AI Sentiment Analyzer",
+      "embedding": []
+    },
+    {
+      "id": "CV — Projects-4",
       "source": "CV — Projects",
       "text": "Built with Python, Scikit-Learn, TF-IDF, and Streamlit. An end-to-end ML web app that classifies customer reviews into positive or negative sentiments. Available at github.com/waki44/ai-sentiment-analyzer\n## FBR TaxEngine — Tax & Wealth Statement CLI\nBuilt in Python. A Pakistan FBR tax calculation and wealth statement CLI engine for salaried individuals and freelancers, designed as an IRIS helper. Available at github.com/waki44/FBR-TaxEngine",
       "embedding": []

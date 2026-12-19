@@ -10,15 +10,16 @@ const EPOCHS = [
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
-  { id: "leadership", label: "Leadership" },
   { id: "education", label: "Education" },
   { id: "certifications", label: "Certifications" },
   { id: "contact", label: "Contact" },
 ] as const;
 
 /**
- * Thin fixed side panel (desktop only): a training loss curve that draws
- * itself as you scroll, plus a live "Epoch x/8 — loss: y" label. The loss
+ * Thin fixed side panel (desktop only, purely decorative: aria-hidden
+ * and pointer-events-none so screen readers and clicks ignore it): a
+ * training loss curve that draws
+ * itself as you scroll, plus a live "Epoch x/7 — loss: y" label. The loss
  * value is a visual metaphor derived from scroll progress, not a real
  * training metric.
  */
@@ -43,7 +44,7 @@ export default function TrainingPanel() {
   useEffect(() => {
     let ticking = false;
     // Last values actually rendered: scroll fires constantly, but the panel
-    // only shows progress to 2 decimals and one of 8 epochs, so skip
+    // only shows progress to 2 decimals and one of 7 epochs, so skip
     // re-renders when neither visible value changed.
     const prev = { p: -1, e: -1 };
     function update() {
@@ -103,8 +104,8 @@ export default function TrainingPanel() {
 
   return (
     <aside
-      aria-label="Reading progress as training epochs"
-      className="fixed right-4 top-1/2 z-40 hidden w-[76px] -translate-y-1/2 flex-col items-center gap-3 rounded-2xl border border-zinc-800 bg-zinc-950/80 px-2 py-4 backdrop-blur lg:flex"
+      aria-hidden="true"
+      className="pointer-events-none fixed right-4 top-1/2 z-40 hidden w-[76px] -translate-y-1/2 flex-col items-center gap-3 rounded-2xl border border-zinc-800 bg-zinc-950/80 px-2 py-4 backdrop-blur lg:flex"
     >
       <p className="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-300">
         Training

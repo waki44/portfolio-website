@@ -89,7 +89,7 @@ export default function ModelLoader() {
         stage === "fading" ? "-translate-y-4 opacity-0" : "opacity-100"
       }`}
     >
-      <div className="w-full max-w-md font-mono text-sm sm:text-base">
+      <div aria-hidden="true" className="w-full max-w-md font-mono text-sm sm:text-base">
         <p className="text-zinc-300">&gt; boot sequence initiated</p>
         {progress > 15 && (
           <p className="mt-2 text-teal-300">&gt; loading weights ... {Math.floor(progress)}%</p>

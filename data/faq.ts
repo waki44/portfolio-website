@@ -42,11 +42,11 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "What certifications does Waqar hold?",
     answer:
-      "He holds certifications from Google, IBM, AWS (Machine Learning) and HP LIFE, and has completed the first four courses of DeepLearning.AI's Deep Learning Specialization — Neural Networks and Deep Learning (grade 96.66%), Improving Deep Neural Networks, Structuring Machine Learning Projects, and Convolutional Neural Networks. The full list is in the Certifications section above.",
+      "He has completed the first four courses of DeepLearning.AI's Deep Learning Specialization — Neural Networks and Deep Learning, Improving Deep Neural Networks, Structuring Machine Learning Projects, and Convolutional Neural Networks — plus the Deloitte Australia Data Analytics Job Simulation on Forage, Google and IBM Coursera certificates, a Machine Learning course from Innovista Learn Easy, and HP LIFE Critical Thinking in the AI Era. The full list is in the Certifications section above.",
   },
   {
     question: "How can I contact Waqar?",
     answer:
-      "Through the contact form on this page, by email at syedwaqarraza27@gmail.com, or on LinkedIn at linkedin.com/in/syed-waqar-raza-zaidi-65672b242. His code is on GitHub at github.com/waki44.",
+      "Through the contact form on this page, by email at syedwaqarraza28@gmail.com, or on LinkedIn at linkedin.com/in/syed-waqar-raza-zaidi-65672b242. His code is on GitHub at github.com/waki44.",
   },
 ];

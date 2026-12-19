@@ -7,10 +7,8 @@ export const profile = {
   displayTitle: "AI Engineer | Python Automation & Software Developer",
   location: "Islamabad, Pakistan",
   email: "syedwaqarraza28@gmail.com",
-  phone: { display: "+92 332-8569629", href: "tel:+923328569629" },
   github: [
     { label: "github.com/waki44", url: "https://github.com/waki44" },
-    { label: "github.com/waki_44", url: "https://github.com/waki_44" },
   ],
   photo: "/profile-photo.jpg",
   linkedin: {
@@ -150,6 +148,7 @@ export const education: EducationItem[] = [
 ];
 
 export const certifications: string[] = [
+  "Data Analytics Job Simulation — Deloitte Australia / Forage (December 2026)",
   "Neural Networks and Deep Learning — DeepLearning.AI / Coursera (Verified)",
   "Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization — DeepLearning.AI / Coursera (Verified)",
   "Structuring Machine Learning Projects — DeepLearning.AI / Coursera (Verified)",

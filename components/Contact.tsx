@@ -79,15 +79,6 @@ export default function Contact() {
                 </a>
               </div>
               <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
-                <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">Phone</h3>
-                <a
-                  href={profile.phone.href}
-                  className="mt-1 block text-base font-bold text-white transition hover:text-teal-200 focus-visible:outline-2 focus-visible:outline-teal-400"
-                >
-                  {profile.phone.display}
-                </a>
-              </div>
-              <div className="glass-card glass-card-hover rounded-[1.75rem] p-6">
                 <h3 className="text-[11px] font-bold uppercase tracking-[0.3em] text-teal-300">GitHub</h3>
                 <ul className="mt-1 space-y-1">
                   {profile.github.map((g) => (

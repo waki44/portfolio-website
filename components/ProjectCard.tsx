@@ -4,14 +4,11 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Project } from "@/data/projects";
-import CountUp from "./CountUp";
 
 /**
  * Project card as a "model card": 3D tilt following the mouse, a soft neon
- * glow behind it on hover, and metric counters that count up when the card
- * enters the screen. Tilt is desktop-only and disabled for reduced motion.
- * Metrics are honest counts from the project itself plus any real measured
- * metrics added to the project data later — never invented numbers.
+ * glow behind it on hover. Tilt is desktop-only and disabled for
+ * reduced motion.
  */
 export default function ProjectCard({ project }: { project: Project }) {
   const cardRef = useRef<HTMLElement | null>(null);
@@ -37,11 +34,6 @@ export default function ProjectCard({ project }: { project: Project }) {
     if (card) card.style.transform = "";
   }
 
-  const metrics = [
-    ...(project.metrics ?? []),
-    { label: "Features", value: project.features.length },
-    { label: "Technologies", value: project.technologies.length },
-  ];
 
   return (
     <div className="group relative h-full">
@@ -86,16 +78,6 @@ export default function ProjectCard({ project }: { project: Project }) {
               </li>
             ))}
           </ul>
-          <div className="mt-6 grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
-            {metrics.map((m) => (
-              <div key={m.label}>
-                <p className="text-2xl font-black text-teal-300">
-                  <CountUp value={m.value} />
-                </p>
-                <p className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">{m.label}</p>
-              </div>
-            ))}
-          </div>
           <div className="mt-auto pt-5">
             <span className="glass-pill inline-flex rounded-full px-4 py-2 text-sm font-bold text-teal-200" aria-hidden="true">
               View case study →

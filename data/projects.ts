@@ -40,7 +40,7 @@ export const projects: Project[] = [
       "Totals gate — if subtotal + tax does not equal the total, it never auto-posts; a person reviews it",
       "Confidence routing — 0.85 and above auto-drafts, below goes to the review queue",
       "Three-way matching against purchase orders plus duplicate detection",
-      "Measured 100% per-field accuracy on 20 hand-labelled clean invoices",
+      "Benchmark: all fields correct on 20 clean, hand-labelled invoices; scanned or messy invoices are not benchmarked yet",
       "Approved bills post to QuickBooks (sandbox verified)",
     ],
     technologies: ["Python", "FastAPI", "React", "PostgreSQL", "Docker", "Gemini Vision", "QuickBooks API"],

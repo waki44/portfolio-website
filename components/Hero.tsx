@@ -207,9 +207,9 @@ export default function Hero() {
 
         <p
           style={{ animationDelay: "0.85s" }}
-          className="animate-fade-up mt-3 max-w-md text-[13px] leading-relaxed text-zinc-300 sm:mt-6 sm:text-lg"
+          className="animate-fade-up mt-3 max-w-xl text-[13px] leading-relaxed text-zinc-300 sm:mt-6 sm:text-lg"
         >
-          Building intelligent systems, scalable backends &amp; real-world AI products.
+          I build AI that reads supplier invoices, checks the totals, and flags anything that doesn&rsquo;t add up for a human.
         </p>
         <p
           style={{ animationDelay: "0.95s" }}

@@ -2,7 +2,7 @@ import { Resend } from "resend";
 import { rateLimit } from "@/lib/rate-limit";
 import { isSpamSubmission, validateContactForm } from "@/lib/validation";
 
-const CONTACT_INBOX = "syedwaqarraza27@gmail.com";
+const CONTACT_INBOX = "syedwaqarraza28@gmail.com";
 
 export async function POST(request: Request) {
   const ip =
