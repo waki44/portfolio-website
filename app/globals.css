@@ -66,6 +66,20 @@ body {
   animation: fade-up 0.6s ease both;
 }
 
+/* Floating tags around the hero photo (paired with components/Hero.tsx) */
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+.animate-hero-float {
+  animation: hero-float 3.6s ease-in-out infinite;
+}
+
 @keyframes typing-dot {
   0%,
   60%,
@@ -98,6 +112,7 @@ body {
     transition: none;
   }
   .animate-fade-up,
+  .animate-hero-float,
   .typing-dot {
     animation: none;
     opacity: 1;
