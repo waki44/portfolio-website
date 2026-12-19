@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useEffect, useRef } from "react";
 import { profile } from "@/data/profile";
 
 export function openChat() {
@@ -9,19 +10,81 @@ export function openChat() {
 
 /* Glass tags floating around the photo, positioned like the approved
    mockup: BillMind/Clockwrk at shoulder height, RAG/Python mid-body,
-   LLM Agents/FastAPI near the bottom. On mobile they hug the photo. */
+   LLM Agents/FastAPI near the bottom. On mobile they hug the photo.
+   Each tag flies in from its own direction on load (fromX/fromY),
+   then floats gently and follows the mouse with its own depth. */
 const tags = [
-  { label: "BillMind", icon: "▤", delay: "0s", className: "left-2 top-[30%] lg:left-[48%] lg:top-[31%]" },
-  { label: "Clockwrk", icon: "◷", delay: "0.6s", className: "right-2 top-[30%] lg:right-[5%] lg:top-[32%]" },
-  { label: "RAG", icon: "⛃", delay: "1.1s", className: "left-2 top-[52%] lg:left-[46%] lg:top-[54%]" },
-  { label: "Python", icon: "🐍", delay: "0.3s", className: "right-2 top-[52%] lg:right-[7%] lg:top-[55%]" },
-  { label: "LLM Agents", icon: "✦", delay: "0.9s", className: "bottom-[26%] left-2 lg:bottom-[19%] lg:left-[47%]" },
-  { label: "FastAPI", icon: "⚡", delay: "1.4s", className: "bottom-[26%] right-2 lg:bottom-[17%] lg:right-[9%]" },
+  { label: "BillMind", icon: "▤", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-2 top-[30%] lg:left-[48%] lg:top-[31%]" },
+  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-2 top-[30%] lg:right-[5%] lg:top-[32%]" },
+  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-2 top-[52%] lg:left-[46%] lg:top-[54%]" },
+  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-2 top-[52%] lg:right-[7%] lg:top-[55%]" },
+  { label: "LLM Agents", icon: "✦", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "bottom-[26%] left-2 lg:bottom-[19%] lg:left-[47%]" },
+  { label: "FastAPI", icon: "⚡", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "bottom-[26%] right-2 lg:bottom-[17%] lg:right-[9%]" },
 ];
 
+const backdrop = "PORTFOLIO".split("");
+
 export default function Hero() {
+  const sectionRef = useRef<HTMLElement>(null);
+
+  /* Mouse parallax: tags drift slightly with the pointer, each at its
+     own depth. Values are eased in a rAF loop and written to CSS
+     variables, so React never re-renders. Desktop fine pointers only,
+     and never when the visitor prefers reduced motion. */
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section) return;
+    if (!window.matchMedia("(pointer: fine)").matches) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    let targetX = 0;
+    let targetY = 0;
+    let currentX = 0;
+    let currentY = 0;
+    let raf = 0;
+    let running = false;
+
+    const tick = () => {
+      currentX += (targetX - currentX) * 0.06;
+      currentY += (targetY - currentY) * 0.06;
+      section.style.setProperty("--mx", currentX.toFixed(4));
+      section.style.setProperty("--my", currentY.toFixed(4));
+      if (Math.abs(targetX - currentX) > 0.001 || Math.abs(targetY - currentY) > 0.001) {
+        raf = requestAnimationFrame(tick);
+      } else {
+        running = false;
+      }
+    };
+    const start = () => {
+      if (!running) {
+        running = true;
+        raf = requestAnimationFrame(tick);
+      }
+    };
+    const onMove = (event: PointerEvent) => {
+      const rect = section.getBoundingClientRect();
+      targetX = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+      targetY = ((event.clientY - rect.top) / rect.height) * 2 - 1;
+      start();
+    };
+    const onLeave = () => {
+      targetX = 0;
+      targetY = 0;
+      start();
+    };
+
+    section.addEventListener("pointermove", onMove);
+    section.addEventListener("pointerleave", onLeave);
+    return () => {
+      section.removeEventListener("pointermove", onMove);
+      section.removeEventListener("pointerleave", onLeave);
+      cancelAnimationFrame(raf);
+    };
+  }, []);
+
   return (
     <section
+      ref={sectionRef}
       aria-labelledby="hero-heading"
       className="relative overflow-hidden bg-black lg:min-h-[calc(100svh-4.5rem)]"
     >
@@ -32,48 +95,99 @@ export default function Hero() {
       />
 
       {/* Huge PORTFOLIO backdrop spanning the full width:
-          PORT solid white, FOLIO outlined — exactly like the mockup. */}
+          PORT solid white, FOLIO outlined — exactly like the mockup.
+          On load each letter builds in one by one. */}
       <p
         aria-hidden="true"
         className="pointer-events-none absolute left-1/2 top-10 z-[15] -translate-x-1/2 select-none whitespace-nowrap text-[16.5vw] font-black leading-none tracking-[-0.03em] lg:top-8 lg:text-[17vw]"
       >
-        <span className="text-zinc-100">PORT</span>
-        <span className="text-transparent [-webkit-text-stroke:2px_rgba(204,251,241,0.75)]">FOLIO</span>
+        {backdrop.map((letter, index) => (
+          <span
+            key={index}
+            style={{ animationDelay: `${0.08 + index * 0.07}s` }}
+            className={
+              index < 4
+                ? "animate-hero-letter inline-block text-zinc-100"
+                : "animate-hero-letter inline-block text-transparent [-webkit-text-stroke:2px_rgba(204,251,241,0.75)]"
+            }
+          >
+            {letter}
+          </span>
+        ))}
       </p>
 
-      {/* Large suit photo, right of centre on desktop, edges faded into
-          the black background so it reads as a cutout like the mockup. */}
-      <div className="animate-fade-up relative z-10 mx-auto mt-24 h-[54svh] w-[min(88vw,430px)] sm:mt-32 lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
+      {/* Large navy-suit photo, right of centre on desktop. The photo
+          itself is untouched; a radial mask plus a black edge fade
+          blend the light marble background into the black hero. */}
+      <div className="animate-hero-photo relative z-10 mx-auto mt-24 h-[54svh] w-[min(88vw,430px)] sm:mt-32 lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
         <Image
-          src="/hero-suit.jpg"
-          alt="Portrait of Syed Waqar Raza Zaidi in a suit"
+          src="/hero-navy-suit.jpg"
+          alt="Portrait of Syed Waqar Raza Zaidi in a navy suit"
           fill
           priority
           sizes="(min-width: 1024px) 540px, 88vw"
-          className="object-cover object-top [mask-image:radial-gradient(ellipse_72%_68%_at_50%_42%,black_58%,transparent_98%)] lg:[mask-image:radial-gradient(ellipse_70%_64%_at_50%_44%,black_52%,transparent_97%)]"
+          className="object-cover object-[50%_12%] [mask-image:radial-gradient(ellipse_68%_66%_at_50%_40%,black_52%,transparent_96%)] lg:[mask-image:radial-gradient(ellipse_66%_62%_at_50%_42%,black_46%,transparent_95%)]"
+        />
+        {/* Edge fade: darkens only the photo's outer marble edges so
+            they melt into the black background. Face stays untouched. */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_68%_66%_at_50%_40%,transparent_48%,rgba(0,0,0,0.55)_78%,#000_100%)] lg:bg-[radial-gradient(ellipse_66%_62%_at_50%_42%,transparent_42%,rgba(0,0,0,0.6)_76%,#000_100%)]"
         />
       </div>
 
-      {/* Floating glass tags */}
+      {/* Floating glass tags: outer layer follows the mouse, middle
+          layer flies in on load, inner layer floats forever. */}
       {tags.map((tag) => (
         <span
           key={tag.label}
-          style={{ animationDelay: tag.delay }}
-          className={`animate-hero-float absolute z-20 flex items-center gap-2 rounded-2xl border border-white/15 bg-white/[0.06] px-3.5 py-2 text-xs font-semibold text-zinc-100 shadow-[0_10px_36px_rgba(0,0,0,0.55)] backdrop-blur-md sm:px-5 sm:py-3 sm:text-base ${tag.className}`}
+          aria-hidden="true"
+          style={
+            {
+              "--depth": tag.depth,
+              transform:
+                "translate3d(calc(var(--mx, 0) * var(--depth) * 1px), calc(var(--my, 0) * var(--depth) * 0.7px), 0)",
+            } as React.CSSProperties
+          }
+          className={`pointer-events-none absolute z-20 will-change-transform ${tag.className}`}
         >
-          <span aria-hidden="true" className="text-teal-300">{tag.icon}</span>
-          {tag.label}
+          <span
+            style={
+              {
+                animationDelay: tag.delay,
+                "--from-x": tag.fromX,
+                "--from-y": tag.fromY,
+              } as React.CSSProperties
+            }
+            className="animate-hero-tag-in block"
+          >
+            <span
+              style={{ animationDelay: tag.delay }}
+              className="animate-hero-float flex items-center gap-2 rounded-2xl border border-white/15 bg-white/[0.06] px-3.5 py-2 text-xs font-semibold text-zinc-100 shadow-[0_10px_36px_rgba(0,0,0,0.55)] backdrop-blur-md sm:px-5 sm:py-3 sm:text-base"
+            >
+              <span aria-hidden="true" className="text-teal-300">{tag.icon}</span>
+              {tag.label}
+            </span>
+          </span>
         </span>
       ))}
 
-      {/* Left column: availability, title, copy, CTAs */}
+      {/* Left column: availability, title, copy, CTAs — staggered in
+          after the backdrop letters, like the design assembling. */}
       <div className="relative z-20 px-4 pb-16 pt-6 sm:px-6 lg:absolute lg:bottom-14 lg:left-0 lg:max-w-[44rem] lg:px-14 lg:pb-0 lg:pt-0 xl:px-20">
-        <p className="animate-fade-up inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-zinc-200 backdrop-blur">
+        <p
+          style={{ animationDelay: "0.55s" }}
+          className="animate-fade-up inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-zinc-200 backdrop-blur"
+        >
           <span aria-hidden="true" className="h-2 w-2 rounded-full bg-teal-300 shadow-[0_0_10px_rgba(94,234,212,0.9)]" />
           Available for new projects
         </p>
 
-        <h1 id="hero-heading" className="animate-fade-up mt-6 font-black leading-[1.04] tracking-tight">
+        <h1
+          id="hero-heading"
+          style={{ animationDelay: "0.7s" }}
+          className="animate-fade-up mt-6 font-black leading-[1.04] tracking-tight"
+        >
           <span className="mb-3 block text-sm font-bold uppercase tracking-[0.32em] text-teal-300">
             Syed Waqar Raza Zaidi
           </span>
@@ -85,14 +199,23 @@ export default function Hero() {
           </span>
         </h1>
 
-        <p className="animate-fade-up mt-6 max-w-md text-base leading-relaxed text-zinc-300 sm:text-lg">
+        <p
+          style={{ animationDelay: "0.85s" }}
+          className="animate-fade-up mt-6 max-w-md text-base leading-relaxed text-zinc-300 sm:text-lg"
+        >
           Building intelligent systems, scalable backends &amp; real-world AI products.
         </p>
-        <p className="animate-fade-up mt-3 text-sm font-medium uppercase tracking-[0.22em] text-zinc-400">
+        <p
+          style={{ animationDelay: "0.95s" }}
+          className="animate-fade-up mt-3 text-sm font-medium uppercase tracking-[0.22em] text-zinc-400"
+        >
           {profile.location} · Open to AI/ML roles &amp; internships
         </p>
 
-        <div className="animate-fade-up mt-9 flex flex-wrap gap-3.5">
+        <div
+          style={{ animationDelay: "1.05s" }}
+          className="animate-fade-up mt-9 flex flex-wrap gap-3.5"
+        >
           <a
             href="#projects"
             className="rounded-full bg-teal-400 px-8 py-4 text-sm font-bold text-black shadow-[0_12px_40px_rgba(45,212,191,0.35)] transition hover:bg-teal-300"

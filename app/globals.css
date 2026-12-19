@@ -80,6 +80,56 @@ body {
   animation: hero-float 3.6s ease-in-out infinite;
 }
 
+/* Hero intro (19 Dec 2026): on load the PORTFOLIO backdrop builds in
+   letter by letter, the photo rises into place, and the glass tags
+   fly in from their own directions and settle around the photo.
+   Transform/opacity only, so it stays smooth. */
+@keyframes hero-letter-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.55em) rotate(4deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-hero-letter {
+  animation: hero-letter-in 0.9s var(--ease-out) both;
+  will-change: transform, opacity;
+}
+@keyframes hero-photo-in {
+  from {
+    opacity: 0;
+    transform: translateY(56px) scale(0.965);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-hero-photo {
+  animation: hero-photo-in 1.15s var(--ease-out) 0.35s both;
+  will-change: transform, opacity;
+}
+@keyframes hero-tag-in {
+  from {
+    opacity: 0;
+    transform: translate(var(--from-x, 0px), var(--from-y, 40px)) scale(0.55) rotate(-8deg);
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-hero-tag-in {
+  animation: hero-tag-in 1s var(--ease-out) both;
+  will-change: transform, opacity;
+}
+
 @keyframes typing-dot {
   0%,
   60%,
@@ -113,6 +163,9 @@ body {
   }
   .animate-fade-up,
   .animate-hero-float,
+  .animate-hero-letter,
+  .animate-hero-photo,
+  .animate-hero-tag-in,
   .typing-dot {
     animation: none;
     opacity: 1;
