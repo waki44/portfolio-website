@@ -98,21 +98,21 @@ export default function ChatWidget() {
         aria-label="Chat with my AI assistant"
         aria-expanded={open}
         aria-controls="chat-panel"
-        className={`group fixed bottom-5 right-5 z-[60] inline-flex items-center gap-3 overflow-hidden rounded-full border-2 border-white/80 bg-gradient-to-r from-teal-300 via-teal-400 to-emerald-400 py-2 pl-2 pr-5 text-left text-black transition duration-300 hover:scale-[1.04] hover:from-teal-200 hover:to-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 active:scale-95 sm:bottom-6 sm:right-6 ${open ? "" : "animate-chat-nudge"}`}
+        className={`group fixed bottom-4 right-4 z-[60] inline-flex items-center gap-1.5 overflow-hidden sm:gap-3 rounded-full border border-white/80 bg-gradient-to-r from-teal-300 via-teal-400 to-emerald-400 py-1 pl-1 pr-3 sm:gap-3 sm:border-2 sm:py-2 sm:pl-2 sm:pr-5 text-left text-black transition duration-300 hover:scale-[1.04] hover:from-teal-200 hover:to-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 active:scale-95 sm:bottom-6 sm:right-6 ${open ? "" : "animate-chat-nudge"}`}
       >
         {/* Shine sweep that glides across the pill every few seconds */}
         {!open && (
           <span aria-hidden="true" className="animate-chat-shine pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/50 to-transparent" />
         )}
-        <span className="relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-black ring-2 ring-white/25">
+        <span className="relative inline-flex h-7 w-7 shrink-0 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-black ring-2 ring-white/25">
           {open ? (
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 text-teal-300" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4 text-teal-300 sm:h-5 sm:w-5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
               <path d="M18 6 6 18M6 6l12 12" />
             </svg>
           ) : (
             <>
               {/* Clean AI mark: main sparkle, small sparkle, chat tail dot */}
-              <svg aria-hidden="true" viewBox="0 0 24 24" className="animate-chat-sparkle h-6 w-6">
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="animate-chat-sparkle h-4 w-4 sm:h-6 sm:w-6">
                 <path
                   fill="#5eead4"
                   d="M10.2 3.1c.25-1 .95-1 1.2 0l.55 2.2c.42 1.7 1.75 3.03 3.45 3.45l2.2.55c1 .25 1 .95 0 1.2l-2.2.55c-1.7.42-3.03 1.75-3.45 3.45l-.55 2.2c-.25 1-.95 1-1.2 0l-.55-2.2c-.42-1.7-1.75-3.03-3.45-3.45l-2.2-.55c-1-.25-1-.95 0-1.2l2.2-.55c1.7-.42 3.03-1.75 3.45-3.45l.55-2.2Z"
@@ -123,16 +123,16 @@ export default function ChatWidget() {
                 />
                 <circle cx="5.2" cy="18.6" r="1.35" fill="#2dd4bf" />
               </svg>
-              <span aria-hidden="true" className="absolute -right-0.5 -top-0.5 h-3 w-3 animate-pulse rounded-full border-2 border-teal-400 bg-emerald-500" />
+              <span aria-hidden="true" className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 animate-pulse sm:h-3 sm:w-3 rounded-full border-2 border-teal-400 bg-emerald-500" />
             </>
           )}
         </span>
         {open ? (
-          <span className="text-base font-bold">Close</span>
+          <span className="text-sm font-bold sm:text-base">Close</span>
         ) : (
           <span className="relative leading-tight">
-            <span className="block text-[15px] font-extrabold tracking-tight">Curious? Ask my AI</span>
-            <span className="block text-[11px] font-semibold text-black/70">Projects, skills, hiring — ask anything</span>
+            <span className="block text-[12px] font-extrabold sm:text-[15px] tracking-tight">Curious? Ask my AI</span>
+            <span className="block text-[9px] font-semibold sm:text-[11px] text-black/70">Projects, skills, hiring — ask anything</span>
           </span>
         )}
       </button>
@@ -141,7 +141,7 @@ export default function ChatWidget() {
         <section
           id="chat-panel"
           aria-label="Chat with Syed's AI assistant"
-          className="fixed inset-x-3 bottom-24 z-[60] flex max-h-[75vh] flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl dark:border-zinc-800 dark:bg-zinc-950 sm:inset-x-auto sm:right-6 sm:w-[24rem]"
+          className="fixed inset-x-3 bottom-20 sm:bottom-24 z-[60] flex max-h-[75vh] flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl dark:border-zinc-800 dark:bg-zinc-950 sm:inset-x-auto sm:right-6 sm:w-[24rem]"
         >
           <header className="flex items-center justify-between gap-3 border-b border-zinc-200 px-4 py-3 dark:border-zinc-800">
             <div>
