@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 106" role="img" aria-label="SWZ">
+  <g transform="translate(14 0) skewX(-8)">
+    <!-- S -->
+    <path d="M90 19 H38 Q17 19 17 36 Q17 51 36 51 H62 Q82 51 82 67 Q82 86 60 86 H10" fill="none" stroke="#ffffff" stroke-width="17" stroke-linecap="butt"/>
+    <!-- W (peak) -->
+    <path d="M94 94 L131 10 L168 94 L149 94 L131 47 L113 94 Z" fill="#ffffff"/>
+    <!-- Z -->
+    <path d="M176 11 H254 L197 94 H170 L221 27 H193 V47 L176 58 Z" fill="#ffffff"/>
+    <!-- teal slash -->
+    <path d="M264 11 L271 11 L227 70 L220 70 Z" fill="#1bb790"/>
+    <!-- teal bar -->
+    <path d="M216 79 H262 V94 H204 Z" fill="#1bb790"/>
+  </g>
+  <!-- teal dot (outside the skew so it stays round) -->
+  <circle cx="285" cy="86.5" r="8" fill="#1bb790"/>
+</svg>

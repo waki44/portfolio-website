@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { profile } from "@/data/profile";
 
@@ -33,12 +32,13 @@ export default function Nav() {
           className="flex items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400"
           aria-label={`${profile.name} — home`}
         >
-          <Image
-            src="/swz-logo.png"
+          {/* Vector logo (transparent SVG, no picture box) */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/swz-logo.svg"
             alt=""
-            width={137}
-            height={55}
-            priority
+            width={315}
+            height={106}
             className="h-9 w-auto sm:h-10"
           />
           <span className="hidden text-sm font-black tracking-tight text-white sm:block">{profile.name}</span>
