@@ -14,12 +14,12 @@ export function openChat() {
    Each tag flies in from its own direction on load (fromX/fromY),
    then floats gently and follows the mouse with its own depth. */
 const tags = [
-  { label: "BillMind", icon: "▤", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-2 top-[29%] lg:left-[48%] lg:top-[31%]" },
-  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-2 top-[29%] lg:right-[10%] lg:top-[32%]" },
-  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-2 top-[41%] lg:left-[46%] lg:top-[54%]" },
-  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-2 top-[41%] lg:right-[7%] lg:top-[55%]" },
-  { label: "LLM Agents", icon: "✦", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "hidden lg:bottom-[19%] lg:left-[47%] lg:block" },
-  { label: "FastAPI", icon: "⚡", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "hidden lg:bottom-[17%] lg:right-[9%] lg:block" },
+  { label: "BillMind", icon: "▤", delay: "0.85s", depth: 14, fromX: "-90px", fromY: "-50px", className: "left-2 top-[12.75rem] sm:top-[29%] lg:left-[48%] lg:top-[31%]" },
+  { label: "Clockwrk", icon: "◷", delay: "1s", depth: 20, fromX: "90px", fromY: "-50px", className: "right-2 top-[12.75rem] sm:top-[29%] lg:right-[10%] lg:top-[32%]" },
+  { label: "RAG", icon: "⛃", delay: "1.15s", depth: 24, fromX: "-110px", fromY: "10px", className: "left-2 top-[17.25rem] sm:top-[41%] lg:left-[46%] lg:top-[54%]" },
+  { label: "Python", icon: "🐍", delay: "1.3s", depth: 12, fromX: "110px", fromY: "10px", className: "right-2 top-[17.25rem] sm:top-[41%] lg:right-[7%] lg:top-[55%]" },
+  { label: "LLM Agents", icon: "✦", delay: "1.45s", depth: 18, fromX: "-80px", fromY: "70px", className: "left-2 top-[21.75rem] sm:top-[53%] lg:bottom-[19%] lg:left-[47%] lg:top-auto" },
+  { label: "FastAPI", icon: "⚡", delay: "1.6s", depth: 26, fromX: "80px", fromY: "70px", className: "right-2 top-[21.75rem] sm:top-[53%] lg:bottom-[17%] lg:right-[9%] lg:top-auto" },
 ];
 
 const backdrop = "PORTFOLIO".split("");
@@ -99,7 +99,7 @@ export default function Hero() {
           On load each letter builds in one by one. */}
       <p
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-8 z-[15] -translate-x-1/2 select-none whitespace-nowrap text-[14.4vw] sm:top-10 font-black leading-none tracking-normal lg:top-8 lg:text-[15.9vw]"
+        className="pointer-events-none absolute left-1/2 top-6 z-[15] -translate-x-1/2 select-none whitespace-nowrap text-[13.8vw] sm:top-10 sm:text-[14.4vw] font-black leading-none tracking-normal lg:top-8 lg:text-[15.9vw]"
       >
         {backdrop.map((letter, index) => (
           <span
@@ -119,7 +119,7 @@ export default function Hero() {
       {/* Large navy-suit photo, right of centre on desktop. The photo
           itself is untouched; a radial mask plus a black edge fade
           blend the light marble background into the black hero. */}
-      <div className="animate-hero-photo relative z-10 mx-auto mt-[4.5rem] h-[46svh] w-[min(88vw,430px)] sm:mt-32 sm:h-[54svh] lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
+      <div className="animate-hero-photo relative z-10 mx-auto mt-14 h-[37svh] w-[min(82vw,380px)] sm:mt-32 sm:h-[54svh] sm:w-[min(88vw,430px)] lg:absolute lg:bottom-0 lg:right-[10%] lg:mt-0 lg:h-[86%] lg:w-[min(31vw,540px)]">
         <Image
           src="/hero-navy-suit.jpg"
           alt="Portrait of Syed Waqar Raza Zaidi in a navy suit"
@@ -163,7 +163,7 @@ export default function Hero() {
           >
             <span
               style={{ animationDelay: tag.delay }}
-              className="animate-hero-float flex items-center gap-2 rounded-2xl border border-white/15 bg-white/[0.06] px-3.5 py-2 text-xs font-semibold text-zinc-100 shadow-[0_10px_36px_rgba(0,0,0,0.55)] backdrop-blur-md sm:px-5 sm:py-3 sm:text-base"
+              className="animate-hero-float flex items-center gap-1.5 rounded-2xl border border-white/15 bg-white/[0.06] px-3 py-1.5 text-[11px] sm:gap-2 font-semibold text-zinc-100 shadow-[0_10px_36px_rgba(0,0,0,0.55)] backdrop-blur-md sm:px-5 sm:py-3 sm:text-base"
             >
               <span aria-hidden="true" className="text-teal-300">{tag.icon}</span>
               {tag.label}
@@ -174,10 +174,10 @@ export default function Hero() {
 
       {/* Left column: availability, title, copy, CTAs — staggered in
           after the backdrop letters, like the design assembling. */}
-      <div className="relative z-20 px-4 pb-16 pt-6 sm:px-6 lg:absolute lg:bottom-14 lg:left-0 lg:max-w-[44rem] lg:px-14 lg:pb-0 lg:pt-0 xl:px-20">
+      <div className="relative z-20 px-4 pb-10 pt-4 sm:px-6 sm:pb-16 sm:pt-6 lg:absolute lg:bottom-14 lg:left-0 lg:max-w-[44rem] lg:px-14 lg:pb-0 lg:pt-0 xl:px-20">
         <p
           style={{ animationDelay: "0.55s" }}
-          className="animate-fade-up inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-zinc-200 backdrop-blur"
+          className="animate-fade-up inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.04] px-3.5 py-1.5 text-xs text-zinc-200 backdrop-blur sm:px-4 sm:py-2 sm:text-sm"
         >
           <span aria-hidden="true" className="h-2 w-2 rounded-full bg-teal-300 shadow-[0_0_10px_rgba(94,234,212,0.9)]" />
           Available for new projects
@@ -186,56 +186,65 @@ export default function Hero() {
         <h1
           id="hero-heading"
           style={{ animationDelay: "0.7s" }}
-          className="animate-fade-up mt-6 font-black leading-[1.04] tracking-tight"
+          className="animate-fade-up mt-4 font-black sm:mt-6 leading-[1.04] tracking-tight"
         >
-          <span className="mb-3 block text-sm font-bold uppercase tracking-[0.32em] text-teal-300">
+          <span className="mb-2 block text-[11px] font-bold uppercase tracking-[0.28em] sm:mb-3 sm:text-sm sm:tracking-[0.32em] text-teal-300">
             Syed Waqar Raza Zaidi
           </span>
-          <span className="block whitespace-nowrap text-[clamp(1.85rem,7.4vw,3rem)] text-white sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
+          <span className="block whitespace-nowrap text-[clamp(1.65rem,7vw,3rem)] text-white sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
             AI Engineer <span className="font-light text-teal-300">|</span>
           </span>
-          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-[clamp(1.85rem,7.4vw,3rem)] text-transparent sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
+          <span className="block whitespace-nowrap bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-[clamp(1.65rem,7vw,3rem)] text-transparent sm:text-6xl lg:text-[3.05rem] xl:text-[3.45rem]">
             Software Engineer
           </span>
         </h1>
 
         <p
           style={{ animationDelay: "0.85s" }}
-          className="animate-fade-up mt-6 max-w-md text-base leading-relaxed text-zinc-300 sm:text-lg"
+          className="animate-fade-up mt-4 max-w-md pr-14 text-[15px] sm:mt-6 sm:pr-0 sm:text-base leading-relaxed text-zinc-300 sm:text-lg"
         >
           Building intelligent systems, scalable backends &amp; real-world AI products.
         </p>
         <p
           style={{ animationDelay: "0.95s" }}
-          className="animate-fade-up mt-3 text-sm font-medium uppercase tracking-[0.22em] text-zinc-400"
+          className="animate-fade-up mt-2 pr-16 text-xs font-medium uppercase tracking-[0.2em] sm:mt-3 sm:pr-0 sm:text-sm sm:tracking-[0.22em] text-zinc-400"
         >
           {profile.location} · Open to AI/ML roles &amp; internships
         </p>
 
         <div
           style={{ animationDelay: "1.05s" }}
-          className="animate-fade-up mt-9 flex flex-wrap gap-3.5"
+          className="animate-fade-up mt-6 flex flex-wrap gap-2.5 sm:mt-9 sm:gap-3.5"
         >
           <a
             href="#projects"
-            className="rounded-full bg-teal-400 px-8 py-4 text-sm font-bold text-black shadow-[0_12px_40px_rgba(45,212,191,0.35)] transition hover:bg-teal-300"
+            className="rounded-full bg-teal-400 px-6 py-3 text-[13px] sm:px-8 sm:py-4 sm:text-sm font-bold text-black shadow-[0_12px_40px_rgba(45,212,191,0.35)] transition hover:bg-teal-300"
           >
             View My Work →
           </a>
           <a
             href={profile.cvPath}
             download
-            className="rounded-full border border-zinc-500 px-8 py-4 text-sm font-semibold text-white transition hover:border-teal-300 hover:text-teal-200"
+            className="rounded-full border border-zinc-500 px-6 py-3 text-[13px] sm:px-8 sm:py-4 sm:text-sm font-semibold text-white transition hover:border-teal-300 hover:text-teal-200"
           >
             Download CV
           </a>
           <button
             type="button"
             onClick={openChat}
-            className="rounded-full border border-teal-400/70 px-8 py-4 text-sm font-semibold text-teal-200 transition hover:bg-teal-950"
+            className="rounded-full border border-teal-400/70 px-6 py-3 text-[13px] sm:px-8 sm:py-4 sm:text-sm font-semibold text-teal-200 transition hover:bg-teal-950"
           >
             Chat With My AI Assistant
           </button>
+        </div>
+
+        {/* Bottom strip scaled for mobile: same elements as desktop */}
+        <div
+          aria-hidden="true"
+          className="mt-8 flex items-center justify-between pr-16 text-[10px] font-semibold uppercase tracking-[0.24em] text-zinc-500 sm:hidden"
+        >
+          <span><span className="mr-1.5 text-teal-400">•</span>Based in Pakistan</span>
+          <span>Scroll <span className="text-teal-400">↓</span></span>
         </div>
       </div>
 
