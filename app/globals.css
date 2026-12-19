@@ -12,55 +12,10 @@
    utilities (bg-ink, text-accent, ...). --ease-out is the single easing
    curve used by every animation on the site. */
 @theme {
-  /* Photo palette (19 Dec 2026), sampled from the navy-suit hero photo:
-     warm near-black, marble cream, suit/tie gold-brown. The teal/emerald
-     and zinc scales are remapped onto it so every existing utility class
-     (text-teal-300, bg-zinc-900, ...) renders in the photo palette
-     without touching component markup. */
-  --color-ink: #0c0c0f;
-  --color-panel: #232229;
-  --color-accent: #a58c76;
-  --color-accent-2: #453b2e;
-  --color-black: #0c0c0f;
-  --color-white: #e2daca;
-  /* Accent scale: 300 = #c9b299 for small text (9.6:1 on bg),
-     400 = #a58c76 primary accent (6.2:1 on bg, black text on it 6.2:1),
-     600 deep enough for cream text on it (4.8:1). */
-  --color-teal-50: #f5efe3;
-  --color-teal-100: #ede3d0;
-  --color-teal-200: #e0cdb0;
-  --color-teal-300: #c9b299;
-  --color-teal-400: #a58c76;
-  --color-teal-500: #8f7660;
-  --color-teal-600: #6e5844;
-  --color-teal-700: #5a4636;
-  --color-teal-800: #453b2e;
-  --color-teal-900: #33291f;
-  --color-teal-950: #211a14;
-  --color-emerald-50: #f5efe3;
-  --color-emerald-100: #ede3d0;
-  --color-emerald-200: #e0cdb0;
-  --color-emerald-300: #c9b299;
-  --color-emerald-400: #a58c76;
-  --color-emerald-500: #8f7660;
-  --color-emerald-600: #6e5844;
-  --color-emerald-700: #5a4636;
-  --color-emerald-800: #453b2e;
-  --color-emerald-900: #33291f;
-  --color-emerald-950: #211a14;
-  /* Warm-tinted neutrals: 100 = marble cream text, 300 body (10.8:1),
-     400/500 muted small text (7.2:1 / 5.6:1), 900 = surface #232229. */
-  --color-zinc-50: #f7f2e7;
-  --color-zinc-100: #e2daca;
-  --color-zinc-200: #d9cebc;
-  --color-zinc-300: #cbbfa9;
-  --color-zinc-400: #a99b87;
-  --color-zinc-500: #96876f;
-  --color-zinc-600: #796f61;
-  --color-zinc-700: #453b2e;
-  --color-zinc-800: #332e2a;
-  --color-zinc-900: #232229;
-  --color-zinc-950: #141317;
+  --color-ink: #030807;
+  --color-panel: #0a1210;
+  --color-accent: #5eead4;
+  --color-accent-2: #14b8a6;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -86,8 +41,8 @@ body {
 }
 
 ::selection {
-  background-color: #a58c76;
-  color: #0c0c0f;
+  background-color: #5eead4;
+  color: #050505;
 }
 
 /* Film-grain texture overlay (paired with the .grain div in layout). */
@@ -230,22 +185,22 @@ body {
 }
 
 /* Hero-matched section design system (19 Dec 2026 redesign):
-   warm near-black + photo gold-brown, huge headings, glass cards, floating-tag pills. */
+   black + teal, huge headings, glass cards, floating-tag pills. */
 .glass-card {
-  border: 1px solid rgba(226,218,202,.10);
-  background: linear-gradient(145deg, rgba(226,218,202,.055), rgba(226,218,202,.02));
+  border: 1px solid rgba(255,255,255,.10);
+  background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.02));
   box-shadow: 0 24px 60px rgba(0,0,0,.45);
   backdrop-filter: blur(14px);
 }
 .glass-card-hover { transition: transform .35s var(--ease-out), border-color .35s, box-shadow .35s; }
 .glass-card-hover:hover {
   transform: translateY(-5px);
-  border-color: rgba(201,178,153,.45);
+  border-color: rgba(94,234,212,.45);
   box-shadow: 0 28px 70px rgba(0,0,0,.55);
 }
 .glass-pill {
-  border: 1px solid rgba(226,218,202,.12);
-  background: rgba(226,218,202,.05);
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.05);
   backdrop-filter: blur(10px);
 }
 @media (prefers-reduced-motion: reduce) { .glass-card-hover:hover { transform: none; } }

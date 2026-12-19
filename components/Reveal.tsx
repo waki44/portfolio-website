@@ -58,7 +58,7 @@ export function SectionHeading({
     <div className="relative mb-12 sm:mb-16">
       <p
         aria-hidden="true"
-        className="pointer-events-none absolute -top-8 left-0 select-none whitespace-nowrap text-[13vw] font-black uppercase leading-none tracking-tight text-transparent opacity-60 [-webkit-text-stroke:1px_rgba(201,178,153,0.16)] sm:-top-12 lg:text-[9rem]"
+        className="pointer-events-none absolute -top-8 left-0 select-none whitespace-nowrap text-[13vw] font-black uppercase leading-none tracking-tight text-transparent opacity-60 [-webkit-text-stroke:1px_rgba(94,234,212,0.16)] sm:-top-12 lg:text-[9rem]"
       >
         {eyebrow}
       </p>

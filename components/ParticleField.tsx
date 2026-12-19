@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 
-/** Swirling warm gold particle field (MSA-style hero background).
+/** Swirling teal/green particle field (MSA-style hero background).
  * Lightweight canvas, no deps. Capped counts, DPR cap, pauses off-screen,
  * static dots under prefers-reduced-motion, pointer-transparent. */
 export default function ParticleField() {
@@ -15,7 +15,7 @@ export default function ParticleField() {
     const mouse = { x: -9999, y: -9999 };
     type P = { x: number; y: number; vx: number; vy: number; r: number; hue: number; a: number };
     let ps: P[] = [];
-    const COLORS = ["201,178,153", "224,205,176", "165,140,118", "165,140,118"]; // accent-300, accent-200, accent-400
+    const COLORS = ["94,234,212", "153,246,228", "45,212,191", "52,211,153"]; // teal-300, teal-200, teal-400, emerald-400
     function resize() {
       const rect = canvas!.parentElement!.getBoundingClientRect();
       w = rect.width; h = rect.height;
@@ -63,7 +63,7 @@ export default function ParticleField() {
       ctx!.lineWidth = 1;
       for (let i = 0; i < ps.length; i++) for (let j = i + 1; j < ps.length; j++) {
         const dx = ps[i].x - ps[j].x, dy = ps[i].y - ps[j].y, d2 = dx * dx + dy * dy;
-        if (d2 < 8100) { ctx!.strokeStyle = `rgba(165,140,118,${(0.10 * (1 - d2 / 8100)).toFixed(3)})`; ctx!.beginPath(); ctx!.moveTo(ps[i].x, ps[i].y); ctx!.lineTo(ps[j].x, ps[j].y); ctx!.stroke(); }
+        if (d2 < 8100) { ctx!.strokeStyle = `rgba(45,212,191,${(0.10 * (1 - d2 / 8100)).toFixed(3)})`; ctx!.beginPath(); ctx!.moveTo(ps[i].x, ps[i].y); ctx!.lineTo(ps[j].x, ps[j].y); ctx!.stroke(); }
       }
       raf = requestAnimationFrame(frame);
     }

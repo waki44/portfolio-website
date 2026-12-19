@@ -13,7 +13,7 @@ import { projects } from "@/data/projects";
  * card (or using prev/next, dots, thumbnails, arrow keys, or swipe) brings
  * it smoothly into the featured position. Pure CSS transforms, so it stays
  * performance-friendly; animations stop for prefers-reduced-motion.
- * Identity: photo palette — warm near-black, marble cream, gold-brown accent.
+ * Identity stays black + teal/green with a touch of blue ambient light.
  */
 
 type Slot = {
@@ -200,7 +200,7 @@ export default function Projects() {
                 <div
                   className={`p3d-float glass-card relative overflow-hidden rounded-[1.5rem] ${
                     isFeatured
-                      ? "border-teal-300/45 max-md:bg-[#141317] shadow-[0_36px_90px_rgba(0,0,0,0.65)]"
+                      ? "border-teal-300/45 max-md:bg-[#070b0a] shadow-[0_36px_90px_rgba(0,0,0,0.65)]"
                       : "cursor-pointer hover:border-teal-300/50"
                   }`}
                   style={{ animationDelay: `${(index % 5) * 0.7}s` }}

@@ -14,7 +14,7 @@ export default function Experience() {
               <article className="glass-card glass-card-hover relative h-full overflow-hidden rounded-[2rem] p-7 sm:p-9">
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute -right-2 -top-6 select-none text-[7rem] font-black leading-none text-transparent opacity-70 [-webkit-text-stroke:1px_rgba(201,178,153,0.22)]"
+                  className="pointer-events-none absolute -right-2 -top-6 select-none text-[7rem] font-black leading-none text-transparent opacity-70 [-webkit-text-stroke:1px_rgba(94,234,212,0.22)]"
                 >
                   {String(i + 1).padStart(2, "0")}
                 </span>
