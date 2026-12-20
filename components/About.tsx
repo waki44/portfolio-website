@@ -16,8 +16,10 @@ export default function About() {
                 AI Engineer
               </span>
               <div className="max-w-2xl space-y-4 text-[15px] font-normal leading-7 text-zinc-300 sm:text-base sm:leading-8">
-                {profile.about.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
+                {profile.about.map((paragraph, index) => (
+                  <p key={paragraph} className={index === 0 ? "sm:pr-32" : undefined}>
+                    {paragraph}
+                  </p>
                 ))}
               </div>
             </div>
