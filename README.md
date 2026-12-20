@@ -7,7 +7,7 @@ can browse the portfolio — or simply ask the chatbot questions about skills,
 projects, experience, education, and certifications, and get answers grounded
 strictly in the CV.
 
-**Live site:** https://syedwaqarraza.vercel.app
+**Live site:** https://www.waqarzaidi.dev
 
 ![Portfolio preview](public/og-image.jpg)
 

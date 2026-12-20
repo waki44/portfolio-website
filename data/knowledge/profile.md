@@ -10,6 +10,7 @@ Waqar is based in Islamabad and builds AI for boring, error-prone work people sh
 
 ## Contact
 
+- Website: www.waqarzaidi.dev
 - Email: syedwaqarraza28@gmail.com
 - GitHub: github.com/waki44
 - LinkedIn: linkedin.com/in/syed-waqar-raza-zaidi
