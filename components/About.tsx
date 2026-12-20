@@ -15,9 +15,11 @@ export default function About() {
               >
                 AI Engineer
               </span>
-              <p className="max-w-2xl text-[15px] font-normal leading-7 text-zinc-300 sm:text-base sm:leading-8">
-                {profile.summary}
-              </p>
+              <div className="max-w-2xl space-y-4 text-[15px] font-normal leading-7 text-zinc-300 sm:text-base sm:leading-8">
+                {profile.about.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
             </div>
             <div className="glass-card glass-card-hover rounded-[2rem] p-7 sm:p-8">
               <h3 className="text-xs font-bold uppercase tracking-[0.3em] text-teal-300">Languages</h3>

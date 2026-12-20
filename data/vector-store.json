@@ -1,6 +1,6 @@
 {
   "model": "text-embedding-3-small",
-  "createdAt": "2026-12-19T18:49:59.140Z",
+  "createdAt": "2026-12-20T08:55:07.402Z",
   "chunks": [
     {
       "id": "CV — Certifications-0",
@@ -41,11 +41,17 @@
     {
       "id": "CV — Faq-0",
       "source": "CV — Faq",
-      "text": "# Frequently Asked Questions\n## Is Syed available for internships and roles?\nYes — he was selected for the Clockwrk AI internship in December 2026, and remains open to AI Engineer and Python Developer roles and freelance projects, including remote work.\n## Does Syed work remotely?\nYes. Based in Islamabad, he can work on-site as an AI engineer in Islamabad or Rawalpindi, and remotely with teams anywhere in the world.\n## What is Syed's tech stack?\nPython, PyTorch, machine learning, large language models (LLMs) and retrieval-augmented generation (RAG), FastAPI, React, TypeScript and MongoDB, along with data-analytics tooling across the Python ecosystem.\n## How can I contact Syed?",
+      "text": "# Frequently Asked Questions\n## Who is Syed Waqar Raza Zaidi?\nSyed Waqar Raza Zaidi (Waqar) is an AI Engineer and software developer based in Islamabad, Pakistan. He builds LLM/RAG applications, Python automation and machine-learning products, and was selected for the Clockwrk AI internship in December 2026.\n## What projects has Waqar built?\nHis flagship project is BillMind, an AI invoice-automation system, followed by the Clockwrk Question Bot, a grounded RAG chatbot. He has also built a desktop AI assistant, an AI content detector, an image-caption generator and other ML and full-stack projects, each with a case study on this site.\n## Is Syed available for internships and roles?",
       "embedding": []
     },
     {
       "id": "CV — Faq-1",
+      "source": "CV — Faq",
+      "text": "Yes — he was selected for the Clockwrk AI internship in December 2026, and remains open to AI Engineer and Python Developer roles and freelance projects, including remote work.\n## Does Syed work remotely?\nYes. Based in Islamabad, he can work on-site as an AI engineer in Islamabad or Rawalpindi, and remotely with teams anywhere in the world.\n## What is Syed's tech stack?\nPython, PyTorch, machine learning, large language models (LLMs) and retrieval-augmented generation (RAG), FastAPI, React, TypeScript and MongoDB, along with data-analytics tooling across the Python ecosystem.\n## How can I contact Syed?",
+      "embedding": []
+    },
+    {
+      "id": "CV — Faq-2",
       "source": "CV — Faq",
       "text": "Through the contact form on the portfolio site, by email at syedwaqarraza28@gmail.com, or on LinkedIn at linkedin.com/in/syed-waqar-raza-zaidi. His code is on GitHub at github.com/waki44.",
       "embedding": []
@@ -59,13 +65,19 @@
     {
       "id": "CV — Profile-1",
       "source": "CV — Profile",
-      "text": "AI Engineer and BS Artificial Intelligence student at FUUAST, selected for the Clockwrk AI internship in December 2026 and open to remote roles, with hands-on experience building AI-powered applications, LLM integrations, computer-vision demos, Python automation tools, and full-stack applications. Experienced with Python, PyTorch, Hugging Face Transformers, FastAPI, REST APIs, and web/mobile interfaces. Developing deeper ML skills with a long-term goal of specialising in ML engineering. Brings project ownership, team coordination, and a focus on practical, maintainable software.\n## Contact",
+      "text": "Waqar is based in Islamabad and builds AI for boring, error-prone work people should not have to do by hand. His main project is BillMind, which reads supplier invoices, extracts the data, checks totals, matches them against purchase orders, sends uncertain bills for human review, and posts approved bills to QuickBooks. He also built a grounded RAG chatbot for Clockwrk that answers only from their public docs, shows its sources, and refuses everything else. He is in his fifth semester of BS Artificial Intelligence at FUUAST, was selected for the Clockwrk AI internship in December 2026, and is working toward ML engineering and systems that hold up in real use. He is inspired by people who bui",
       "embedding": []
     },
     {
       "id": "CV — Profile-2",
       "source": "CV — Profile",
-      "text": "- Email: syedwaqarraza28@gmail.com\n- GitHub: github.com/waki44\n- LinkedIn: linkedin.com/in/syed-waqar-raza-zaidi\n- Instagram: instagram.com/waki_44\n- Location: Islamabad, Pakistan\n## Languages\n- Urdu: native\n- English: intermediate",
+      "text": "working toward ML engineering and systems that hold up in real use. He is inspired by people who build tools that quietly make life easier for thousands of people. He is open to AI/ML roles, internships and solid projects, remote or in Islamabad/Rawalpindi. His experience includes AI-powered applications, LLM integrations, computer-vision demos, Python automation and full-stack applications with Python, PyTorch, Hugging Face Transformers, FastAPI, REST APIs, and web/mobile interfaces.",
+      "embedding": []
+    },
+    {
+      "id": "CV — Profile-3",
+      "source": "CV — Profile",
+      "text": "## Contact\n- Email: syedwaqarraza28@gmail.com\n- GitHub: github.com/waki44\n- LinkedIn: linkedin.com/in/syed-waqar-raza-zaidi\n- Instagram: instagram.com/waki_44\n- Location: Islamabad, Pakistan\n## Languages\n- Urdu: native\n- English: intermediate",
       "embedding": []
     },
     {
