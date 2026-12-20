@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: `${project.seoTitle} | Syed Waqar Raza Zaidi` },
     description: project.seoDescription,
     keywords: [project.name, ...project.technologies, "Syed Waqar Raza Zaidi", "Waqar Zaidi", "AI Engineer Islamabad"],
-    authors: [{ name: "Syed Waqar Raza Zaidi", url: "https://syedwaqarraza.vercel.app" }],
+    authors: [{ name: "Syed Waqar Raza Zaidi", url: "https://www.waqarzaidi.dev" }],
     alternates: {
       canonical: `/projects/${project.slug}`,
     },
@@ -41,7 +41,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const project = getProject(slug);
   if (!project) notFound();
 
-  const siteUrl = "https://syedwaqarraza.vercel.app";
+  const siteUrl = "https://www.waqarzaidi.dev";
   const projectJsonLd = {
     "@context": "https://schema.org",
     "@graph": [

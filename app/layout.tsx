@@ -9,7 +9,7 @@ import dynamic from "next/dynamic";
 const ChatWidget = dynamic(() => import("@/components/ChatWidget"));
 import { profile } from "@/data/profile";
 
-const siteUrl = "https://syedwaqarraza.vercel.app";
+const siteUrl = "https://www.waqarzaidi.dev";
 const homeTitle = "Syed Waqar Raza Zaidi — AI Engineer in Islamabad, Pakistan";
 
 export const viewport: Viewport = {

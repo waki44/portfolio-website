@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { projects } from "@/data/projects";
 
-const baseUrl = "https://syedwaqarraza.vercel.app";
+const baseUrl = "https://www.waqarzaidi.dev";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
