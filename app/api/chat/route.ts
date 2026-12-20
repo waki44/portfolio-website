@@ -127,6 +127,11 @@ function directAnswer(query: string): string | null {
       ? "Us ka latest project Clockwrk Question Bot hai — clockwrk.io ke liye RAG chatbot jo sirf website ke pages se jawab deta hai, source links ke saath. Isi trial task par woh Clockwrk AI internship ke liye select hua."
       : "His latest project is the Clockwrk Question Bot — a RAG chatbot for clockwrk.io that answers only from the site's pages, with source links. That trial task got him selected for the Clockwrk AI internship.";
   }
+  if (/(inspir|motivat|role model)/.test(q) && q.split(/\s+/).length <= 8) {
+    return ur
+      ? "Woh un logon se inspired hai jo aise tools banate hain jo chup chaap hazaron logon ki zindagi asaan kar dete hain."
+      : "He's inspired by people who build tools that quietly make life easier for thousands of people.";
+  }
   if (/\bbillmind\b/.test(q) && q.split(/\s+/).length <= 8) {
     return ur
       ? "BillMind us ka flagship product hai — AI invoice automation jo supplier invoices parh kar totals check karta hai, ghalti flag karta hai aur approved bills QuickBooks me post karta hai. Live hai: billmind.vercel.app"
